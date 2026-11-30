@@ -1,5 +1,5 @@
 {
-  "version": "7.0",
+  "version": "7.2",
   "checked_on": "2026-11-30",
   "candidate": "賴清德",
   "election": 2024,
@@ -226,7 +226,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8081
+      "public_count_key": 8081,
+      "pending_audit_v71": {
+        "review_level": "上一批搜尋摘錄（本輪未重讀）",
+        "verification_test": "城市主題產業名單、活動參與與營收／就業前後比較",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8084,
@@ -265,24 +271,39 @@
         "target": "鼓勵採用回收材料，以降低耗能與減少碳排為設計理念的綠色製造",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "就任前同口徑基準尚未取得。",
-        "actual": "2026年減碳指引彙整再生材料與循環設計等案例。",
-        "attribution": "任內公開資料；不能由此推定全部成果為本任新增。",
-        "gap": "指引及案例非全國採用率；再生材料使用量、耗能及碳排待核。",
-        "status": "已有相關證據／成果待核",
+        "actual": "經濟部2026/03/09發布減碳指引，20則製造及服務案例涵蓋能源效率、再生材料和循環設計。2025年逾1.3萬家企業接受碳健檢或轉型諮詢，並非全數採用再生材料。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "指引已發布屬直接鼓勵措施；不是全國使用量、能耗或排放改善證明。 後續核對：再生材料導入企業數、使用重量、產品生命週期耗能與碳排。",
+        "status": "已發布再生材料與循環設計指引",
         "sources": [
           {
-            "name": "經濟部｜中小企業減碳輔導",
+            "name": "經濟部｜中小企業減碳指引及輔導",
             "url": "https://www.moea.gov.tw/mns/populace/news/EpaperDetail.aspx?volume=20260309",
             "date": "2026/03/09",
-            "proof": "2025年逾1.3萬家中小微企業接受碳健檢及轉型諮詢；2026年目標2.5萬家。",
-            "kind": "相關證據"
+            "kind": "執行或基準證據",
+            "proof": "證明指引發布及案例範圍；輔導總數不能當再生材料使用數。",
+            "reading_status": "正文相關段落",
+            "locator": "第9–14段（網頁文字第9–14行）"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "history_v71": {
+          "actual": "2026年減碳指引彙整再生材料與循環設計等案例。",
+          "gap": "指引及案例非全國採用率；再生材料使用量、耗能及碳排待核。",
+          "status": "已有相關證據／成果待核",
+          "baseline": "就任前同口徑基準尚未取得。",
+          "attribution": "任內公開資料；不能由此推定全部成果為本任新增。"
+        }
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8084
+      "public_display_group": "doing",
+      "public_display_note": "V7.1：已發布再生材料與循環設計指引；指引已發布屬直接鼓勵措施；不是全國使用量、能耗或排放改善證明。",
+      "public_count_key": 8084,
+      "pending_audit_v71": {
+        "review_level": "本輪正文相關段落",
+        "verification_test": "再生材料導入企業數、使用重量、產品生命週期耗能與碳排",
+        "stage": "已發布再生材料與循環設計指引",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8049,
@@ -519,7 +540,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8059
+      "public_count_key": 8059,
+      "pending_audit_v71": {
+        "review_level": "上一批搜尋摘錄（本輪未重讀）",
+        "verification_test": "指定平台核定文件、跨域研究計畫及以人為本的數位應用成果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8067,
@@ -647,10 +674,10 @@
         "target": "善用國內資金並改善投資環境，引導國內外資金投入策略性產業、重大基礎及社會安全體系，包括長照、社會住宅、都市更新等。",
         "deadline": "READr收錄文字未明訂期限",
         "baseline": "2019年投資臺灣方案已有。",
-        "actual": "2026/11/05官方列三大方案累計1,840家、約2兆9,982億元，並預估新增就業17萬4,628個。",
-        "attribution": "前任啟動、本任延長。",
-        "gap": "只能證明企業投資方案相關證據；長照、社宅、都市更新與重大基礎之私人資金投入須逐類查核；預估就業非實際就業。",
-        "status": "部分相關投資紀錄",
+        "actual": "財政部2026/06公告，3、4月修正重大公建範圍，納入AI算力及放寬長照機構；截至5月底簽約51件、投資金額1130億元。94件潛在案源逾2200億元為估計，含社宅、長照等。10月索引另列9月底93件、1178億元，須以原頁核對統計口徑。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "修法、簽約與招商是直接推動紀錄；簽約金額非實際撥款，不能證明每類投資都已增加。 後續核對：分產業及長照、社宅、都更的簽約與實際撥款；扣除前任累計。",
+        "status": "已修正促參範圍及推出招商案源",
         "sources": [
           {
             "name": "投資臺灣事務所｜三大投資方案",
@@ -672,15 +699,46 @@
             "date": "2025年",
             "proof": "延長方案至2027並擴大適用；監督與優化。",
             "kind": "執行證據"
+          },
+          {
+            "name": "財政部｜招商大會及重大公建修正",
+            "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=399a50ad48a14735a2a49168efbd592c",
+            "date": "2026/06/23",
+            "kind": "執行或基準證據",
+            "proof": "修法及簽約統計、招商案源。",
+            "reading_status": "正文相關段落",
+            "locator": "招商、簽約、3及4月重大範圍修正"
+          },
+          {
+            "name": "財政部｜截至9月底促參簽約",
+            "url": "https://www.mof.gov.tw/%20/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=65013162f3b64a36af84e544669cd3e4",
+            "date": "2026/10/19",
+            "kind": "執行或基準證據",
+            "proof": "較新數字僅摘錄，待原頁確認。",
+            "reading_status": "搜尋摘錄（原頁未重開）",
+            "locator": "93件、1178億元；含長照個案"
           }
         ],
-        "review_date": "2026/11/30",
+        "review_date": "2026/12/01",
         "review_batch": "5.10",
-        "evidence_scope": "本輪取得相關公開證據；原始承諾其餘部分依缺口欄判讀"
+        "evidence_scope": "本輪取得相關公開證據；原始承諾其餘部分依缺口欄判讀",
+        "history_v71": {
+          "actual": "2026/11/05官方列三大方案累計1,840家、約2兆9,982億元，並預估新增就業17萬4,628個。",
+          "gap": "只能證明企業投資方案相關證據；長照、社宅、都市更新與重大基礎之私人資金投入須逐類查核；預估就業非實際就業。",
+          "status": "部分相關投資紀錄",
+          "baseline": "2019年投資臺灣方案已有。",
+          "attribution": "前任啟動、本任延長。"
+        }
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8068
+      "public_display_group": "doing",
+      "public_display_note": "V7.1：已修正促參範圍及推出招商案源；修法、簽約與招商是直接推動紀錄；簽約金額非實際撥款，不能證明每類投資都已增加。",
+      "public_count_key": 8068,
+      "pending_audit_v71": {
+        "review_level": "本輪正文相關段落",
+        "verification_test": "分產業及長照、社宅、都更的簽約與實際撥款；扣除前任累計",
+        "stage": "已修正促參範圍及推出招商案源",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8077,
@@ -1592,24 +1650,64 @@
         "target": "廣設不斷更新適合兒童少年安全及身心發展的休閒場所",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "就任前同口徑資料尚未取得。",
-        "actual": "2025年底公園附設兒童遊戲場3193家，707家有身障兒童設施。",
+        "actual": "CRC統計索引載2025年底公園附設兒童遊戲場3,193家，其中707家設有身障兒童使用設施。",
         "attribution": "任內公開資料；實際新增成果及歸因仍待核。",
-        "gap": "設施數不代表任內新增、安全合格或適齡品質。",
-        "status": "已有相關證據／成果待核",
+        "gap": "全國累計設施不是任內新增或改善數；不能證明安全性及定期更新。須核逐年新增、改善、檢驗紀錄。",
+        "status": "有既有設施統計線索",
         "sources": [
           {
-            "name": "社家署｜兒少統計",
+            "name": "衛福部CRC｜公園附設兒童遊戲場統計",
             "url": "https://crc.sfaa.gov.tw/%28X%281%29S%280wf2phdii5jrq5ajgqml42gv%29%29/Statistics/Detail/249",
-            "date": "2025年12月",
-            "proof": "公園附設兒童遊戲場3193家，707家提供身障兒童遊戲設施。",
-            "kind": "相關證據"
+            "date": "2025/12統計",
+            "proof": "索引記載3,193家遊戲場、707家提供身障兒童設施。",
+            "kind": "待核線索",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "2025年底公園附設兒童遊戲場3193家，707家有身障兒童設施。",
+          "gap": "設施數不代表任內新增、安全合格或適齡品質。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7867
+      "public_display_note": "V7.2：有既有設施統計線索；全國累計設施不是任內新增或改善數；不能證明安全性及定期更新。須核逐年新增、改善、檢驗紀錄。",
+      "public_count_key": 7867,
+      "pending_audit_v71": {
+        "review_level": "上一批搜尋摘錄（本輪未重讀）",
+        "verification_test": "新增及更新遊戲場逐年清冊、適齡與安全檢驗、無障礙設施",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 7867,
+        "title": "兒少安全休閒場所",
+        "original": "廣設不斷更新適合兒童少年安全及身心發展的休閒場所",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "有既有設施統計線索",
+        "finding": "CRC統計索引載2025年底公園附設兒童遊戲場3,193家，其中707家設有身障兒童使用設施。",
+        "limit": "全國累計設施不是任內新增或改善數；不能證明安全性及定期更新。須核逐年新增、改善、檢驗紀錄。",
+        "review_level": "V7.2 搜尋摘錄（原文未取得）",
+        "sources": [
+          {
+            "name": "衛福部CRC｜公園附設兒童遊戲場統計",
+            "url": "https://crc.sfaa.gov.tw/%28X%281%29S%280wf2phdii5jrq5ajgqml42gv%29%29/Statistics/Detail/249",
+            "date": "2025/12統計",
+            "proof": "索引記載3,193家遊戲場、707家提供身障兒童設施。",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）",
+            "kind": "待核線索"
+          }
+        ],
+        "prior_review_level": "上一批搜尋摘錄（本輪未重讀）",
+        "prior_finding": "統計索引列2025年12月3,193家公園附設兒童遊戲場，707家有身障兒童設施；缺就任前比較與安全檢查資料。",
+        "verification_test": "新增及更新遊戲場逐年清冊、適齡與安全檢驗、無障礙設施",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7929,
@@ -1665,7 +1763,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7929
+      "public_count_key": 7929,
+      "pending_audit_v71": {
+        "review_level": "上一批正文相關段落（本輪未重讀）",
+        "verification_test": "憲章正式通過或公布文本、主管機關及政策健康影響評估機制",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7936,
@@ -2046,10 +2150,10 @@
         "target": "提供學生國際化的學習環境，提升國際溝通力與跨國移動力",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "就任前同口徑基準尚未取得。",
-        "actual": "國教署公布2026年臺越跨校交流等案例，雙語計畫亦已規劃下一階段。",
+        "actual": "國教署2026/05/21公布114學年度補助352校、約1億559萬元，含國小至高中；具體列出赴美、赴日及接待越南學生的案例。",
         "attribution": "任內公開資料；不能由此推定全部成果為本任新增。",
-        "gap": "全國參與人數、跨國移動及能力提升待核。",
-        "status": "已有相關證據／成果待核",
+        "gap": "補助不等於全校學生出國；跨國移動能力、外語成果與偏鄉覆蓋尚待比較。原制度起始日待核。",
+        "status": "已有雙向國際交流實例",
         "sources": [
           {
             "name": "教育部國教署｜新住民子女國際交流",
@@ -2064,13 +2168,60 @@
             "date": "2026年",
             "proof": "延續2021–2025年計畫，規劃大專英語力、國高中雙語環境與技職職場英語。",
             "kind": "相關證據"
+          },
+          {
+            "name": "教育部｜國際教育雙向實體交流",
+            "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=87F4A5E6886F3C3B",
+            "date": "2026/05/21",
+            "proof": "補助校數、經費及雙向交流案例。",
+            "locator": "正文第1–4段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "國教署公布2026年臺越跨校交流等案例，雙語計畫亦已規劃下一階段。",
+          "gap": "全國參與人數、跨國移動及能力提升待核。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7903
+      "public_display_group": "doing",
+      "public_display_note": "V7.2：已有雙向國際交流實例；補助不等於全校學生出國；跨國移動能力、外語成果與偏鄉覆蓋尚待比較。原制度起始日待核。",
+      "public_count_key": 7903,
+      "pending_audit_v71": {
+        "review_level": "上一批搜尋摘錄（本輪未重讀）",
+        "verification_test": "國際交流學校與學生數、偏鄉涵蓋及跨國移動成果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 7903,
+        "title": "學生國際化學習與移動力",
+        "original": "提供學生國際化的學習環境，提升國際溝通力與跨國移動力",
+        "before": "unknown",
+        "after": "doing",
+        "stage": "已有雙向國際交流實例",
+        "finding": "國教署2026/05/21公布114學年度補助352校、約1億559萬元，含國小至高中；具體列出赴美、赴日及接待越南學生的案例。",
+        "limit": "補助不等於全校學生出國；跨國移動能力、外語成果與偏鄉覆蓋尚待比較。原制度起始日待核。",
+        "review_level": "V7.2 已閱讀來源正文相關段落",
+        "sources": [
+          {
+            "name": "教育部｜國際教育雙向實體交流",
+            "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=87F4A5E6886F3C3B",
+            "date": "2026/05/21",
+            "proof": "補助校數、經費及雙向交流案例。",
+            "locator": "正文第1–4段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
+          }
+        ],
+        "prior_review_level": "上一批搜尋摘錄（本輪未重讀）",
+        "prior_finding": "教育部索引說明114學年度新豐高中、後壁高中及長榮大學與越南師生進行5天交流；原頁未重開。",
+        "verification_test": "國際交流學校與學生數、偏鄉涵蓋及跨國移動成果",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7910,
@@ -2341,7 +2492,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7916
+      "public_count_key": 7916,
+      "pending_audit_v71": {
+        "review_level": "上一批正文相關段落（本輪未重讀）",
+        "verification_test": "業師名冊、聘用經費、課程時數、參與校系與前期差額",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8154,
@@ -2397,7 +2554,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8154
+      "public_count_key": 8154,
+      "pending_audit_v71": {
+        "review_level": "上一批正文相關段落（本輪未重讀）",
+        "verification_test": "指定淨零平台核定、啟用、跨部會研發案與技術成果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7921,
@@ -2992,7 +3155,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7930
+      "public_count_key": 7930,
+      "pending_audit_v71": {
+        "review_level": "上一批正文相關段落（本輪未重讀）",
+        "verification_test": "醫學教育課程改革、基礎研究經費、臨床及國際交流名單",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8159,
@@ -3382,7 +3551,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8118
+      "public_count_key": 8118,
+      "pending_audit_v71": {
+        "review_level": "上一批正文相關段落（本輪未重讀）",
+        "verification_test": "智慧醫療專案KPI、品質、等候時間、成本及整合服務資料",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7968,
@@ -3501,7 +3676,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8043
+      "public_count_key": 8043,
+      "pending_audit_v71": {
+        "review_level": "上一批正文相關段落（本輪未重讀）",
+        "verification_test": "健保雲端資料覆蓋率、審查時間、查核案件及改善結果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7971,
@@ -3681,10 +3862,10 @@
         "target": "文化教育向下扎根",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "前任已設藝文體驗及文化教育制度。",
-        "actual": "2026/11/17公報索引顯示文化體驗內容徵選補助作業要點修正，文化部與教育部共同推動。",
+        "actual": "行政院公報索引載2026/11/17文化體驗內容徵選補助要點修正；學校公告索引亦載2026年文化體驗媒合。",
         "attribution": "本任修正線索；完整條文尚未開啟核對。",
-        "gap": "須核對修正前後差異、核定學校及學生參與數；不因搜尋摘錄直接改類。",
-        "status": "有補助要點修正線索",
+        "gap": "既有跨部會計畫不等於本任新創；未讀公報原文，待核修正內容、核定案及實際學生受益。",
+        "status": "補助修正及媒合線索",
         "sources": [
           {
             "name": "全國法規資料庫｜文化藝術獎助及促進條例",
@@ -3695,18 +3876,26 @@
             "access": "沿用前版；本輪未重開"
           },
           {
-            "name": "行政院公報｜文化體驗內容徵選補助作業要點修正",
+            "name": "行政院公報｜文化體驗內容補助要點",
             "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032212/ch05/type2/gov46/num17/Eg.htm",
             "date": "2026/11/17",
-            "proof": "公報摘錄載文化部與教育部共同推動文化體驗教育，修正補助要點；尚未取得完整條文。",
-            "kind": "相關證據",
-            "access": "本輪僅取得官方搜尋摘錄；原頁未能開啟"
+            "proof": "索引載修正及文化教育資源整合。",
+            "kind": "待核線索",
+            "access": "本輪僅取得官方搜尋摘錄；原頁未能開啟",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "2026/11/17公報索引顯示文化體驗內容徵選補助作業要點修正，文化部與教育部共同推動。",
+          "gap": "須核對修正前後差異、核定學校及學生參與數；不因搜尋摘錄直接改類。",
+          "status": "有補助要點修正線索",
+          "review_date": "2026/11/30"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V7.0：有補助要點修正線索；不等於完整履約。",
+      "public_display_note": "V7.2：補助修正及媒合線索；既有跨部會計畫不等於本任新創；未讀公報原文，待核修正內容、核定案及實際學生受益。",
       "public_count_key": 7974,
       "review_v70": {
         "date": "2026-11-30",
@@ -3735,6 +3924,38 @@
           "review_date": "2026/11/30"
         },
         "source_scope": "本輪新增來源分別標示已讀官網／搜尋摘錄，既有來源未全面複核"
+      },
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "文化體驗核定學校、學生與課程數、偏鄉覆蓋及修正前後",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 7974,
+        "title": "文化教育向下扎根",
+        "original": "文化教育向下扎根",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "補助修正及媒合線索",
+        "finding": "行政院公報索引載2026/11/17文化體驗內容徵選補助要點修正；學校公告索引亦載2026年文化體驗媒合。",
+        "limit": "既有跨部會計畫不等於本任新創；未讀公報原文，待核修正內容、核定案及實際學生受益。",
+        "review_level": "V7.2 搜尋摘錄（原文未取得）",
+        "sources": [
+          {
+            "name": "行政院公報｜文化體驗內容補助要點",
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032212/ch05/type2/gov46/num17/Eg.htm",
+            "date": "2026/11/17",
+            "proof": "索引載修正及文化教育資源整合。",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）",
+            "kind": "待核線索"
+          }
+        ],
+        "prior_review_level": "僅前版資料盤點；待外部複核",
+        "prior_finding": "本輪未新增外部可核驗資料；下列為前版查核線索。",
+        "verification_test": "文化體驗核定學校、學生與課程數、偏鄉覆蓋及修正前後",
+        "date": "2026/12/01"
       }
     },
     {
@@ -4044,6 +4265,12 @@
           "merge_note": "僅補充證據，未比對V6.7原卡，不變更原分類或總體比例。"
         },
         "source_scope": "部分為V6.8前輪查閱紀錄；僅標示本輪重開者為本輪已讀。"
+      },
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "原計畫驗收決算、後續智慧館舍計畫及審計改善追蹤",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
       }
     },
     {
@@ -4107,7 +4334,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7979
+      "public_count_key": 7979,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "場館軟硬體升級項目、驗收、使用率及營運成效",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7980,
@@ -4163,7 +4396,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7980
+      "public_count_key": 7980,
+      "pending_audit_v71": {
+        "review_level": "上一批搜尋摘錄（本輪未重讀）",
+        "verification_test": "社造4.0計畫核定、據點、補助、社群實際服務",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7982,
@@ -4226,7 +4465,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7982
+      "public_count_key": 7982,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "台流產業投資實撥、文化內容收入、傳承及再生計畫",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7984,
@@ -4282,7 +4527,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7984
+      "public_count_key": 7984,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "公媒與國際頻道預決算、內容產出、觸及及前期比較",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7985,
@@ -4338,7 +4589,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7985
+      "public_count_key": 7985,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "媒體中心的可核對定義、國際媒體進駐、人才與跨境市場指標",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8128,
@@ -4379,10 +4636,10 @@
         "target": "運用照顧科技的創新，提供雲端數位化診療服務，以及長者居家遠距照護。",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "既有長照照顧科技與遠距醫療制度，前期涵蓋率未取得。",
-        "actual": "2025/06/19公告智慧輔具租賃，2026/07/01施行；包含安全看視等類別。",
+        "actual": "衛福部2026/07/01宣布智慧輔具全租賃新制上路，第一批17件產品經審議；每3年6萬元額度為新增選項，與既有4萬元選項二擇一。",
         "attribution": "本任長照給付制度擴充；不直接等同遠距診療。",
-        "gap": "尚未取得原承諾所指雲端診療及長者居家遠距照護服務的專屬收案與覆蓋數據；維持待核。",
-        "status": "智慧輔具有進展；遠距診療待核",
+        "gap": "安全看視等輔具是照顧科技措施，不能代替雲端診療；長者居家遠距診療、實際使用人數及品質仍須另核。",
+        "status": "照顧科技制度已上路；遠距診療待核",
         "sources": [
           {
             "name": "衛福部｜長照3.0",
@@ -4407,12 +4664,27 @@
             "proof": "首批17項產品通過審議；每3年最高6萬元含居家無障礙改善最高2萬元，與傳統方案二擇一。",
             "kind": "相關證據",
             "access": "本輪僅取得官方搜尋摘錄；原頁未能開啟"
+          },
+          {
+            "name": "衛福部｜智慧科技輔具全租賃新制",
+            "url": "https://www.mohw.gov.tw/cp-16-87062-1.html",
+            "date": "2026/07/01",
+            "proof": "新制開始、首批產品、額度與適用類型。",
+            "locator": "正文第1–3段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "2025/06/19公告智慧輔具租賃，2026/07/01施行；包含安全看視等類別。",
+          "gap": "尚未取得原承諾所指雲端診療及長者居家遠距照護服務的專屬收案與覆蓋數據；維持待核。",
+          "status": "智慧輔具有進展；遠距診療待核",
+          "review_date": "2026/11/30"
+        }
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V7.0：智慧輔具有進展；遠距診療待核；不等於完整履約。",
+      "public_display_group": "doing",
+      "public_display_note": "V7.2：照顧科技制度已上路；遠距診療待核；安全看視等輔具是照顧科技措施，不能代替雲端診療；長者居家遠距診療、實際使用人數及品質仍須另核。",
       "public_count_key": 8128,
       "review_v70": {
         "date": "2026-11-30",
@@ -4441,6 +4713,38 @@
           "review_date": "2026/11/30"
         },
         "source_scope": "本輪新增來源分別標示已讀官網／搜尋摘錄，既有來源未全面複核"
+      },
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "長者遠距診療及居家照護收案數、適用條件、服務院所與結果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 8128,
+        "title": "照顧科技及遠距照護",
+        "original": "運用照顧科技的創新，提供雲端數位化診療服務，以及長者居家遠距照護。",
+        "before": "unknown",
+        "after": "doing",
+        "stage": "照顧科技制度已上路；遠距診療待核",
+        "finding": "衛福部2026/07/01宣布智慧輔具全租賃新制上路，第一批17件產品經審議；每3年6萬元額度為新增選項，與既有4萬元選項二擇一。",
+        "limit": "安全看視等輔具是照顧科技措施，不能代替雲端診療；長者居家遠距診療、實際使用人數及品質仍須另核。",
+        "review_level": "V7.2 已閱讀來源正文相關段落",
+        "sources": [
+          {
+            "name": "衛福部｜智慧科技輔具全租賃新制",
+            "url": "https://www.mohw.gov.tw/cp-16-87062-1.html",
+            "date": "2026/07/01",
+            "proof": "新制開始、首批產品、額度與適用類型。",
+            "locator": "正文第1–3段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
+          }
+        ],
+        "prior_review_level": "僅前版資料盤點；待外部複核",
+        "prior_finding": "本輪未新增外部可核驗資料；下列為前版查核線索。",
+        "verification_test": "長者遠距診療及居家照護收案數、適用條件、服務院所與結果",
+        "date": "2026/12/01"
       }
     },
     {
@@ -4646,10 +4950,10 @@
         "target": "設置常設性的司法改革委員會。",
         "deadline": "READr收錄文字未明訂期限",
         "baseline": "2016–2017年司改國是會議及既有改革追蹤機制，並非承諾新設委員會。",
-        "actual": "民間司改會2024/05/16呼籲於總統府成立常設機制，2026/01/08再呼籲重啟對話。這是民團觀點與主張，不是政府確認未設立的文件。",
+        "actual": "民間司改會2026/01/08公開要求履行選前承諾並重啟司法改革社會對話。",
         "attribution": "既有司法改革措施不能直接代替成立新委員會的證據。",
-        "gap": "尚缺政府設置命令、委員名單、會議紀錄或官方明確說明；原承諾完整逐字稿亦待核。不能斷言沒有成立或完全沒做。",
-        "status": "現有證據不足以確認原承諾",
+        "gap": "屬民團評估及倡議，不是政府未成立委員會的正式證明。須再查總統府設置要點、名單、會議與官方回應。",
+        "status": "已核對民團意見；設置狀態待核",
         "sources": [
           {
             "name": "民間司改會｜請問賴總統司法改革怎麼改",
@@ -4659,20 +4963,28 @@
             "kind": "本輪開啟民間團體原始聲明"
           },
           {
-            "name": "民間司改會｜司法節前夕聲明",
+            "name": "民間司改會｜司法節前夕新聞稿",
             "url": "https://www.jrf.org.tw/articles/3112",
             "date": "2026/01/08",
-            "proof": "民團呼籲重啟對話；非政府確認。",
-            "kind": "本輪開啟民間團體原始聲明"
+            "proof": "民團要求重啟對話並提出司改意見。",
+            "kind": "政策證據",
+            "locator": "正文前段及四點呼籲",
+            "reading_status": "V7.2 已閱讀來源正文相關段落"
           }
         ],
-        "review_date": "2026/11/30",
+        "review_date": "2026/12/01",
         "review_batch": "5.10",
         "evidence_scope": "本輪取得相關公開證據；原始承諾其餘部分依缺口欄判讀",
-        "evidence_origin": "V6.7 局部重新核對；見各來源查閱層級"
+        "evidence_origin": "V6.7 局部重新核對；見各來源查閱層級",
+        "v72_previous": {
+          "actual": "民間司改會2024/05/16呼籲於總統府成立常設機制，2026/01/08再呼籲重啟對話。這是民團觀點與主張，不是政府確認未設立的文件。",
+          "gap": "尚缺政府設置命令、委員名單、會議紀錄或官方明確說明；原承諾完整逐字稿亦待核。不能斷言沒有成立或完全沒做。",
+          "status": "現有證據不足以確認原承諾",
+          "review_date": "2026/11/30"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.7 局部重新核對",
+      "public_display_note": "V7.2：已核對民團意見；設置狀態待核；屬民團評估及倡議，不是政府未成立委員會的正式證明。須再查總統府設置要點、名單、會議與官方回應。",
       "public_count_key": 8992,
       "prior_review_v66": {
         "title": "常設司法改革委員會",
@@ -4726,6 +5038,38 @@
         ],
         "result": "尚未取得常設委員會成立的直接文件",
         "limitation": "尚缺政府設置命令、委員名單、會議紀錄或官方明確說明；原承諾完整逐字稿亦待核。不能斷言沒有成立或完全沒做。"
+      },
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "常設委員會設置命令、組織規程、名單、會議紀錄；核對原發言",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 8992,
+        "title": "常設司法改革委員會",
+        "original": "設置常設性的司法改革委員會。",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "已核對民團意見；設置狀態待核",
+        "finding": "民間司改會2026/01/08公開要求履行選前承諾並重啟司法改革社會對話。",
+        "limit": "屬民團評估及倡議，不是政府未成立委員會的正式證明。須再查總統府設置要點、名單、會議與官方回應。",
+        "review_level": "V7.2 已閱讀來源正文相關段落",
+        "sources": [
+          {
+            "name": "民間司改會｜司法節前夕新聞稿",
+            "url": "https://www.jrf.org.tw/articles/3112",
+            "date": "2026/01/08",
+            "proof": "民團要求重啟對話並提出司改意見。",
+            "locator": "正文前段及四點呼籲",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
+          }
+        ],
+        "prior_review_level": "僅前版資料盤點；待外部複核",
+        "prior_finding": "本輪未新增外部可核驗資料；下列為前版查核線索。",
+        "verification_test": "常設委員會設置命令、組織規程、名單、會議紀錄；核對原發言",
+        "date": "2026/12/01"
       }
     },
     {
@@ -4789,7 +5133,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7862
+      "public_count_key": 7862,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "雙多邊合作簽署及實施、合作成果；區分外交願景與可驗證行動",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7896,
@@ -4845,7 +5195,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7896
+      "public_count_key": 7896,
+      "pending_audit_v71": {
+        "review_level": "上一批搜尋摘錄（本輪未重讀）",
+        "verification_test": "任內性平課程、教師培訓、校園空間工程及通報處理資料",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8041,
@@ -4901,7 +5257,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8041
+      "public_count_key": 8041,
+      "pending_audit_v71": {
+        "review_level": "上一批正文相關段落（本輪未重讀）",
+        "verification_test": "文化活動及政策參與可記錄；族群認同須具同口徑調查，避免主觀評分",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8040,
@@ -4957,7 +5319,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8040
+      "public_count_key": 8040,
+      "pending_audit_v71": {
+        "review_level": "上一批正文相關段落（本輪未重讀）",
+        "verification_test": "國際客家組織、交流機制、跨國合作及客觀中心地位指標",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7905,
@@ -5395,7 +5763,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 9030
+      "public_count_key": 9030,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "原發言所指癌醫計畫身分、任內許可或經費及具體支持文件",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7938,
@@ -5789,7 +6163,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8104
+      "public_count_key": 8104,
+      "pending_audit_v71": {
+        "review_level": "上一批正文相關段落（本輪未重讀）",
+        "verification_test": "學士後專班核定與招生簡章、報名資格、學員與轉職成果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8105,
@@ -5912,7 +6292,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8103
+      "public_count_key": 8103,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "核定與建置產線分列、驗收、實作課程與使用學生數",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8102,
@@ -6106,10 +6492,10 @@
         "target": "健全健保財務，保障民眾醫療權益",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "健保及安全準備制度既有。",
-        "actual": "健保會推估2027年底安全準備819億元（1.01個月）；立院評估另指出2028年可能用罄。",
+        "actual": "衛福部搜尋摘錄載2027年度健保總額協商10,434.47億元；在費率5.17%、總額增長5.5%假設下，預估年底安全準備819億元（1.01個月）。",
         "attribution": "任內財務協商及監督；不可將推估當實際餘額。",
-        "gap": "兩者均為不同時間及假設下的推估，不是決算；長期財務與民眾權益須另核。",
-        "status": "已有相關證據／成果待核",
+        "gap": "是推估而非決算；接近法定下限，不等同財務健全。原頁未開啟；需核最新決算與不同情境推估。",
+        "status": "取得協商與財務試算線索",
         "sources": [
           {
             "name": "健保會｜116年度總額協商",
@@ -6124,13 +6510,60 @@
             "date": "2026年",
             "proof": "依2026/05/06推估，2028年底安全準備可能用罄；未納入特定韌性預算部分。",
             "kind": "相關證據"
+          },
+          {
+            "name": "衛福部｜116年度健保總額協商",
+            "url": "https://www.mohw.gov.tw/cp-7403-88068-1.html",
+            "date": "2026年9月（協商9/23）",
+            "proof": "總額協商及條件式財務試算。",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）",
+            "kind": "待核線索"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "健保會推估2027年底安全準備819億元（1.01個月）；立院評估另指出2028年可能用罄。",
+          "gap": "兩者均為不同時間及假設下的推估，不是決算；長期財務與民眾權益須另核。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7932
+      "public_display_note": "V7.2：取得協商與財務試算線索；是推估而非決算；接近法定下限，不等同財務健全。原頁未開啟；需核最新決算與不同情境推估。",
+      "public_count_key": 7932,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "健保安全準備實際決算、費率與給付、財務預測假設及權益影響",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 7932,
+        "title": "健全健保財務",
+        "original": "健全健保財務，保障民眾醫療權益",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "取得協商與財務試算線索",
+        "finding": "衛福部搜尋摘錄載2027年度健保總額協商10,434.47億元；在費率5.17%、總額增長5.5%假設下，預估年底安全準備819億元（1.01個月）。",
+        "limit": "是推估而非決算；接近法定下限，不等同財務健全。原頁未開啟；需核最新決算與不同情境推估。",
+        "review_level": "V7.2 搜尋摘錄（原文未取得）",
+        "sources": [
+          {
+            "name": "衛福部｜116年度健保總額協商",
+            "url": "https://www.mohw.gov.tw/cp-7403-88068-1.html",
+            "date": "2026年9月（協商9/23）",
+            "proof": "總額協商及條件式財務試算。",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）",
+            "kind": "待核線索"
+          }
+        ],
+        "prior_review_level": "僅前版資料盤點；待外部複核",
+        "prior_finding": "本輪未新增外部可核驗資料；下列為前版查核線索。",
+        "verification_test": "健保安全準備實際決算、費率與給付、財務預測假設及權益影響",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8119,
@@ -6489,7 +6922,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8157
+      "public_count_key": 8157,
+      "pending_audit_v71": {
+        "review_level": "上一批搜尋摘錄（本輪未重讀）",
+        "verification_test": "飲食、時尚、建築、交通、共享服務各領域的執行與碳減量",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8155,
@@ -6601,7 +7040,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8158
+      "public_count_key": 8158,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "國際諮詢顧問團設置文件、名單、會議與建議採納",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8146,
@@ -6640,10 +7085,10 @@
         "target": "深度節能，設立能源技術服務中心制定標準，協助台灣企業。",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "就任前同口徑資料尚未取得。",
-        "actual": "2026年5月經濟部公布能源診斷及節能管理相關措施。",
-        "attribution": "任內公開資料；實際新增成果及歸因仍待核。",
-        "gap": "指定中心是否設立、制定標準及企業服務數待核。",
-        "status": "已有相關證據／成果待核",
+        "actual": "中企署2026/06/24計畫頁提供訪廠節電減碳診斷、工作坊等；2026年公報索引另有ESCO獎勵要點修正。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "服務與獎勵不等於能源技術服務中心正式設立或制定標準，需中心組織及標準公告。 後續核對：中心成立、標準發布、企業診斷數及節能量。",
+        "status": "有企業節能診斷；指定中心待核",
         "sources": [
           {
             "name": "經濟部｜能源診斷及節能",
@@ -6651,13 +7096,44 @@
             "date": "2026/05/18",
             "proof": "能源診斷及節能措施。",
             "kind": "相關證據"
+          },
+          {
+            "name": "中企署｜專家診斷與淨零知識",
+            "url": "https://wwwcdn.sme.gov.tw/article-tw-2887-13883",
+            "date": "2026/06/24更新",
+            "kind": "執行或基準證據",
+            "proof": "企業診斷服務及申請條件。",
+            "reading_status": "正文相關段落",
+            "locator": "核心資源、輔導內容及申請條件"
+          },
+          {
+            "name": "行政院公報｜節能服務業獎勵要點",
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032162/ch04/type2/gov31/num6/Eg.htm",
+            "date": "2026年",
+            "kind": "執行或基準證據",
+            "proof": "獎勵要點索引，原頁未重開。",
+            "reading_status": "搜尋摘錄（原頁未重開）",
+            "locator": "ESCO及能源管理資訊系統"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "history_v71": {
+          "actual": "2026年5月經濟部公布能源診斷及節能管理相關措施。",
+          "gap": "指定中心是否設立、制定標準及企業服務數待核。",
+          "status": "已有相關證據／成果待核",
+          "baseline": "就任前同口徑資料尚未取得。",
+          "attribution": "任內公開資料；實際新增成果及歸因仍待核。"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8146
+      "public_display_note": "V7.1：有企業節能診斷；指定中心待核；服務與獎勵不等於能源技術服務中心正式設立或制定標準，需中心組織及標準公告。",
+      "public_count_key": 8146,
+      "pending_audit_v71": {
+        "review_level": "本輪正文相關段落",
+        "verification_test": "中心成立、標準發布、企業診斷數及節能量",
+        "stage": "有企業節能診斷；指定中心待核",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8160,
@@ -6759,10 +7235,10 @@
         "target": "深度節能，擴大綠色金融，邀請金融單位、信保基金投入。",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "2017年起已有綠色金融方案，2022年推出3.0。",
-        "actual": "金管會2024/10/29推出綠色及轉型金融行動方案。",
+        "actual": "中央社2024/10/29報導金管會推動新版金融方案，國發會研議提高國家融資保證成數。",
         "attribution": "本任發布後續方案；實際投融資另計。",
-        "gap": "信保基金專案、實際保證額、節能成果須另查。",
-        "status": "已有相關證據／成果待核",
+        "gap": "國家融資保證機制不等同中小企業信用保證基金；尚無深度節能專案的信保承作或融資成果，保留待核。",
+        "status": "已見金融方案；特定節能與信保待核",
         "sources": [
           {
             "name": "金管會｜綠色及轉型金融行動方案",
@@ -6770,13 +7246,60 @@
             "date": "2024/10/29",
             "proof": "發布綠色及轉型金融方案，導引民間資金至低碳技術及轉型。",
             "kind": "相關證據"
+          },
+          {
+            "name": "中央社｜綠色及轉型金融行動方案",
+            "url": "https://netzero.cna.com.tw/news/202410290370/",
+            "date": "2024/10/29",
+            "proof": "報導金管會公布新方案，含授信認定及融資保證研議；2028年納入金檢為規劃。",
+            "locator": "正文第1–8段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "金管會2024/10/29推出綠色及轉型金融行動方案。",
+          "gap": "信保基金專案、實際保證額、節能成果須另查。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8148
+      "public_display_note": "V7.2：已見金融方案；特定節能與信保待核；國家融資保證機制不等同中小企業信用保證基金；尚無深度節能專案的信保承作或融資成果，保留待核。",
+      "public_count_key": 8148,
+      "pending_audit_v71": {
+        "review_level": "上一批搜尋摘錄（本輪未重讀）",
+        "verification_test": "節能專案融資、信保承作及保證額、ESCO節能成果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 8148,
+        "title": "擴大綠色金融及信保支持",
+        "original": "深度節能，擴大綠色金融，邀請金融單位、信保基金投入。",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "已見金融方案；特定節能與信保待核",
+        "finding": "中央社2024/10/29報導金管會推動新版金融方案，國發會研議提高國家融資保證成數。",
+        "limit": "國家融資保證機制不等同中小企業信用保證基金；尚無深度節能專案的信保承作或融資成果，保留待核。",
+        "review_level": "V7.2 已閱讀來源正文相關段落",
+        "sources": [
+          {
+            "name": "中央社｜綠色及轉型金融行動方案",
+            "url": "https://netzero.cna.com.tw/news/202410290370/",
+            "date": "2024/10/29",
+            "proof": "報導金管會公布新方案，含授信認定及融資保證研議；2028年納入金檢為規劃。",
+            "locator": "正文第1–8段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
+          }
+        ],
+        "prior_review_level": "上一批搜尋摘錄（本輪未重讀）",
+        "prior_finding": "金管會索引確認2024/10/29推出綠色及轉型金融行動方案；原頁403，尚需節能專案信保資料。",
+        "verification_test": "節能專案融資、信保承作及保證額、ESCO節能成果",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8176,
@@ -6942,10 +7465,10 @@
         "target": "增進兒少生活協助與健康維護，協助地方政府建立單一窗口服務，進行整合各項補助措施",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "前期已有社福中心。",
-        "actual": "政府入口網列社福中心作為家庭福利服務窗口，並彙整兒少生活及醫療補助。",
-        "attribution": "相關服務窗口，非全部補助整合證據。",
-        "gap": "尚未核實22縣市是否整合全部兒少補助至同一申辦窗口。",
-        "status": "已有相關證據／成果待核",
+        "actual": "行政院資料列2025年156處社福服務中心；截至2025/06守護家庭小衛星服務9702個家庭，並列特殊境遇家庭生活、教育、醫療等扶助。社安網2018年起已建立。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "可證整合資源及支持措施存在，但未核實22縣市所有兒少生活、健康補助是否由單一窗口整合；不得說沒有兒少服務。 後續核對：22縣市兒少補助窗口流程、整合項目、實際申請與轉介。",
+        "status": "有社福整合窗口與兒少支持證據",
         "sources": [
           {
             "name": "政府入口網｜家庭支持及兒少保護",
@@ -6960,13 +7483,35 @@
             "date": "現行資料",
             "proof": "兒少生活、醫療及教育補助資訊。",
             "kind": "相關證據"
+          },
+          {
+            "name": "行政院｜兒童及少年福利",
+            "url": "https://www.ey.gov.tw/state/98B78B731CEF2DDE/1ab65fda-6da2-468d-998f-227ee84fdd30",
+            "date": "統計至2025/06等",
+            "kind": "執行或基準證據",
+            "proof": "社福中心與家庭支持實績；不證明單一申辦窗口。",
+            "reading_status": "正文相關段落",
+            "locator": "家庭支持、托育及兒少服務"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "history_v71": {
+          "actual": "政府入口網列社福中心作為家庭福利服務窗口，並彙整兒少生活及醫療補助。",
+          "gap": "尚未核實22縣市是否整合全部兒少補助至同一申辦窗口。",
+          "status": "已有相關證據／成果待核",
+          "baseline": "前期已有社福中心。",
+          "attribution": "相關服務窗口，非全部補助整合證據。"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8174
+      "public_display_note": "V7.1：有社福整合窗口與兒少支持證據；可證整合資源及支持措施存在，但未核實22縣市所有兒少生活、健康補助是否由單一窗口整合；不得說沒有兒少服務。",
+      "public_count_key": 8174,
+      "pending_audit_v71": {
+        "review_level": "本輪正文相關段落",
+        "verification_test": "22縣市兒少補助窗口流程、整合項目、實際申請與轉介",
+        "stage": "有社福整合窗口與兒少支持證據",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8182,
@@ -7029,7 +7574,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8182
+      "public_count_key": 8182,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "ICTP／ITP服務資格、個案計畫與畢業／成年轉銜成果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8178,
@@ -7068,24 +7619,64 @@
         "target": "廣泛提供符合兒少身心發展的運動及遊樂場所",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "就任前同口徑資料尚未取得。",
-        "actual": "2025年底公園附設兒童遊戲場3193家，707家有身障兒童設施。",
+        "actual": "CRC統計索引載2025年底公園附設兒童遊戲場及部分身障設施數量。",
         "attribution": "任內公開資料；實際新增成果及歸因仍待核。",
-        "gap": "公園遊戲場數不涵蓋所有運動場所，前期同口徑基準待核。",
-        "status": "已有相關證據／成果待核",
+        "gap": "只涵蓋公園遊戲場，不含全部兒少運動場所；須核各地新增及年齡適切性與可近性。",
+        "status": "有遊戲場統計線索",
         "sources": [
           {
-            "name": "社家署｜兒少統計",
+            "name": "衛福部CRC｜公園附設兒童遊戲場統計",
             "url": "https://crc.sfaa.gov.tw/%28X%281%29S%280wf2phdii5jrq5ajgqml42gv%29%29/Statistics/Detail/249",
-            "date": "2025年12月",
-            "proof": "公園附設兒童遊戲場3193家，707家提供身障兒童遊戲設施。",
-            "kind": "相關證據"
+            "date": "2025/12統計",
+            "proof": "索引記載3,193家遊戲場、707家提供身障兒童設施。",
+            "kind": "待核線索",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "2025年底公園附設兒童遊戲場3193家，707家有身障兒童設施。",
+          "gap": "公園遊戲場數不涵蓋所有運動場所，前期同口徑基準待核。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8178
+      "public_display_note": "V7.2：有遊戲場統計線索；只涵蓋公園遊戲場，不含全部兒少運動場所；須核各地新增及年齡適切性與可近性。",
+      "public_count_key": 8178,
+      "pending_audit_v71": {
+        "review_level": "上一批搜尋摘錄（本輪未重讀）",
+        "verification_test": "運動及遊樂場所分列、年度新增、無障礙與安全檢驗",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 8178,
+        "title": "兒少運動及遊樂場所",
+        "original": "廣泛提供符合兒少身心發展的運動及遊樂場所",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "有遊戲場統計線索",
+        "finding": "CRC統計索引載2025年底公園附設兒童遊戲場及部分身障設施數量。",
+        "limit": "只涵蓋公園遊戲場，不含全部兒少運動場所；須核各地新增及年齡適切性與可近性。",
+        "review_level": "V7.2 搜尋摘錄（原文未取得）",
+        "sources": [
+          {
+            "name": "衛福部CRC｜公園附設兒童遊戲場統計",
+            "url": "https://crc.sfaa.gov.tw/%28X%281%29S%280wf2phdii5jrq5ajgqml42gv%29%29/Statistics/Detail/249",
+            "date": "2025/12統計",
+            "proof": "索引記載3,193家遊戲場、707家提供身障兒童設施。",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）",
+            "kind": "待核線索"
+          }
+        ],
+        "prior_review_level": "上一批搜尋摘錄（本輪未重讀）",
+        "prior_finding": "同一公園遊戲場統計適用於此項背景，不能重複算成兩套新增建設，運動場所另查。",
+        "verification_test": "運動及遊樂場所分列、年度新增、無障礙與安全檢驗",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8181,
@@ -7141,7 +7732,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8181
+      "public_count_key": 8181,
+      "pending_audit_v71": {
+        "review_level": "上一批正文相關段落（本輪未重讀）",
+        "verification_test": "住宿者返家可用臨短托、輔具與無障礙給付資格及使用量",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8183,
@@ -7197,7 +7794,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8183
+      "public_count_key": 8183,
+      "pending_audit_v71": {
+        "review_level": "上一批正文相關段落（本輪未重讀）",
+        "verification_test": "輕中度心智障礙青年適用規範、時段彈性、收案人數與服務據點",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8193,
@@ -7305,6 +7908,12 @@
         ],
         "result": "已有歷史調查，任內同口徑盛行率尚待核對",
         "limitation": "須取得2023報告原表及任內同口徑盛行率，確認四年起算日；另查成癮預防及處遇措施。不能以查獲案件數替代盛行率。"
+      },
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "2023物質使用調查原表、任內同年齡及地區定義調查、預防處遇實績",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
       }
     },
     {
@@ -7344,10 +7953,10 @@
         "target": "提升公共空間的高齡者友善環境",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "前任已推動高齡友善城市。",
-        "actual": "2026年國健署持續高齡友善城市政策與地方評選。",
-        "attribution": "政策延續；地方政府執行亦須區分。",
-        "gap": "公共空間改善數及無障礙合格率待核。",
-        "status": "已有相關證據／成果待核",
+        "actual": "國健署2026/03/26索引稱2025年352件參賽、49件獲獎。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "評選不等於公共空間實際改善總量；原頁未取得，需獲獎工程、驗收、無障礙覆蓋及前期對照。 後續核對：公共空間改善工程及驗收、無障礙指標、城市別覆蓋。",
+        "status": "有高齡友善城市評選線索",
         "sources": [
           {
             "name": "國健署｜高齡友善城市",
@@ -7357,18 +7966,33 @@
             "kind": "相關證據"
           },
           {
-            "name": "國健署｜2026健康城市暨高齡友善城市徵件",
+            "name": "國健署｜高齡友善城市徵件",
             "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=19957",
             "date": "2026/03/26",
-            "proof": "公布地方政府評選與交流活動。",
-            "kind": "相關證據"
+            "kind": "執行或基準證據",
+            "proof": "高齡友善城市評選線索。",
+            "reading_status": "搜尋摘錄（原頁未重開）",
+            "locator": "2025年352件參賽、49件獲獎"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "history_v71": {
+          "actual": "2026年國健署持續高齡友善城市政策與地方評選。",
+          "gap": "公共空間改善數及無障礙合格率待核。",
+          "status": "已有相關證據／成果待核",
+          "baseline": "前任已推動高齡友善城市。",
+          "attribution": "政策延續；地方政府執行亦須區分。"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8185
+      "public_display_note": "V7.1：有高齡友善城市評選線索；評選不等於公共空間實際改善總量；原頁未取得，需獲獎工程、驗收、無障礙覆蓋及前期對照。",
+      "public_count_key": 8185,
+      "pending_audit_v71": {
+        "review_level": "本輪搜尋摘錄／待原文",
+        "verification_test": "公共空間改善工程及驗收、無障礙指標、城市別覆蓋",
+        "stage": "有高齡友善城市評選線索",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8187,
@@ -7407,10 +8031,10 @@
         "target": "減少高齡者孤獨與孤立，強化弱勢家庭老人支持",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "前任已推動高齡友善城市。",
-        "actual": "2026年國健署持續高齡友善城市政策與地方評選。",
-        "attribution": "政策延續；地方政府執行亦須區分。",
-        "gap": "孤獨率、弱勢長者受益人數及支持服務成效待核。",
-        "status": "已有相關證據／成果待核",
+        "actual": "行政院2026/03/31公布2026–2027年規劃62.5億元，目標由7萬名服務對象擴至35萬名；預計訪查70萬人、擴大救援裝置，新增分級關懷及送餐。審計部摘錄指出2023年底列冊約5萬，與推估獨居人口有落差。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "計畫直接對應孤立及弱勢支持，但35萬服務、70萬訪查是目標；待決算、實際受益及孤獨感變化。 後續核對：實際訪查、列冊及服務人數、支出、孤獨感及弱勢長者服務。",
+        "status": "已公布擴大獨居老人服務計畫",
         "sources": [
           {
             "name": "國健署｜高齡友善城市",
@@ -7425,13 +8049,44 @@
             "date": "2026/03/26",
             "proof": "公布地方政府評選與交流活動。",
             "kind": "相關證據"
+          },
+          {
+            "name": "行政院｜擴大推動獨居老人服務",
+            "url": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/5dac7676-4dcc-4ff2-8340-01df3bbc0044",
+            "date": "2026/03/31",
+            "kind": "執行或基準證據",
+            "proof": "明確服務內容及目標。",
+            "reading_status": "正文相關段落",
+            "locator": "四大重點與服務目標"
+          },
+          {
+            "name": "審計部｜獨居老人列冊落差及改善",
+            "url": "https://www.audit.gov.tw/p/405-1000-12034%2Cc188.php?Lang=zh-tw",
+            "date": "2026/11（索引）",
+            "kind": "執行或基準證據",
+            "proof": "獨居人口掌握落差與改善追蹤，尚待原頁。",
+            "reading_status": "搜尋摘錄（原頁未重開）",
+            "locator": "2023年底列冊約5萬；擴大訪查仍待成果"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "history_v71": {
+          "actual": "2026年國健署持續高齡友善城市政策與地方評選。",
+          "gap": "孤獨率、弱勢長者受益人數及支持服務成效待核。",
+          "status": "已有相關證據／成果待核",
+          "baseline": "前任已推動高齡友善城市。",
+          "attribution": "政策延續；地方政府執行亦須區分。"
+        }
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8187
+      "public_display_group": "doing",
+      "public_display_note": "V7.1：已公布擴大獨居老人服務計畫；計畫直接對應孤立及弱勢支持，但35萬服務、70萬訪查是目標；待決算、實際受益及孤獨感變化。",
+      "public_count_key": 8187,
+      "pending_audit_v71": {
+        "review_level": "本輪正文相關段落",
+        "verification_test": "實際訪查、列冊及服務人數、支出、孤獨感及弱勢長者服務",
+        "stage": "已公布擴大獨居老人服務計畫",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8188,
@@ -7876,7 +8531,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8195
+      "public_count_key": 8195,
+      "pending_audit_v71": {
+        "review_level": "上一批正文相關段落（本輪未重讀）",
+        "verification_test": "畢業班專屬就學就業轉銜服務、低／中低收入資格及追蹤結果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8100,
@@ -8142,6 +8803,12 @@
           "review_date": "2026/11/30"
         },
         "source_scope": "本輪新增來源分別標示已讀官網／搜尋摘錄，既有來源未全面複核"
+      },
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "反詐宣導覆蓋、老人被害與財損、前後比較及其他因素",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
       }
     },
     {
@@ -8257,7 +8924,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 9071
+      "public_count_key": 9071,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "國防預算案、法定及決算分列；公開國安能力指標與限制",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 9072,
@@ -8313,7 +8986,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 9072
+      "public_count_key": 9072,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "供應鏈多元化、關鍵物資風險、合作協議與實際成果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 9073,
@@ -8369,7 +9048,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 9073
+      "public_count_key": 9073,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "民主夥伴合作協議、執行與延續；不以單一活動宣布安全目標完成",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 9076,
@@ -8668,7 +9353,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 9074
+      "public_count_key": 9074,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "雙方實際交流活動、互利及對等條件；區分單方邀請與雙方參與",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 9214,
@@ -9042,7 +9733,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7898
+      "public_count_key": 7898,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "弱勢學生輔導課程、關懷服務、涵蓋人數與學習結果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7900,
@@ -9726,10 +10423,10 @@
         "target": "持續改善醫療人員的工作條件，解決醫療各領域人力不足問題。",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "就任前同口徑基準尚未取得。",
-        "actual": "健康臺灣深耕計畫涵蓋工作條件；2026年全計畫補助253件。",
-        "attribution": "任內公開資料；不能由此推定全部成果為本任新增。",
-        "gap": "職類別留任率、工時、薪資及實際缺額待核；補助件數非人力改善結果。",
-        "status": "已有相關證據／成果待核",
+        "actual": "2026/05/08衛福部稱2024年7月核定四年275億元計畫，12項策略已啟動，包含每年47億元夜班獎勵、16億元護病比達標獎勵及3.6億元臨床導師。2023年已提出部分策略；2025年衛福部摘錄仍顯示部分醫院夜班未達標。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "屬護理職類政策行動，不等於全部醫療職類人力充足；核定、編列、發放及實際留任須分開。 後續核對：各醫療職類的缺額、留任率、工時、實領薪資與服務量。",
+        "status": "已有護理人力及工作條件措施",
         "sources": [
           {
             "name": "行政院｜健康臺灣深耕計畫",
@@ -9744,13 +10441,53 @@
             "date": "2026年",
             "proof": "2026年深耕法定預算約59.7億元、補助253件；撥款依契約辦理。",
             "kind": "相關證據"
+          },
+          {
+            "name": "衛福部｜三班護病比入法與護理人力",
+            "url": "https://www.mohw.gov.tw/cp-2704-86309-1.html",
+            "date": "2026/05/08",
+            "kind": "執行或基準證據",
+            "proof": "任內計畫核定與措施啟動。",
+            "reading_status": "正文相關段落",
+            "locator": "二、持續投資護理"
+          },
+          {
+            "name": "衛福部｜護理執業環境改善",
+            "url": "https://www.mohw.gov.tw/cp-6559-76213-1.html",
+            "date": "2023年",
+            "kind": "執行或基準證據",
+            "proof": "前任政策沿革，僅摘錄。",
+            "reading_status": "搜尋摘錄",
+            "locator": "前任已提出12項策略及夜班獎勵"
+          },
+          {
+            "name": "衛福部｜因應醫院壅塞",
+            "url": "https://www.mohw.gov.tw/cp-7181-81609-1.html",
+            "date": "2025年",
+            "kind": "執行或基準證據",
+            "proof": "達標率不足線索，僅摘錄。",
+            "reading_status": "搜尋摘錄",
+            "locator": "三班護病比達標率及夜班缺口"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "history_v71": {
+          "actual": "健康臺灣深耕計畫涵蓋工作條件；2026年全計畫補助253件。",
+          "gap": "職類別留任率、工時、薪資及實際缺額待核；補助件數非人力改善結果。",
+          "status": "已有相關證據／成果待核",
+          "baseline": "就任前同口徑基準尚未取得。",
+          "attribution": "任內公開資料；不能由此推定全部成果為本任新增。"
+        }
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7931
+      "public_display_group": "doing",
+      "public_display_note": "V7.1：已有護理人力及工作條件措施；屬護理職類政策行動，不等於全部醫療職類人力充足；核定、編列、發放及實際留任須分開。",
+      "public_count_key": 7931,
+      "pending_audit_v71": {
+        "review_level": "本輪正文相關段落",
+        "verification_test": "各醫療職類的缺額、留任率、工時、實領薪資與服務量",
+        "stage": "已有護理人力及工作條件措施",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7937,
@@ -10110,7 +10847,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7966
+      "public_count_key": 7966,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "行政院文化會報議程與決議、跨部會及地方合作追蹤",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7981,
@@ -10149,10 +10892,10 @@
         "target": "強化藝文工作者權益",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "已有文化藝術獎助法制。",
-        "actual": "現行條例設有勞動保障、承攬委任契約指導及特定採購保險規定。",
-        "attribution": "現行法源可確認，任內增量尚待核。",
-        "gap": "需查任內修法沿革、契約落實、投保及勞資爭議，不以既有法源證明本任新增。",
-        "status": "已有相關證據／成果待核",
+        "actual": "立法院2025年索引列2021年修法增權益保障專章；2024/07/22法制局研析指承攬委任契約指導原則有保障疑問。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "既有權益法源必須記錄；法制局研析不是新增保障或立法院正式立場。須取得本任新增措施、保費補助、投保或爭議處理實績。 後續核對：任內新增法規、契約保障、投保、申訴及勞動條件改善。",
+        "status": "已有前任權益法源及任內研析",
         "sources": [
           {
             "name": "全國法規資料庫｜文化藝術獎助及促進條例",
@@ -10160,13 +10903,44 @@
             "date": "查閱2026/11/30",
             "proof": "設有藝文勞動保障、文化教育、創作支持與文化科技規範。",
             "kind": "相關證據"
+          },
+          {
+            "name": "立法院法制局｜藝文契約權益研析",
+            "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=241997",
+            "date": "2024/07/22",
+            "kind": "執行或基準證據",
+            "proof": "任內公開研析、仍有權益保障討論空間。",
+            "reading_status": "正文相關段落",
+            "locator": "研析摘要；不代表立法院立場"
+          },
+          {
+            "name": "立法院｜藝文獎助法規沿革",
+            "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56086&pid=253448",
+            "date": "2025年",
+            "kind": "執行或基準證據",
+            "proof": "2021年法源沿革，僅摘錄。",
+            "reading_status": "搜尋摘錄",
+            "locator": "2021年權益保障專章、2023文創法"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "history_v71": {
+          "actual": "現行條例設有勞動保障、承攬委任契約指導及特定採購保險規定。",
+          "gap": "需查任內修法沿革、契約落實、投保及勞資爭議，不以既有法源證明本任新增。",
+          "status": "已有相關證據／成果待核",
+          "baseline": "已有文化藝術獎助法制。",
+          "attribution": "現行法源可確認，任內增量尚待核。"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7981
+      "public_display_note": "V7.1：已有前任權益法源及任內研析；既有權益法源必須記錄；法制局研析不是新增保障或立法院正式立場。須取得本任新增措施、保費補助、投保或爭議處理實績。",
+      "public_count_key": 7981,
+      "pending_audit_v71": {
+        "review_level": "本輪正文相關段落",
+        "verification_test": "任內新增法規、契約保障、投保、申訴及勞動條件改善",
+        "stage": "已有前任權益法源及任內研析",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7987,
@@ -10229,7 +11003,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7987
+      "public_count_key": 7987,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "跨國文化交流制度、核定專案、實際演出及年度比較",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7919,
@@ -10416,31 +11196,55 @@
         "target": "營造多元語言的文化權友善環境，既然是國家語言，那它應該可以在公務機關使用。",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "國家語言發展法與前期方案已存在。",
-        "actual": "2026年修正地方語言友善補助要點，文化部亦公開說明語言使用權。",
-        "attribution": "制度延續與任內修正。",
-        "gap": "尚未取得各公務機關實際可用語言、服務人次與申訴統計。",
-        "status": "已有相關證據／成果待核",
+        "actual": "2019年國家語言發展法第11條已保障公務程序使用國家語言並提供必要通譯；第16條允許甄選附語言能力條件。2026年地方語言友善補助要點索引有修正。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "法定權利是就任前基準；補助修正須全文核對，公務機關服務覆蓋與實際通譯人次仍待核。 後續核對：公務機關提供語言及通譯的服務清單、人次、申訴及改善。",
+        "status": "法律已有公務使用權；落實程度待核",
         "sources": [
-          {
-            "name": "文化部｜地方政府國家語言發展補助要點",
-            "url": "https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg032037%2Fch05%2Ftype2%2Fgov46%2Fnum10%2FEg.htm&metaid=163895",
-            "date": "2026/03/03",
-            "proof": "修正地方國家語言發展補助規則，納入語言友善環境及多元服務。",
-            "kind": "相關證據"
-          },
           {
             "name": "公共政策網路參與平台｜文化部回應",
             "url": "https://join.gov.tw/idea/detail/5ac494fa-25af-4e8d-a80a-87c8b55a9a7d",
             "date": "2026/08/04",
             "proof": "說明國家語言使用權及公共場域政策。",
             "kind": "相關證據"
+          },
+          {
+            "name": "全國法規資料庫｜國家語言發展法",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170143",
+            "date": "2019/01/09",
+            "kind": "執行或基準證據",
+            "proof": "第11、16條及公布日。",
+            "reading_status": "正文相關段落",
+            "locator": "第11條、16條"
+          },
+          {
+            "name": "行政院公報｜地方國家語言發展補助要點",
+            "url": "https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg032037%2Fch05%2Ftype2%2Fgov46%2Fnum10%2FEg.htm&metaid=163895",
+            "date": "2026年",
+            "kind": "執行或基準證據",
+            "proof": "任內修正線索，非原頁已讀。",
+            "reading_status": "搜尋摘錄（原頁未重開）",
+            "locator": "地方友善環境及公共服務規劃"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "history_v71": {
+          "actual": "2026年修正地方語言友善補助要點，文化部亦公開說明語言使用權。",
+          "gap": "尚未取得各公務機關實際可用語言、服務人次與申訴統計。",
+          "status": "已有相關證據／成果待核",
+          "baseline": "國家語言發展法與前期方案已存在。",
+          "attribution": "制度延續與任內修正。"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7972
+      "public_display_note": "V7.1：法律已有公務使用權；落實程度待核；法定權利是就任前基準；補助修正須全文核對，公務機關服務覆蓋與實際通譯人次仍待核。",
+      "public_count_key": 7972,
+      "pending_audit_v71": {
+        "review_level": "本輪正文相關段落",
+        "verification_test": "公務機關提供語言及通譯的服務清單、人次、申訴及改善",
+        "stage": "法律已有公務使用權；落實程度待核",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7983,
@@ -10496,7 +11300,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7983
+      "public_count_key": 7983,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "文化科技核定案、作品或服務上線、使用量及驗收",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8056,
@@ -10537,17 +11347,19 @@
         "target": "促進「AI產業化、產業AI化」：以可信賴AI為基礎，讓台灣成為印太AI創新服務領導樞紐。",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "就任前同口徑基準尚未取得。",
-        "actual": "已推動AI新十大建設，2027年總預算案列406億元。",
+        "actual": "經濟部2026/07/09公布輔導9,249家企業導入AI；總統府2026/01/07說明AI新十大建設及算力、關鍵技術布局。",
         "attribution": "任內公開資料；不能由此推定全部成果為本任新增。",
-        "gap": "預算案非實支；可信賴AI服務、國際市場地位與採用率待核。",
-        "status": "已有相關證據／成果待核",
+        "gap": "輔導家數非持續使用率；規劃產值及2040年目標均不能當成已實現成果。可信賴AI及印太領導地位仍待獨立比較。",
+        "status": "已有產業AI輔導及政策布局",
         "sources": [
           {
-            "name": "總統府｜2026行政院科技顧問會議",
+            "name": "總統府｜行政院科技顧問會議",
             "url": "https://www.president.gov.tw/News/39755",
-            "date": "2026年",
-            "proof": "說明AI新十大建設與關鍵研發、算力；2040年政策目標另列。",
-            "kind": "相關證據"
+            "date": "2026/01/07",
+            "proof": "總統說明AI新十大建設、算力及關鍵技術規劃；2040年人才及產值為目標。",
+            "kind": "政策證據",
+            "locator": "致詞前段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落"
           },
           {
             "name": "晶創臺灣推動辦公室｜SEMICON 2026",
@@ -10555,13 +11367,69 @@
             "date": "2026/09",
             "proof": "說明晶創臺灣及AI新十大建設；2027年AI預算案406億元。",
             "kind": "相關證據"
+          },
+          {
+            "name": "經濟部｜產業競爭力輔導團成果",
+            "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=123274",
+            "date": "2026/07/09",
+            "proof": "2025年10月成立跨部會輔導團；截至公告累計輔導9,249家企業導入AI，包含製造與服務業案例。323億元為預期產值。",
+            "locator": "新聞稿前4段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "已推動AI新十大建設，2027年總預算案列406億元。",
+          "gap": "預算案非實支；可信賴AI服務、國際市場地位與採用率待核。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8056
+      "public_display_group": "doing",
+      "public_display_note": "V7.2：已有產業AI輔導及政策布局；輔導家數非持續使用率；規劃產值及2040年目標均不能當成已實現成果。可信賴AI及印太領導地位仍待獨立比較。",
+      "public_count_key": 8056,
+      "pending_audit_v71": {
+        "review_level": "上一批搜尋摘錄（本輪未重讀）",
+        "verification_test": "AI服務與產業採用、可信賴AI制度、國際市場比較",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 8056,
+        "title": "AI產業化與產業AI化",
+        "original": "促進「AI產業化、產業AI化」：以可信賴AI為基礎，讓台灣成為印太AI創新服務領導樞紐。",
+        "before": "unknown",
+        "after": "doing",
+        "stage": "已有產業AI輔導及政策布局",
+        "finding": "經濟部2026/07/09公布輔導9,249家企業導入AI；總統府2026/01/07說明AI新十大建設及算力、關鍵技術布局。",
+        "limit": "輔導家數非持續使用率；規劃產值及2040年目標均不能當成已實現成果。可信賴AI及印太領導地位仍待獨立比較。",
+        "review_level": "V7.2 已閱讀來源正文相關段落",
+        "sources": [
+          {
+            "name": "經濟部｜產業競爭力輔導團成果",
+            "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=123274",
+            "date": "2026/07/09",
+            "proof": "2025年10月成立跨部會輔導團；截至公告累計輔導9,249家企業導入AI，包含製造與服務業案例。323億元為預期產值。",
+            "locator": "新聞稿前4段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
+          },
+          {
+            "name": "總統府｜行政院科技顧問會議",
+            "url": "https://www.president.gov.tw/News/39755",
+            "date": "2026/01/07",
+            "proof": "總統說明AI新十大建設、算力及關鍵技術規劃；2040年人才及產值為目標。",
+            "locator": "致詞前段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
+          }
+        ],
+        "prior_review_level": "上一批搜尋摘錄（本輪未重讀）",
+        "prior_finding": "國發會索引指出AI新十大建設下已啟用矽光子驗測平台與機器人研發中心等，原頁及啟用日仍需核對；不是已成印太領導樞紐。",
+        "verification_test": "AI服務與產業採用、可信賴AI制度、國際市場比較",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7967,
@@ -10837,7 +11705,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8055
+      "public_count_key": 8055,
+      "pending_audit_v71": {
+        "review_level": "上一批正文相關段落（本輪未重讀）",
+        "verification_test": "IC設計及製造產值、全球市占、技術節點及研發產出",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7969,
@@ -10893,7 +11767,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7969
+      "public_count_key": 7969,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "無形文化資產新增登錄、傳習、保存及再生專案完成",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7973,
@@ -11007,7 +11887,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7975
+      "public_count_key": 7975,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "藝文獎助實支與受益創作者、產業營收及前期比較",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7977,
@@ -11149,7 +12035,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7986
+      "public_count_key": 7986,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "台灣OTT平台海外營運據點、補助、訂戶及營收；區別作品上架",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8050,
@@ -11188,17 +12080,19 @@
         "target": "透過國際合作，於印太地區推動設置產業園區",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "就任前同口徑資料尚未取得。",
-        "actual": "2025年經濟部規劃菲律賓產業園區；2026年施政重點仍列海外科技產業園區。",
+        "actual": "中央社2025/03/19依經濟部送立法院業務報告，報導菲律賓產業園區規劃，仍須跨部會爭取土地、稅務等投資條件。",
         "attribution": "任內公開資料；實際新增成果及歸因仍待核。",
-        "gap": "尚未取得園區設立、土地契約、開工或進駐證據。",
-        "status": "已有相關證據／成果待核",
+        "gap": "此為媒體轉述部會報告，非簽約或工程完工。政府原始報告與合作協議尚待核；貿易投資中心不等同園區。",
+        "status": "已有園區規劃；尚未確認落地",
         "sources": [
           {
-            "name": "中央社｜菲律賓園區規劃",
+            "name": "中央社｜菲律賓產業園區規劃",
             "url": "https://www.cna.com.tw/news/afe/202503190367.aspx",
             "date": "2025/03/19",
-            "proof": "經濟部表示跨部會評估園區計畫。",
-            "kind": "相關證據"
+            "proof": "經濟部業務報告所述規劃與跨部會協調。",
+            "kind": "政策證據",
+            "locator": "正文第1–5段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落"
           },
           {
             "name": "經濟部｜施政重點",
@@ -11208,11 +12102,49 @@
             "kind": "相關證據"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "2025年經濟部規劃菲律賓產業園區；2026年施政重點仍列海外科技產業園區。",
+          "gap": "尚未取得園區設立、土地契約、開工或進駐證據。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8050
+      "public_display_group": "doing",
+      "public_display_note": "V7.2：已有園區規劃；尚未確認落地；此為媒體轉述部會報告，非簽約或工程完工。政府原始報告與合作協議尚待核；貿易投資中心不等同園區。",
+      "public_count_key": 8050,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "印太園區核定、土地、開工、進駐與實際投資",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 8050,
+        "title": "印太地區產業園區",
+        "original": "透過國際合作，於印太地區推動設置產業園區",
+        "before": "unknown",
+        "after": "doing",
+        "stage": "已有園區規劃；尚未確認落地",
+        "finding": "中央社2025/03/19依經濟部送立法院業務報告，報導菲律賓產業園區規劃，仍須跨部會爭取土地、稅務等投資條件。",
+        "limit": "此為媒體轉述部會報告，非簽約或工程完工。政府原始報告與合作協議尚待核；貿易投資中心不等同園區。",
+        "review_level": "V7.2 已閱讀來源正文相關段落",
+        "sources": [
+          {
+            "name": "中央社｜菲律賓產業園區規劃",
+            "url": "https://www.cna.com.tw/news/afe/202503190367.aspx",
+            "date": "2025/03/19",
+            "proof": "經濟部業務報告所述規劃與跨部會協調。",
+            "locator": "正文第1–5段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
+          }
+        ],
+        "prior_review_level": "僅前版資料盤點；待外部複核",
+        "prior_finding": "本輪未新增外部可核驗資料；下列為前版查核線索。",
+        "verification_test": "印太園區核定、土地、開工、進駐與實際投資",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8057,
@@ -11275,7 +12207,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8057
+      "public_count_key": 8057,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "指定研發平台成立文件、各科技領域研究成果及資源配置",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8066,
@@ -11338,7 +12276,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8066
+      "public_count_key": 8066,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "教育、醫療、交通、環境數位服務的上線與使用數據",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8071,
@@ -11377,10 +12321,10 @@
         "target": "擴大普惠金融，為所有階層和群體的金融需求提供服務，例如中低收入戶貸款、微型創業、偏鄉或農村等提供金融服務",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "就任前同口徑資料尚未取得。",
-        "actual": "2026年金管會公布金融包容性與數位金融推動方向。",
-        "attribution": "任內公開資料；實際新增成果及歸因仍待核。",
-        "gap": "未取得低收入戶、微型創業及偏鄉貸款分項實際成果。",
-        "status": "已有相關證據／成果待核",
+        "actual": "財政部施政說明列就學、微型創業、青年購屋優惠貸款及微型傷害保險等措施。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "可證金融可近性政策存在；未拆出低收入戶、偏鄉及農村本任新增服務量，不能直接證明擴大幅度。 後續核對：低收入戶、微型創業、偏鄉金融的核貸、承保、服務點及前期比較。",
+        "status": "有公股金融及微型保險制度",
         "sources": [
           {
             "name": "國家永續發展委員會｜金融科技發展",
@@ -11388,13 +12332,35 @@
             "date": "2026/02/20",
             "proof": "金管會說明金融科技2.0推動及後續優化監理沙盒。",
             "kind": "相關證據"
+          },
+          {
+            "name": "財政部｜落實行政院施政目標",
+            "url": "https://www.mof.gov.tw/singlehtml/127?cntId=68557",
+            "date": "資料含2026/07",
+            "kind": "執行或基準證據",
+            "proof": "公股金融措施與對象概述。",
+            "reading_status": "正文相關段落",
+            "locator": "一、擴大社會投資；公股金融措施"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "history_v71": {
+          "actual": "2026年金管會公布金融包容性與數位金融推動方向。",
+          "gap": "未取得低收入戶、微型創業及偏鄉貸款分項實際成果。",
+          "status": "已有相關證據／成果待核",
+          "baseline": "就任前同口徑資料尚未取得。",
+          "attribution": "任內公開資料；實際新增成果及歸因仍待核。"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8071
+      "public_display_note": "V7.1：有公股金融及微型保險制度；可證金融可近性政策存在；未拆出低收入戶、偏鄉及農村本任新增服務量，不能直接證明擴大幅度。",
+      "public_count_key": 8071,
+      "pending_audit_v71": {
+        "review_level": "本輪正文相關段落",
+        "verification_test": "低收入戶、微型創業、偏鄉金融的核貸、承保、服務點及前期比較",
+        "stage": "有公股金融及微型保險制度",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8080,
@@ -11587,7 +12553,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8048
+      "public_count_key": 8048,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "跨國雙向研發中心成立、企業及外國人才名單、共同研發成果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8062,
@@ -11691,10 +12663,10 @@
         "target": "鼓勵金融業協助產業推動ESG，成為淨零轉型的助力。",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "2017年起已有綠色金融方案，2022年推出3.0。",
-        "actual": "金管會2024/10/29推出綠色及轉型金融行動方案。",
+        "actual": "中央社2024/10/29報導金管會發布綠色及轉型金融行動方案，包含授信標準及相關風險管理規劃；2025年底投融資統計另有官方索引。",
         "attribution": "本任發布後續方案；實際投融資另計。",
-        "gap": "實際金融機構及企業參與、資金流向與減碳成果待核。",
-        "status": "已有相關證據／成果待核",
+        "gap": "2017起已有歷版綠色金融方案。本任為新版方案；金融機構實際遵循、企業ESG成果及減排成效待核。",
+        "status": "已有綠色及轉型金融政策措施",
         "sources": [
           {
             "name": "金管會｜綠色及轉型金融行動方案",
@@ -11702,13 +12674,78 @@
             "date": "2024/10/29",
             "proof": "發布綠色及轉型金融方案，導引民間資金至低碳技術及轉型。",
             "kind": "相關證據"
+          },
+          {
+            "name": "中央社｜綠色及轉型金融行動方案",
+            "url": "https://netzero.cna.com.tw/news/202410290370/",
+            "date": "2024/10/29",
+            "proof": "報導金管會公布新方案，含授信認定及融資保證研議；2028年納入金檢為規劃。",
+            "locator": "正文第1–8段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
+          },
+          {
+            "name": "金管會｜持續推動綠色及轉型金融",
+            "url": "https://esg.fsc.gov.tw/News/Detail/%E6%8C%81%E7%BA%8C%E6%8E%A8%E5%8B%95%E7%B6%A0%E8%89%B2%E5%8F%8A%E8%BD%89%E5%9E%8B%E9%87%91%E8%9E%8D-%E5%BC%95%E5%B0%8E%E8%B3%87%E9%87%91%E5%8A%A9%E5%8A%9B%E7%94%A2%E6%A5%AD%E6%B7%A8%E9%9B%B6%E8%BD%89%E5%9E%8B/",
+            "date": "2026年（精確日待核）",
+            "proof": "搜尋摘錄載2025年底綠色投融資逾4.9兆元；不是本任新增額或已減碳量。",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）",
+            "kind": "待核線索"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "金管會2024/10/29推出綠色及轉型金融行動方案。",
+          "gap": "實際金融機構及企業參與、資金流向與減碳成果待核。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8070
+      "public_display_group": "doing",
+      "public_display_note": "V7.2：已有綠色及轉型金融政策措施；2017起已有歷版綠色金融方案。本任為新版方案；金融機構實際遵循、企業ESG成果及減排成效待核。",
+      "public_count_key": 8070,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "金融業ESG與淨零融資實撥、產業參與及減碳結果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 8070,
+        "title": "金融業協助產業ESG",
+        "original": "鼓勵金融業協助產業推動ESG，成為淨零轉型的助力。",
+        "before": "unknown",
+        "after": "doing",
+        "stage": "已有綠色及轉型金融政策措施",
+        "finding": "中央社2024/10/29報導金管會發布綠色及轉型金融行動方案，包含授信標準及相關風險管理規劃；2025年底投融資統計另有官方索引。",
+        "limit": "2017起已有歷版綠色金融方案。本任為新版方案；金融機構實際遵循、企業ESG成果及減排成效待核。",
+        "review_level": "V7.2 已閱讀來源正文相關段落",
+        "sources": [
+          {
+            "name": "中央社｜綠色及轉型金融行動方案",
+            "url": "https://netzero.cna.com.tw/news/202410290370/",
+            "date": "2024/10/29",
+            "proof": "報導金管會公布新方案，含授信認定及融資保證研議；2028年納入金檢為規劃。",
+            "locator": "正文第1–8段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
+          },
+          {
+            "name": "金管會｜持續推動綠色及轉型金融",
+            "url": "https://esg.fsc.gov.tw/News/Detail/%E6%8C%81%E7%BA%8C%E6%8E%A8%E5%8B%95%E7%B6%A0%E8%89%B2%E5%8F%8A%E8%BD%89%E5%9E%8B%E9%87%91%E8%9E%8D-%E5%BC%95%E5%B0%8E%E8%B3%87%E9%87%91%E5%8A%A9%E5%8A%9B%E7%94%A2%E6%A5%AD%E6%B7%A8%E9%9B%B6%E8%BD%89%E5%9E%8B/",
+            "date": "2026年（精確日待核）",
+            "proof": "搜尋摘錄載2025年底綠色投融資逾4.9兆元；不是本任新增額或已減碳量。",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）",
+            "kind": "待核線索"
+          }
+        ],
+        "prior_review_level": "僅前版資料盤點；待外部複核",
+        "prior_finding": "本輪未新增外部可核驗資料；下列為前版查核線索。",
+        "verification_test": "金融業ESG與淨零融資實撥、產業參與及減碳結果",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8072,
@@ -11946,7 +12983,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8076
+      "public_count_key": 8076,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "國家投資策略風險分級文件、資金配置、實際投資及績效",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8058,
@@ -12002,7 +13045,11 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8154
+      "public_count_key": 8154,
+      "pending_audit_v71": {
+        "canonical_id": 8154,
+        "note": "初步合併之同核心行動；原文仍保留，不重複計數。"
+      }
     },
     {
       "readr_id": 8060,
@@ -12058,7 +13105,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8060
+      "public_count_key": 8060,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "軟體研發平台設置及啟用、軟體產品及使用者",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8064,
@@ -12294,10 +13347,10 @@
         "target": "促進傳統產業與服務業升級轉型，強化產學創新鏈結與數位化",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "就任前同口徑基準尚未取得。",
-        "actual": "經濟部公開中小企業自動化、AI、節能等輔導案例。",
+        "actual": "2025年10月成立跨部會輔導團；2026/07/09經濟部公告製造業與餐飲服務業的AI導入個案，累計9,249家企業接受輔導。",
         "attribution": "任內公開資料；不能由此推定全部成果為本任新增。",
-        "gap": "產學合作數、產業生產力與數位化前後差異待核。",
-        "status": "已有相關證據／成果待核",
+        "gap": "輔導團總數不限傳統產業與服務業；須另核產學合作、分業覆蓋率及生產力變化。",
+        "status": "已有傳統及服務業轉型個案",
         "sources": [
           {
             "name": "經濟部｜淨零城市展雙軸轉型案例",
@@ -12305,13 +13358,60 @@
             "date": "2026/03",
             "proof": "列碳盤查、節能設備、自動化、EMS及AI輔導案例。",
             "kind": "相關證據"
+          },
+          {
+            "name": "經濟部｜產業競爭力輔導團成果",
+            "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=123274",
+            "date": "2026/07/09",
+            "proof": "2025年10月成立跨部會輔導團；截至公告累計輔導9,249家企業導入AI，包含製造與服務業案例。323億元為預期產值。",
+            "locator": "新聞稿前4段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "經濟部公開中小企業自動化、AI、節能等輔導案例。",
+          "gap": "產學合作數、產業生產力與數位化前後差異待核。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8078
+      "public_display_group": "doing",
+      "public_display_note": "V7.2：已有傳統及服務業轉型個案；輔導團總數不限傳統產業與服務業；須另核產學合作、分業覆蓋率及生產力變化。",
+      "public_count_key": 8078,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "傳統產業與服務業轉型核定及完成數、產學合作與生產力",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 8078,
+        "title": "傳統產業與服務業升級",
+        "original": "促進傳統產業與服務業升級轉型，強化產學創新鏈結與數位化",
+        "before": "unknown",
+        "after": "doing",
+        "stage": "已有傳統及服務業轉型個案",
+        "finding": "2025年10月成立跨部會輔導團；2026/07/09經濟部公告製造業與餐飲服務業的AI導入個案，累計9,249家企業接受輔導。",
+        "limit": "輔導團總數不限傳統產業與服務業；須另核產學合作、分業覆蓋率及生產力變化。",
+        "review_level": "V7.2 已閱讀來源正文相關段落",
+        "sources": [
+          {
+            "name": "經濟部｜產業競爭力輔導團成果",
+            "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=123274",
+            "date": "2026/07/09",
+            "proof": "2025年10月成立跨部會輔導團；截至公告累計輔導9,249家企業導入AI，包含製造與服務業案例。323億元為預期產值。",
+            "locator": "新聞稿前4段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
+          }
+        ],
+        "prior_review_level": "僅前版資料盤點；待外部複核",
+        "prior_finding": "本輪未新增外部可核驗資料；下列為前版查核線索。",
+        "verification_test": "傳統產業與服務業轉型核定及完成數、產學合作與生產力",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8082,
@@ -12369,7 +13469,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8082
+      "public_count_key": 8082,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "各能源分項發電、裝置量與捕碳技術場域實績，避免混加",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8098,
@@ -12432,7 +13538,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8098
+      "public_count_key": 8098,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "高中職與大學／國中合作名單、資源不足地區涵蓋、就近就學",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8063,
@@ -12534,24 +13646,64 @@
         "target": "鼓勵企業結合準公共政策，增加附設園所，廣設符合兒少身心發展的運動及遊樂場所。",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "就任前同口徑資料尚未取得。",
-        "actual": "2025年底公園附設兒童遊戲場3193家，707家有身障兒童設施。",
+        "actual": "CRC統計索引提供兒童遊戲場數量背景。",
         "attribution": "任內公開資料；實際新增成果及歸因仍待核。",
-        "gap": "此為公園遊戲場統計；企業附設園所及準公共政策的成果待核。",
-        "status": "已有相關證據／成果待核",
+        "gap": "此統計未包含企業附設園所或企業參與準公共政策成果；不可據此認定整項進展。",
+        "status": "有遊戲場線索；企業園所待核",
         "sources": [
           {
-            "name": "社家署｜兒少統計",
+            "name": "衛福部CRC｜公園附設兒童遊戲場統計",
             "url": "https://crc.sfaa.gov.tw/%28X%281%29S%280wf2phdii5jrq5ajgqml42gv%29%29/Statistics/Detail/249",
-            "date": "2025年12月",
-            "proof": "公園附設兒童遊戲場3193家，707家提供身障兒童遊戲設施。",
-            "kind": "相關證據"
+            "date": "2025/12統計",
+            "proof": "索引記載3,193家遊戲場、707家提供身障兒童設施。",
+            "kind": "待核線索",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "2025年底公園附設兒童遊戲場3193家，707家有身障兒童設施。",
+          "gap": "此為公園遊戲場統計；企業附設園所及準公共政策的成果待核。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8096
+      "public_display_note": "V7.2：有遊戲場線索；企業園所待核；此統計未包含企業附設園所或企業參與準公共政策成果；不可據此認定整項進展。",
+      "public_count_key": 8096,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "企業附設園所及準公共資格、新增名額、兒少運動遊樂設施",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 8096,
+        "title": "企業附設園所與兒少遊樂場所",
+        "original": "鼓勵企業結合準公共政策，增加附設園所，廣設符合兒少身心發展的運動及遊樂場所。",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "有遊戲場線索；企業園所待核",
+        "finding": "CRC統計索引提供兒童遊戲場數量背景。",
+        "limit": "此統計未包含企業附設園所或企業參與準公共政策成果；不可據此認定整項進展。",
+        "review_level": "V7.2 搜尋摘錄（原文未取得）",
+        "sources": [
+          {
+            "name": "衛福部CRC｜公園附設兒童遊戲場統計",
+            "url": "https://crc.sfaa.gov.tw/%28X%281%29S%280wf2phdii5jrq5ajgqml42gv%29%29/Statistics/Detail/249",
+            "date": "2025/12統計",
+            "proof": "索引記載3,193家遊戲場、707家提供身障兒童設施。",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）",
+            "kind": "待核線索"
+          }
+        ],
+        "prior_review_level": "僅前版資料盤點；待外部複核",
+        "prior_finding": "本輪未新增外部可核驗資料；下列為前版查核線索。",
+        "verification_test": "企業附設園所及準公共資格、新增名額、兒少運動遊樂設施",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8116,
@@ -12607,7 +13759,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8116
+      "public_count_key": 8116,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "各性別及年齡分群的醫療專案、預算、服務及健康結果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8121,
@@ -12940,10 +14098,10 @@
         "target": "運用資通訊技術、數位化工具，結合AIoT技術，協助耗能及碳排產業進行綠色轉型",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "就任前同口徑基準尚未取得。",
-        "actual": "經濟部2026年公布導入EMS、自動化及AI的輔導案例。",
-        "attribution": "任內公開資料；不能由此推定全部成果為本任新增。",
-        "gap": "未取得耗能及高排放產業涵蓋率、實際節電與減碳量。",
-        "status": "已有相關證據／成果待核",
+        "actual": "2026/03/09經濟部發布指引，提供AI及數位工具、碳健檢、ESCO、技術媒合，2025年逾1.3萬家中小微企業獲諮詢。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "該數字非AIoT導入家數或高耗能高排放專案；應另查產業清單、技術驗收及節能減碳實績。 後續核對：高耗能高排放產業的AIoT導入案例、驗收、實際節電及碳排。",
+        "status": "有數位減碳輔導；AIoT指定產業待核",
         "sources": [
           {
             "name": "經濟部｜淨零城市展雙軸轉型案例",
@@ -12951,13 +14109,35 @@
             "date": "2026/03",
             "proof": "列碳盤查、節能設備、自動化、EMS及AI輔導案例。",
             "kind": "相關證據"
+          },
+          {
+            "name": "經濟部｜中小企業減碳指引及輔導",
+            "url": "https://www.moea.gov.tw/mns/populace/news/EpaperDetail.aspx?volume=20260309",
+            "date": "2026/03/09",
+            "kind": "執行或基準證據",
+            "proof": "數位與減碳雙軸輔導，非特定AIoT成果。",
+            "reading_status": "正文相關段落",
+            "locator": "第9–14段（網頁文字第9–14行）"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "history_v71": {
+          "actual": "經濟部2026年公布導入EMS、自動化及AI的輔導案例。",
+          "gap": "未取得耗能及高排放產業涵蓋率、實際節電與減碳量。",
+          "status": "已有相關證據／成果待核",
+          "baseline": "就任前同口徑基準尚未取得。",
+          "attribution": "任內公開資料；不能由此推定全部成果為本任新增。"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8083
+      "public_display_note": "V7.1：有數位減碳輔導；AIoT指定產業待核；該數字非AIoT導入家數或高耗能高排放專案；應另查產業清單、技術驗收及節能減碳實績。",
+      "public_count_key": 8083,
+      "pending_audit_v71": {
+        "review_level": "本輪正文相關段落",
+        "verification_test": "高耗能高排放產業的AIoT導入案例、驗收、實際節電及碳排",
+        "stage": "有數位減碳輔導；AIoT指定產業待核",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8085,
@@ -12996,10 +14176,10 @@
         "target": "鼓勵資金投入因應氣候變遷，協助產業低碳及無碳轉型",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "2017年起已有綠色金融方案，2022年推出3.0。",
-        "actual": "金管會2024/10/29推出綠色及轉型金融行動方案。",
+        "actual": "中央社2024/10/29報導金管會新方案涵蓋引導金融業支持自主減量及低碳投資，並規劃授信檢核；官方索引另列投融資統計。",
         "attribution": "本任發布後續方案；實際投融資另計。",
-        "gap": "氣候資金實際流向及減碳成果待核。",
-        "status": "已有相關證據／成果待核",
+        "gap": "授信政策是資金引導措施，不證明所有資金用於低碳或無碳轉型；原文及實際減碳量待核。",
+        "status": "已有低碳資金引導方案",
         "sources": [
           {
             "name": "金管會｜綠色及轉型金融行動方案",
@@ -13007,13 +14187,78 @@
             "date": "2024/10/29",
             "proof": "發布綠色及轉型金融方案，導引民間資金至低碳技術及轉型。",
             "kind": "相關證據"
+          },
+          {
+            "name": "中央社｜綠色及轉型金融行動方案",
+            "url": "https://netzero.cna.com.tw/news/202410290370/",
+            "date": "2024/10/29",
+            "proof": "報導金管會公布新方案，含授信認定及融資保證研議；2028年納入金檢為規劃。",
+            "locator": "正文第1–8段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
+          },
+          {
+            "name": "金管會｜持續推動綠色及轉型金融",
+            "url": "https://esg.fsc.gov.tw/News/Detail/%E6%8C%81%E7%BA%8C%E6%8E%A8%E5%8B%95%E7%B6%A0%E8%89%B2%E5%8F%8A%E8%BD%89%E5%9E%8B%E9%87%91%E8%9E%8D-%E5%BC%95%E5%B0%8E%E8%B3%87%E9%87%91%E5%8A%A9%E5%8A%9B%E7%94%A2%E6%A5%AD%E6%B7%A8%E9%9B%B6%E8%BD%89%E5%9E%8B/",
+            "date": "2026年（精確日待核）",
+            "proof": "搜尋摘錄載2025年底綠色投融資逾4.9兆元；不是本任新增額或已減碳量。",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）",
+            "kind": "待核線索"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "金管會2024/10/29推出綠色及轉型金融行動方案。",
+          "gap": "氣候資金實際流向及減碳成果待核。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8085
+      "public_display_group": "doing",
+      "public_display_note": "V7.2：已有低碳資金引導方案；授信政策是資金引導措施，不證明所有資金用於低碳或無碳轉型；原文及實際減碳量待核。",
+      "public_count_key": 8085,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "氣候資金來源與實撥、低／無碳轉型用途與環境結果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 8085,
+        "title": "氣候變遷資金與低碳轉型",
+        "original": "鼓勵資金投入因應氣候變遷，協助產業低碳及無碳轉型",
+        "before": "unknown",
+        "after": "doing",
+        "stage": "已有低碳資金引導方案",
+        "finding": "中央社2024/10/29報導金管會新方案涵蓋引導金融業支持自主減量及低碳投資，並規劃授信檢核；官方索引另列投融資統計。",
+        "limit": "授信政策是資金引導措施，不證明所有資金用於低碳或無碳轉型；原文及實際減碳量待核。",
+        "review_level": "V7.2 已閱讀來源正文相關段落",
+        "sources": [
+          {
+            "name": "中央社｜綠色及轉型金融行動方案",
+            "url": "https://netzero.cna.com.tw/news/202410290370/",
+            "date": "2024/10/29",
+            "proof": "報導金管會公布新方案，含授信認定及融資保證研議；2028年納入金檢為規劃。",
+            "locator": "正文第1–8段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
+          },
+          {
+            "name": "金管會｜持續推動綠色及轉型金融",
+            "url": "https://esg.fsc.gov.tw/News/Detail/%E6%8C%81%E7%BA%8C%E6%8E%A8%E5%8B%95%E7%B6%A0%E8%89%B2%E5%8F%8A%E8%BD%89%E5%9E%8B%E9%87%91%E8%9E%8D-%E5%BC%95%E5%B0%8E%E8%B3%87%E9%87%91%E5%8A%A9%E5%8A%9B%E7%94%A2%E6%A5%AD%E6%B7%A8%E9%9B%B6%E8%BD%89%E5%9E%8B/",
+            "date": "2026年（精確日待核）",
+            "proof": "搜尋摘錄載2025年底綠色投融資逾4.9兆元；不是本任新增額或已減碳量。",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）",
+            "kind": "待核線索"
+          }
+        ],
+        "prior_review_level": "僅前版資料盤點；待外部複核",
+        "prior_finding": "本輪未新增外部可核驗資料；下列為前版查核線索。",
+        "verification_test": "氣候資金來源與實撥、低／無碳轉型用途與環境結果",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8086,
@@ -13052,18 +14297,20 @@
         "target": "淨零轉型時須落實公正轉型，確保受「淨零轉型」衝擊的個人、產業及社區，都有平等發展的機會，不遺漏任何一個人。",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "前任已提出淨零公正轉型戰略；既有基金與受影響對象資料待核。",
-        "actual": "國發會官方法規搜尋摘錄載2026年修正計畫申請及管考作業要點，含年度提報與審查、核定規範。",
+        "actual": "國發會索引載2026年溫管基金公正轉型專款2億元，並發布計畫申請與管考作業要點。",
         "attribution": "本任修正線索；原頁未能開啟，確切修正日期待核。",
-        "gap": "制度不等於受衝擊個人、產業及社區均獲公平支持；須核對核定計畫、實際支出及受益群體。",
-        "status": "有公正轉型管考制度線索",
+        "gap": "未取得正文；專款為編列，不是支出；應查核定計畫、對受影響勞工及社區的實際支持及缺口。",
+        "status": "有專款與管考制度線索",
         "sources": [
           {
             "name": "國發會｜淨零公正轉型申辦計畫",
             "url": "https://www.ndc.gov.tw/nc_8456_40443",
             "date": "2026年",
-            "proof": "溫管基金編列2億元專款，建立跨部會申請審查及管考。",
-            "kind": "相關證據",
-            "access": "沿用前版；本輪未重開"
+            "proof": "索引載經費與申辦機制。",
+            "kind": "待核線索",
+            "access": "沿用前版；本輪未重開",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）"
           },
           {
             "name": "國發會｜淨零公正轉型計畫申請及管考作業要點",
@@ -13074,10 +14321,16 @@
             "access": "本輪僅取得官方搜尋摘錄；原頁未能開啟"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "國發會官方法規搜尋摘錄載2026年修正計畫申請及管考作業要點，含年度提報與審查、核定規範。",
+          "gap": "制度不等於受衝擊個人、產業及社區均獲公平支持；須核對核定計畫、實際支出及受益群體。",
+          "status": "有公正轉型管考制度線索",
+          "review_date": "2026/11/30"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V7.0：有公正轉型管考制度線索；不等於完整履約。",
+      "public_display_note": "V7.2：有專款與管考制度線索；未取得正文；專款為編列，不是支出；應查核定計畫、對受影響勞工及社區的實際支持及缺口。",
       "public_count_key": 8086,
       "review_v70": {
         "date": "2026-11-30",
@@ -13113,6 +14366,38 @@
           "review_date": "2026/11/30"
         },
         "source_scope": "本輪新增來源分別標示已讀官網／搜尋摘錄，既有來源未全面複核"
+      },
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "公正轉型核定計畫、實支、受衝擊人群及申訴救濟",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 8086,
+        "title": "淨零公正轉型",
+        "original": "淨零轉型時須落實公正轉型，確保受「淨零轉型」衝擊的個人、產業及社區，都有平等發展的機會，不遺漏任何一個人。",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "有專款與管考制度線索",
+        "finding": "國發會索引載2026年溫管基金公正轉型專款2億元，並發布計畫申請與管考作業要點。",
+        "limit": "未取得正文；專款為編列，不是支出；應查核定計畫、對受影響勞工及社區的實際支持及缺口。",
+        "review_level": "V7.2 搜尋摘錄（原文未取得）",
+        "sources": [
+          {
+            "name": "國發會｜淨零公正轉型申辦計畫",
+            "url": "https://www.ndc.gov.tw/nc_8456_40443",
+            "date": "2026年",
+            "proof": "索引載經費與申辦機制。",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）",
+            "kind": "待核線索"
+          }
+        ],
+        "prior_review_level": "僅前版資料盤點；待外部複核",
+        "prior_finding": "本輪未新增外部可核驗資料；下列為前版查核線索。",
+        "verification_test": "公正轉型核定計畫、實支、受衝擊人群及申訴救濟",
+        "date": "2026/12/01"
       }
     },
     {
@@ -13215,10 +14500,10 @@
         "target": "鼓勵國內大學與國外績優大學合作，推動雙聯學制與在台設立海外分校",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "就任前同口徑資料尚未取得。",
-        "actual": "教育部新型專班計畫列雙聯學位及海外基地合作。",
+        "actual": "國發會國際產業人才教育專班索引列雙聯學士等班型及產學獎助。",
         "attribution": "任內公開資料；實際新增成果及歸因仍待核。",
-        "gap": "海外基地與在臺設立外國大學分校不同，實際雙聯及分校成果待核。",
-        "status": "已有相關證據／成果待核",
+        "gap": "原文未能開啟；雙聯學制不等於國外大學在臺設立分校。需逐校協議與實際招生及分校核准文件。",
+        "status": "有雙聯學制線索；分校待核",
         "sources": [
           {
             "name": "教育部｜促進國際生來臺暨留臺實施計畫",
@@ -13226,13 +14511,60 @@
             "date": "2025年公開",
             "proof": "規劃國際合作聯盟、海外基地、新型專班和雙聯學位。",
             "kind": "相關證據"
+          },
+          {
+            "name": "國發會｜國際產業人才教育專班",
+            "url": "https://www.ndc.gov.tw/Content_List.aspx?n=CAD832E1C5330721",
+            "date": "頁面日期待核",
+            "proof": "索引列雙聯學士等類型及產學獎助機制；原文403。",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）",
+            "kind": "待核線索"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "教育部新型專班計畫列雙聯學位及海外基地合作。",
+          "gap": "海外基地與在臺設立外國大學分校不同，實際雙聯及分校成果待核。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8101
+      "public_display_note": "V7.2：有雙聯學制線索；分校待核；原文未能開啟；雙聯學制不等於國外大學在臺設立分校。需逐校協議與實際招生及分校核准文件。",
+      "public_count_key": 8101,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "雙聯學制協議、招生畢業及外國大學在台分校核准",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 8101,
+        "title": "雙聯學制及海外分校",
+        "original": "鼓勵國內大學與國外績優大學合作，推動雙聯學制與在台設立海外分校",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "有雙聯學制線索；分校待核",
+        "finding": "國發會國際產業人才教育專班索引列雙聯學士等班型及產學獎助。",
+        "limit": "原文未能開啟；雙聯學制不等於國外大學在臺設立分校。需逐校協議與實際招生及分校核准文件。",
+        "review_level": "V7.2 搜尋摘錄（原文未取得）",
+        "sources": [
+          {
+            "name": "國發會｜國際產業人才教育專班",
+            "url": "https://www.ndc.gov.tw/Content_List.aspx?n=CAD832E1C5330721",
+            "date": "頁面日期待核",
+            "proof": "索引列雙聯學士等類型及產學獎助機制；原文403。",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）",
+            "kind": "待核線索"
+          }
+        ],
+        "prior_review_level": "僅前版資料盤點；待外部複核",
+        "prior_finding": "本輪未新增外部可核驗資料；下列為前版查核線索。",
+        "verification_test": "雙聯學制協議、招生畢業及外國大學在台分校核准",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8115,
@@ -13271,24 +14603,64 @@
         "target": "加強醫療團隊合作，促進醫療與非醫療團隊跨領域整合：如公共衛生、疾病預防、健康促進（營養、體育、養生）、心理衛生、醫療、復健等面向，協助國人預防、治療不同時期的好發疾病。",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "就任前同口徑基準尚未取得。",
-        "actual": "健康臺灣深耕計畫涵蓋分級醫療與垂直整合。",
+        "actual": "行政院2025/04/09公布健康臺灣深耕計畫（2025–2029），規劃總經費489億元，列入跨專業學習、社區分級照護與健康促進。",
         "attribution": "任內公開資料；不能由此推定全部成果為本任新增。",
-        "gap": "公共衛生、預防、心理、復健等團隊實際合作案例及效果須補。",
-        "status": "已有相關證據／成果待核",
+        "gap": "計畫金額非已支付款；尚無本輪取得的跨醫療與非醫療服務實際合作人數、案件或成效。",
+        "status": "已有正式跨領域照護規劃",
         "sources": [
           {
             "name": "行政院｜健康臺灣深耕計畫",
             "url": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/f1618406-1ed7-4e72-bd4f-d1b6faaf8381",
-            "date": "2025年",
-            "proof": "2025–2029年規劃489億元，涵蓋人力、智慧醫療、永續及工作條件。",
-            "kind": "相關證據"
+            "date": "2025/04/09",
+            "proof": "計畫期間、經費及多元人才、社區整合照護規劃。",
+            "kind": "政策證據",
+            "locator": "前言、四大範疇（二）（四）",
+            "reading_status": "V7.2 已閱讀來源正文相關段落"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "健康臺灣深耕計畫涵蓋分級醫療與垂直整合。",
+          "gap": "公共衛生、預防、心理、復健等團隊實際合作案例及效果須補。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8115
+      "public_display_group": "doing",
+      "public_display_note": "V7.2：已有正式跨領域照護規劃；計畫金額非已支付款；尚無本輪取得的跨醫療與非醫療服務實際合作人數、案件或成效。",
+      "public_count_key": 8115,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "公共衛生、心理、營養、復健等跨團隊實際轉介與服務成果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 8115,
+        "title": "跨領域醫療團隊合作",
+        "original": "加強醫療團隊合作，促進醫療與非醫療團隊跨領域整合：如公共衛生、疾病預防、健康促進（營養、體育、養生）、心理衛生、醫療、復健等面向，協助國人預防、治療不同時期的好發疾病。",
+        "before": "unknown",
+        "after": "doing",
+        "stage": "已有正式跨領域照護規劃",
+        "finding": "行政院2025/04/09公布健康臺灣深耕計畫（2025–2029），規劃總經費489億元，列入跨專業學習、社區分級照護與健康促進。",
+        "limit": "計畫金額非已支付款；尚無本輪取得的跨醫療與非醫療服務實際合作人數、案件或成效。",
+        "review_level": "V7.2 已閱讀來源正文相關段落",
+        "sources": [
+          {
+            "name": "行政院｜健康臺灣深耕計畫",
+            "url": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/f1618406-1ed7-4e72-bd4f-d1b6faaf8381",
+            "date": "2025/04/09",
+            "proof": "計畫期間、經費及多元人才、社區整合照護規劃。",
+            "locator": "前言、四大範疇（二）（四）",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
+          }
+        ],
+        "prior_review_level": "僅前版資料盤點；待外部複核",
+        "prior_finding": "本輪未新增外部可核驗資料；下列為前版查核線索。",
+        "verification_test": "公共衛生、心理、營養、復健等跨團隊實際轉介與服務成果",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8120,
@@ -13676,7 +15048,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 9240
+      "public_count_key": 9240,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "政策行動與雙多邊合作；區域和平需獨立多方指標，不歸因單方",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8123,
@@ -13739,7 +15117,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8123
+      "public_count_key": 8123,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "南北園區共同計畫、跨區研發投資及就業／產業成果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8127,
@@ -14127,7 +15511,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 9243
+      "public_count_key": 9243,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "公衛、農業、基建及人道援助分項金額、完成量與前期比較",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7928,
@@ -14681,7 +16071,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 9253
+      "public_count_key": 9253,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "理念相近國家共同出資、友邦計畫與完工／受益紀錄",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 9242,
@@ -14737,7 +16133,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 9242
+      "public_count_key": 9242,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "民主夥伴關係正式協議、持續性、合作計畫成果",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 9252,
@@ -14856,7 +16258,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 9259
+      "public_count_key": 9259,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "官方立場、兩岸實際行動與外部風險指標分列；不靠聲明判定",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8184,
@@ -15003,10 +16411,10 @@
         "target": "打造臺灣成為世界級的華語學習中心",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "就任前同口徑資料尚未取得。",
-        "actual": "國際生計畫包含華語先修及海外合作基地。",
+        "actual": "國發會國際產業人才教育專班索引列國際生獎助機制。",
         "attribution": "任內公開資料；實際新增成果及歸因仍待核。",
-        "gap": "僅部分華語教育措施；未取得全球學習中心數及國際比較。",
-        "status": "已有相關證據／成果待核",
+        "gap": "國際生專班並非華語中心本身；不能以招生政策證明世界級華語中心，須核華語學習人數、海外合作及國際比較。",
+        "status": "國際生政策為間接線索",
         "sources": [
           {
             "name": "教育部｜擴大招收僑外生補助計畫",
@@ -15021,13 +16429,60 @@
             "date": "2025年公開",
             "proof": "規劃國際合作聯盟、海外基地、新型專班和雙聯學位。",
             "kind": "相關證據"
+          },
+          {
+            "name": "國發會｜國際產業人才教育專班",
+            "url": "https://www.ndc.gov.tw/Content_List.aspx?n=CAD832E1C5330721",
+            "date": "頁面日期待核",
+            "proof": "索引列雙聯學士等類型及產學獎助機制；原文403。",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）",
+            "kind": "待核線索"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "國際生計畫包含華語先修及海外合作基地。",
+          "gap": "僅部分華語教育措施；未取得全球學習中心數及國際比較。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 9249
+      "public_display_note": "V7.2：國際生政策為間接線索；國際生專班並非華語中心本身；不能以招生政策證明世界級華語中心，須核華語學習人數、海外合作及國際比較。",
+      "public_count_key": 9249,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "華語學習中心與海外學生數、招生及全球比較標準",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 9249,
+        "title": "華語學習中心",
+        "original": "打造臺灣成為世界級的華語學習中心",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "國際生政策為間接線索",
+        "finding": "國發會國際產業人才教育專班索引列國際生獎助機制。",
+        "limit": "國際生專班並非華語中心本身；不能以招生政策證明世界級華語中心，須核華語學習人數、海外合作及國際比較。",
+        "review_level": "V7.2 搜尋摘錄（原文未取得）",
+        "sources": [
+          {
+            "name": "國發會｜國際產業人才教育專班",
+            "url": "https://www.ndc.gov.tw/Content_List.aspx?n=CAD832E1C5330721",
+            "date": "頁面日期待核",
+            "proof": "索引列雙聯學士等類型及產學獎助機制；原文403。",
+            "locator": "搜尋摘錄",
+            "reading_status": "V7.2 搜尋摘錄（原文未取得）",
+            "kind": "待核線索"
+          }
+        ],
+        "prior_review_level": "僅前版資料盤點；待外部複核",
+        "prior_finding": "本輪未新增外部可核驗資料；下列為前版查核線索。",
+        "verification_test": "華語學習中心與海外學生數、招生及全球比較標準",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8117,
@@ -15527,7 +16982,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 9254
+      "public_count_key": 9254,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "多國投資代表團訪問、媒合、簽約及實際民間投資",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8153,
@@ -15718,7 +17179,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 9260
+      "public_count_key": 9260,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "實質雙邊對話日期、與會者、互利尊嚴及無先決條件證據",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 9251,
@@ -15781,7 +17248,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 9251
+      "public_count_key": 9251,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "友邦基建完工、貿易額與投資實撥，分國家及年度",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 9237,
@@ -15904,7 +17377,13 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8144
+      "public_count_key": 8144,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "氫能、地熱、生質、海洋、小水力各分項裝置／發電及試驗",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 9238,
@@ -15943,24 +17422,39 @@
         "target": "支持國內創新產業，鬆綁不必要的法規",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "原認定設立未滿2年。",
-        "actual": "2026年6月放寬高風險新創認定年限。",
-        "attribution": "本任修正辦法。",
-        "gap": "僅特定法規，其他創新產業負擔及效果待核。",
-        "status": "已有相關證據／成果待核",
+        "actual": "竹科管理局2026/06/22轉知索引稱6/9修正高風險新創認定辦法，設立年限由未滿2年放寬至未滿5年。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "直接相關但原頁及法規正文未能重開；仍待正式條文、生效日與其他創新產業規範。 後續核對：任內正式鬆綁條文、生效日期、適用產業及實際效果。",
+        "status": "有新創認定法規放寬線索",
         "sources": [
           {
-            "name": "新竹科學園區管理局｜高風險新創認定辦法修正",
+            "name": "竹科管理局｜高風險新創認定辦法修正",
             "url": "https://www.sipa.gov.tw/home.jsp?contlink=ap%2Finformation_1_view.jsp&dataserno=202606220001&menudata=ChineseMenu&mserno=201001210001&serno=201001210001",
-            "date": "2026/06/09修正",
-            "proof": "認定設立年限從未滿2年放寬至未滿5年。",
-            "kind": "相關證據"
+            "date": "2026/06/22轉知",
+            "kind": "執行或基準證據",
+            "proof": "法規修正搜尋摘錄。",
+            "reading_status": "搜尋摘錄（原頁未重開）",
+            "locator": "6/9修正、設立年限由未滿2年放寬至未滿5年"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "history_v71": {
+          "actual": "2026年6月放寬高風險新創認定年限。",
+          "gap": "僅特定法規，其他創新產業負擔及效果待核。",
+          "status": "已有相關證據／成果待核",
+          "baseline": "原認定設立未滿2年。",
+          "attribution": "本任修正辦法。"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 9238
+      "public_display_note": "V7.1：有新創認定法規放寬線索；直接相關但原頁及法規正文未能重開；仍待正式條文、生效日與其他創新產業規範。",
+      "public_count_key": 9238,
+      "pending_audit_v71": {
+        "review_level": "本輪搜尋摘錄／待原文",
+        "verification_test": "任內正式鬆綁條文、生效日期、適用產業及實際效果",
+        "stage": "有新創認定法規放寬線索",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8156,
@@ -16196,24 +17690,64 @@
         "target": "我會定期跟各個社福團體開會，檢視政府的不足以及需要改進的部分",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "就任前同口徑資料尚未取得。",
-        "actual": "總統府記載2025年12月出席社福總盟聯合餐會。",
+        "actual": "總統府2025/12/16記載總統出席社福總盟感恩餐會，致詞並頒獎。",
         "attribution": "任內公開資料；實際新增成果及歸因仍待核。",
-        "gap": "一次餐會不足以證明定期檢視會議；會議頻率、議程、追蹤改善清單待核。",
-        "status": "已有相關證據／成果待核",
+        "gap": "餐會紀錄證明接觸社福團體，不等同定期政策會議；需要會議頻率、議題、參與團體與追蹤改善結果。",
+        "status": "有社福團體接觸紀錄；定期會議待核",
         "sources": [
           {
             "name": "總統府｜社福總盟餐會",
             "url": "https://www.president.gov.tw/News/39719",
             "date": "2025/12/16",
-            "proof": "總統出席社福團體活動。",
-            "kind": "相關證據"
+            "proof": "總統出席餐會及頒獎。",
+            "kind": "政策證據",
+            "locator": "正文第1–4段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "總統府記載2025年12月出席社福總盟聯合餐會。",
+          "gap": "一次餐會不足以證明定期檢視會議；會議頻率、議程、追蹤改善清單待核。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7861
+      "public_display_note": "V7.2：有社福團體接觸紀錄；定期會議待核；餐會紀錄證明接觸社福團體，不等同定期政策會議；需要會議頻率、議題、參與團體與追蹤改善結果。",
+      "public_count_key": 7861,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "定期會議日期、社福團體參與、議程與改進追蹤；餐會非定期會議",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 7861,
+        "title": "定期與社福團體開會",
+        "original": "我會定期跟各個社福團體開會，檢視政府的不足以及需要改進的部分",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "有社福團體接觸紀錄；定期會議待核",
+        "finding": "總統府2025/12/16記載總統出席社福總盟感恩餐會，致詞並頒獎。",
+        "limit": "餐會紀錄證明接觸社福團體，不等同定期政策會議；需要會議頻率、議題、參與團體與追蹤改善結果。",
+        "review_level": "V7.2 已閱讀來源正文相關段落",
+        "sources": [
+          {
+            "name": "總統府｜社福總盟餐會",
+            "url": "https://www.president.gov.tw/News/39719",
+            "date": "2025/12/16",
+            "proof": "總統出席餐會及頒獎。",
+            "locator": "正文第1–4段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
+          }
+        ],
+        "prior_review_level": "僅前版資料盤點；待外部複核",
+        "prior_finding": "本輪未新增外部可核驗資料；下列為前版查核線索。",
+        "verification_test": "定期會議日期、社福團體參與、議程與改進追蹤；餐會非定期會議",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8196,
@@ -16252,10 +17786,10 @@
         "target": "協助未能進入社會救助體系的近貧家庭，滿足急迫需求的基本生活所需",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "前任已有急難救助制度。",
-        "actual": "已取得急難紓困與急難救助制度及申請途徑。",
-        "attribution": "制度存在，任內擴充待核。",
-        "gap": "急難制度不代表所有近貧者均被涵蓋；未取得任內新增及實際受助統計。",
-        "status": "已有相關證據／成果待核",
+        "actual": "行政院列脆弱家庭支持、社福中心及特殊境遇家庭扶助；衛福部2024/06回應草案擬調整資格及實物給付。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "上述服務不等於所有未進社救體系的近貧家戶已可取得急需資源；須實際受助資格、核定數及本任新增量。 後續核對：未進社救體系近貧家庭資格、急難受助量與未覆蓋需求。",
+        "status": "有社福中心與弱勢家庭支持",
         "sources": [
           {
             "name": "我的E政府｜急難紓困方案",
@@ -16270,13 +17804,44 @@
             "date": "查閱2026/11/30",
             "proof": "說明社救法第21條申請情形。",
             "kind": "相關證據"
+          },
+          {
+            "name": "行政院｜兒童及少年福利",
+            "url": "https://www.ey.gov.tw/state/98B78B731CEF2DDE/1ab65fda-6da2-468d-998f-227ee84fdd30",
+            "date": "統計至2025/06等",
+            "kind": "執行或基準證據",
+            "proof": "現有服務及福利類型。",
+            "reading_status": "正文相關段落",
+            "locator": "家庭支持、托育及兒少服務"
+          },
+          {
+            "name": "衛福部｜社會救助法修法聯盟回應",
+            "url": "https://www.mohw.gov.tw/cp-6650-78948-1.html",
+            "date": "2024/06/05",
+            "kind": "執行或基準證據",
+            "proof": "社救改革研議。",
+            "reading_status": "正文相關段落",
+            "locator": "第1–4點：預告、研商及待定案"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "history_v71": {
+          "actual": "已取得急難紓困與急難救助制度及申請途徑。",
+          "gap": "急難制度不代表所有近貧者均被涵蓋；未取得任內新增及實際受助統計。",
+          "status": "已有相關證據／成果待核",
+          "baseline": "前任已有急難救助制度。",
+          "attribution": "制度存在，任內擴充待核。"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8196
+      "public_display_note": "V7.1：有社福中心與弱勢家庭支持；上述服務不等於所有未進社救體系的近貧家戶已可取得急需資源；須實際受助資格、核定數及本任新增量。",
+      "public_count_key": 8196,
+      "pending_audit_v71": {
+        "review_level": "本輪正文相關段落",
+        "verification_test": "未進社救體系近貧家庭資格、急難受助量與未覆蓋需求",
+        "stage": "有社福中心與弱勢家庭支持",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8180,
@@ -16462,10 +18027,10 @@
         "target": "建立準確完整調查機制並調整中低收入認定、擴大社安網",
         "deadline": "未明訂",
         "baseline": "既有社救法認定體系。",
-        "actual": "2025/12有調整福利資格與設算標準的研議紀錄。",
-        "attribution": "本任研議；制度基礎早於本任。",
-        "gap": "所取得資料只支持認定標準研議，尚無完整貧窮人口調查機制的執行證據，不推論其已建立。",
-        "status": "部分議題有研議紀錄",
+        "actual": "衛福部2024/06/05稱2023–2024研商5次、公聽會4次、焦點團體5次；2024/04/22至05/22預告草案，研議調整工作收入、家庭人口等認定。2026/04另有立委提案索引。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "直接證明資格研議，尚非完整貧窮人口調查制度或新法實施。原草案預告於交接前啟動，後續研議不等於通過。 後續核對：貧窮人口及需求調查方法、原始統計、認定標準修法及實施。",
+        "status": "已有認定標準研議；調查機制待核",
         "sources": [
           {
             "name": "全國法規資料庫｜社會救助法",
@@ -16480,14 +18045,39 @@
             "date": "2025/12/13",
             "proof": "衛福部長表示持續修訂，虛擬收入及地方執行問題仍須討論。",
             "kind": "執行證據"
+          },
+          {
+            "name": "衛福部｜社會救助法修法聯盟回應",
+            "url": "https://www.mohw.gov.tw/cp-6650-78948-1.html",
+            "date": "2024/06/05",
+            "kind": "執行或基準證據",
+            "proof": "主管機關明確回應政見，並說明尚未定案。",
+            "reading_status": "正文相關段落",
+            "locator": "第1–4點：預告、研商及待定案"
+          },
+          {
+            "name": "立法院｜第11屆第5會期第6次會議",
+            "url": "https://ppg.ly.gov.tw/ppg/sittings/2026040830/details?meetingDate=115%2F04%2F10&meetingTime=09%3A00-18%3A00",
+            "date": "2026/04/10",
+            "kind": "執行或基準證據",
+            "proof": "立委提案索引，非政院版完成。",
+            "reading_status": "搜尋摘錄",
+            "locator": "委員提案，不等同行政院版三讀"
           }
         ],
         "metric": null,
-        "review_date": "2026/11/30",
-        "evidence_origin": "本輪新增來源"
+        "review_date": "2026/12/01",
+        "evidence_origin": "本輪新增來源",
+        "history_v71": {
+          "actual": "2025/12有調整福利資格與設算標準的研議紀錄。",
+          "gap": "所取得資料只支持認定標準研議，尚無完整貧窮人口調查機制的執行證據，不推論其已建立。",
+          "status": "部分議題有研議紀錄",
+          "baseline": "既有社救法認定體系。",
+          "attribution": "本任研議；制度基礎早於本任。"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
+      "public_display_note": "V7.1：已有認定標準研議；調查機制待核；直接證明資格研議，尚非完整貧窮人口調查制度或新法實施。原草案預告於交接前啟動，後續研議不等於通過。",
       "public_count_key": 10503,
       "component_review": [
         {
@@ -16500,7 +18090,13 @@
           "record": "已有相關研議",
           "limitation": "調整後資格及受益待核"
         }
-      ]
+      ],
+      "pending_audit_v71": {
+        "review_level": "本輪正文相關段落",
+        "verification_test": "貧窮人口及需求調查方法、原始統計、認定標準修法及實施",
+        "stage": "已有認定標準研議；調查機制待核",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8190,
@@ -16597,10 +18193,10 @@
         "target": "協助未能進入社會救助體系的近貧家庭，在每個縣市整合公部門及民間資源，建立以提供實物給付為主、現金給付為輔的服務體制，以滿足民眾急迫需求的基本生活所需。",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
         "baseline": "既有急難救助。",
-        "actual": "現有政府急難救助與紓困方案。",
-        "attribution": "僅相關制度，任內新增待核。",
-        "gap": "尚未證實22縣市均建成以實物為主的服務體制，須逐縣市查。",
-        "status": "已有相關證據／成果待核",
+        "actual": "衛福部2024/06/05回應列實物給付專章為草案重點；2024/04/22已預告。2025年行政院列156處社福服務中心。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "草案及社福中心不是22縣市皆已建立實物為主、現金為輔的服務體制；仍需各縣市開辦與實際給付資料。 後續核對：逐縣市實物與現金服務體制、給付對象、受助數及比例。",
+        "status": "實物給付專章曾納入草案",
         "sources": [
           {
             "name": "我的E政府｜急難紓困方案",
@@ -16615,12 +18211,37 @@
             "date": "查閱2026/11/30",
             "proof": "說明社救法第21條申請情形。",
             "kind": "相關證據"
+          },
+          {
+            "name": "衛福部｜社會救助法修法聯盟回應",
+            "url": "https://www.mohw.gov.tw/cp-6650-78948-1.html",
+            "date": "2024/06/05",
+            "kind": "執行或基準證據",
+            "proof": "草案實物給付內容。",
+            "reading_status": "正文相關段落",
+            "locator": "第1–4點：預告、研商及待定案"
+          },
+          {
+            "name": "行政院｜兒童及少年福利",
+            "url": "https://www.ey.gov.tw/state/98B78B731CEF2DDE/1ab65fda-6da2-468d-998f-227ee84fdd30",
+            "date": "統計至2025/06等",
+            "kind": "執行或基準證據",
+            "proof": "社福服務中心背景。",
+            "reading_status": "正文相關段落",
+            "locator": "家庭支持、托育及兒少服務"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "history_v71": {
+          "actual": "現有政府急難救助與紓困方案。",
+          "gap": "尚未證實22縣市均建成以實物為主的服務體制，須逐縣市查。",
+          "status": "已有相關證據／成果待核",
+          "baseline": "既有急難救助。",
+          "attribution": "僅相關制度，任內新增待核。"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
+      "public_display_note": "V7.1：實物給付專章曾納入草案；草案及社福中心不是22縣市皆已建立實物為主、現金為輔的服務體制；仍需各縣市開辦與實際給付資料。",
       "public_count_key": 10514,
       "component_review": [
         {
@@ -16633,7 +18254,13 @@
           "record": "尚缺專屬服務體制",
           "limitation": "不可用一般現金救助替代"
         }
-      ]
+      ],
+      "pending_audit_v71": {
+        "review_level": "本輪正文相關段落",
+        "verification_test": "逐縣市實物與現金服務體制、給付對象、受助數及比例",
+        "stage": "實物給付專章曾納入草案",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 10519,
@@ -16766,7 +18393,11 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8195
+      "public_count_key": 8195,
+      "pending_audit_v71": {
+        "canonical_id": 8195,
+        "note": "初步合併之同核心行動；原文仍保留，不重複計數。"
+      }
     },
     {
       "readr_id": 10541,
@@ -16885,10 +18516,10 @@
         "target": "未來要走向「社會投資型國家」，透過國家在教育、照顧、居住、醫療、社安等面向，依不\n同面向提供合適比例的「新公共支持體系」，提供個人及家庭，多元、可負擔、優質、普及、全生命週期的公共/準公共服務，讓即使每個人的經濟收入不一樣，但未來在台灣每個人的基本生活可以受到社會一定的支持與保障。",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "既有公共支持制度早於本任。",
-        "actual": "行政院公開既有社福津貼與家庭支持服務，本任另提出擴充成長津貼規劃。",
+        "actual": "總統府2026/05/23記載總統說明0–18歲成長津貼及六大社福津貼調整規劃。",
         "attribution": "既有制度及任內規劃並列；非全部已實施。",
-        "gap": "屬廣泛施政願景；教育、照顧、居住、醫療及社安需分項衡量，無單一完成標準。",
-        "status": "已有相關證據／成果待核",
+        "gap": "津貼規劃不能直接證明已給付；全生命週期公共或準公共服務含教育、居住、醫療等多領域，仍需逐項評估。",
+        "status": "有社福擴充規劃；完整公共支持體系待核",
         "sources": [
           {
             "name": "行政院｜社會救助與福利",
@@ -16898,18 +18529,58 @@
             "kind": "相關證據"
           },
           {
-            "name": "總統府｜社福政策規劃",
+            "name": "總統府｜屏東參香談社福政策",
             "url": "https://www.president.gov.tw/News/40069",
-            "date": "2026年5月",
-            "proof": "成長津貼等政策規劃。",
-            "kind": "相關證據"
+            "date": "2026/05/23",
+            "proof": "成長津貼及社福津貼調整屬規劃。",
+            "kind": "政策證據",
+            "locator": "正文第1–5段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "v72_previous": {
+          "actual": "行政院公開既有社福津貼與家庭支持服務，本任另提出擴充成長津貼規劃。",
+          "gap": "屬廣泛施政願景；教育、照顧、居住、醫療及社安需分項衡量，無單一完成標準。",
+          "status": "已有相關證據／成果待核",
+          "review_date": "2026/11/30"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 10526
+      "public_display_note": "V7.2：有社福擴充規劃；完整公共支持體系待核；津貼規劃不能直接證明已給付；全生命週期公共或準公共服務含教育、居住、醫療等多領域，仍需逐項評估。",
+      "public_count_key": 10526,
+      "pending_audit_v71": {
+        "review_level": "僅前版資料盤點；待外部複核",
+        "verification_test": "教育、照顧、居住、醫療、社安分項服務可近性與負擔；無單一達標線",
+        "stage": "待核實：不可判定未執行",
+        "review_date": "2026/12/01"
+      },
+      "pending_audit_v72": {
+        "id": 10526,
+        "title": "社會投資型國家及公共支持體系",
+        "original": "未來要走向「社會投資型國家」，透過國家在教育、照顧、居住、醫療、社安等面向，依不\n同面向提供合適比例的「新公共支持體系」，提供個人及家庭，多元、可負擔、優質、普及、全生命週期的公共/準公共服務，讓即使每個人的經濟收入不一樣，但未來在台灣每個人的基本生活可以受到社會一定的支持與保障。",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "有社福擴充規劃；完整公共支持體系待核",
+        "finding": "總統府2026/05/23記載總統說明0–18歲成長津貼及六大社福津貼調整規劃。",
+        "limit": "津貼規劃不能直接證明已給付；全生命週期公共或準公共服務含教育、居住、醫療等多領域，仍需逐項評估。",
+        "review_level": "V7.2 已閱讀來源正文相關段落",
+        "sources": [
+          {
+            "name": "總統府｜屏東參香談社福政策",
+            "url": "https://www.president.gov.tw/News/40069",
+            "date": "2026/05/23",
+            "proof": "成長津貼及社福津貼調整屬規劃。",
+            "locator": "正文第1–5段",
+            "reading_status": "V7.2 已閱讀來源正文相關段落",
+            "kind": "政策證據"
+          }
+        ],
+        "prior_review_level": "僅前版資料盤點；待外部複核",
+        "prior_finding": "本輪未新增外部可核驗資料；下列為前版查核線索。",
+        "verification_test": "教育、照顧、居住、醫療、社安分項服務可近性與負擔；無單一達標線",
+        "date": "2026/12/01"
+      }
     },
     {
       "readr_id": 10530,
@@ -16948,10 +18619,10 @@
         "target": "中央與地方政府必須通力合作，未來會建立與22個縣市政府的平台，將社會救助體系調整的更合理，也更符合民眾生活所需。",
         "deadline": "READr匯出未載明期限；原始場合待核。",
         "baseline": "既有中央地方分工。",
-        "actual": "現行社會救助法規定中央及地方權責，行政院公開地方脫貧合作措施。",
-        "attribution": "僅制度背景，未證實新平台成立。",
-        "gap": "未取得指定22縣市平台的成立文件、成員或定期會議紀錄。",
-        "status": "已有相關證據／成果待核",
+        "actual": "衛福部2024/06/05列跨部會、直轄市縣市及民間團體意見彙整；行政院列社福服務中心地方資源整合。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "跨部會及地方政府參與不等於指定22縣市平台成立；應取得平台設置、參與縣市、議程與決議追蹤。 後續核對：22縣市平台設置、名單、定期會議、跨縣市決議成果。",
+        "status": "有中央地方研商；指定平台待核",
         "sources": [
           {
             "name": "全國法規資料庫｜社會救助法",
@@ -16966,13 +18637,44 @@
             "date": "現行資料",
             "proof": "地方政府脫貧方案。",
             "kind": "相關證據"
+          },
+          {
+            "name": "衛福部｜社會救助法修法聯盟回應",
+            "url": "https://www.mohw.gov.tw/cp-6650-78948-1.html",
+            "date": "2024/06/05",
+            "kind": "執行或基準證據",
+            "proof": "研商過程與地方意見。",
+            "reading_status": "正文相關段落",
+            "locator": "第1–4點：預告、研商及待定案"
+          },
+          {
+            "name": "行政院｜兒童及少年福利",
+            "url": "https://www.ey.gov.tw/state/98B78B731CEF2DDE/1ab65fda-6da2-468d-998f-227ee84fdd30",
+            "date": "統計至2025/06等",
+            "kind": "執行或基準證據",
+            "proof": "地方社福中心運作背景。",
+            "reading_status": "正文相關段落",
+            "locator": "家庭支持、托育及兒少服務"
           }
         ],
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "history_v71": {
+          "actual": "現行社會救助法規定中央及地方權責，行政院公開地方脫貧合作措施。",
+          "gap": "未取得指定22縣市平台的成立文件、成員或定期會議紀錄。",
+          "status": "已有相關證據／成果待核",
+          "baseline": "既有中央地方分工。",
+          "attribution": "僅制度背景，未證實新平台成立。"
+        }
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 10530
+      "public_display_note": "V7.1：有中央地方研商；指定平台待核；跨部會及地方政府參與不等於指定22縣市平台成立；應取得平台設置、參與縣市、議程與決議追蹤。",
+      "public_count_key": 10530,
+      "pending_audit_v71": {
+        "review_level": "本輪正文相關段落",
+        "verification_test": "22縣市平台設置、名單、定期會議、跨縣市決議成果",
+        "stage": "有中央地方研商；指定平台待核",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 7889,
@@ -17013,25 +18715,76 @@
         "target": "0–3歲家外送托率達36%",
         "deadline": "未明訂",
         "baseline": "公視引述2019年13.33%；就任前同口徑基準待取得。",
-        "actual": "公視引述衛福部截至2026/09底：0到2歲幼兒家外送托率36.87%。",
-        "attribution": "全國統計包含前期布建與地方政府、民間托育供給。",
-        "gap": "媒體使用0到2歲，原承諾寫0–3歲；須確認是否同指未滿3歲及計算分母，原始官方統計表待取。不先判定達標。",
-        "status": "數值已取得／口徑待核",
+        "actual": "行政院資料：2025/06已有513家公托機構、未滿2歲家外送托率26.43%。READr收錄0–3歲、沃草查核認為競選文字可能誤植為0–3而非0–2；少子女化對策2.0表5-2-2文字則以未滿3歲為分母，2028年目標36%。公視2026/10摘錄引述9月底36.87%，但原始統計表未取得。",
+        "attribution": "依各來源所載日期區分既有制度與任內措施；不推定全部成果為本任新增。",
+        "gap": "已確認政策持續推動，不能宣告36%達標或未達標。未滿2歲、未滿3歲、送托人數及幼幼班口徑須逐一釐清；PDF截圖未成功，不用表格文字單獨結案。 後續核對：未滿2歲／未滿3歲統計分子分母、原始報表、原政見完整上下文。",
+        "status": "已有托育擴充措施；36%口徑待核",
         "sources": [
           {
-            "name": "公視｜家外送托率及公托布建",
+            "name": "行政院｜兒童及少年福利",
+            "url": "https://www.ey.gov.tw/state/98B78B731CEF2DDE/1ab65fda-6da2-468d-998f-227ee84fdd30",
+            "date": "統計至2025/06等",
+            "kind": "執行或基準證據",
+            "proof": "2025年未滿2歲統計與托育量能。",
+            "reading_status": "正文相關段落",
+            "locator": "家庭支持、托育及兒少服務"
+          },
+          {
+            "name": "READr｜送托率政見及沃草查核",
+            "url": "https://whoareyou.readr.tw/politics/detail/7889",
+            "date": "2024/01/12更新",
+            "kind": "執行或基準證據",
+            "proof": "原承諾與外部查核的年齡口徑爭議。",
+            "reading_status": "正文相關段落",
+            "locator": "提出背景與事實釐清"
+          },
+          {
+            "name": "彰化縣政府轉載｜少子女化對策計畫2.0",
+            "url": "https://www.chcg.gov.tw/DTO/social/getFile.aspx?did=21039&file=2&file_id=543079&type=2",
+            "date": "2026–2029計畫",
+            "kind": "執行或基準證據",
+            "proof": "未滿3歲目標及計算式；PDF頁面截圖未取得。",
+            "reading_status": "PDF文字表格（截圖取得失敗）",
+            "locator": "表5-2-2，印刷頁47"
+          },
+          {
+            "name": "公視｜公托布建及送托率",
             "url": "https://news.pts.org.tw/article/831104",
-            "date": "2026/10；統計至9月底",
-            "proof": "引述衛福部36.87%及2019年13.33%；未取得原始統計表。",
-            "kind": "執行證據"
+            "date": "2026/10（索引）",
+            "kind": "執行或基準證據",
+            "proof": "36.87%媒體引述，原頁未重開。",
+            "reading_status": "搜尋摘錄（原頁未重開）",
+            "locator": "引述衛福部9月底數字36.87%"
+          },
+          {
+            "name": "立法院｜托育與教保服務評估",
+            "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56708&pid=264668",
+            "date": "2026年",
+            "kind": "執行或基準證據",
+            "proof": "未滿2歲涵蓋率定義及2026/03數值線索。",
+            "reading_status": "搜尋摘錄（原頁未重開）",
+            "locator": "表7未滿2歲涵蓋率與計算式"
           }
         ],
         "metric": null,
-        "review_date": "2026/11/30"
+        "review_date": "2026/12/01",
+        "history_v71": {
+          "actual": "公視引述衛福部截至2026/09底：0到2歲幼兒家外送托率36.87%。",
+          "gap": "媒體使用0到2歲，原承諾寫0–3歲；須確認是否同指未滿3歲及計算分母，原始官方統計表待取。不先判定達標。",
+          "status": "數值已取得／口徑待核",
+          "baseline": "公視引述2019年13.33%；就任前同口徑基準待取得。",
+          "attribution": "全國統計包含前期布建與地方政府、民間托育供給。"
+        }
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7889
+      "public_display_group": "doing",
+      "public_display_note": "V7.1：已有托育擴充措施；36%口徑待核；已確認政策持續推動，不能宣告36%達標或未達標。未滿2歲、未滿3歲、送托人數及幼幼班口徑須逐一釐清；PDF截圖未成功，不用表格文字單獨結案。",
+      "public_count_key": 7889,
+      "pending_audit_v71": {
+        "review_level": "本輪正文相關段落",
+        "verification_test": "未滿2歲／未滿3歲統計分子分母、原始報表、原政見完整上下文",
+        "stage": "已有托育擴充措施；36%口徑待核",
+        "review_date": "2026/12/01"
+      }
     },
     {
       "readr_id": 8151,
@@ -17237,7 +18990,7 @@
     }
   ],
   "public_display": {
-    "version": "7.0",
+    "version": "7.2",
     "groups": [
       {
         "id": "done",
@@ -17250,8 +19003,8 @@
         "id": "doing",
         "label": "已有措施／部分落實",
         "description": "含正式執行與研議；完整成果仍需查核。",
-        "count": 113,
-        "percentage": 50.44642857142857
+        "count": 126,
+        "percentage": 56.25
       },
       {
         "id": "gap",
@@ -17271,8 +19024,8 @@
         "id": "unknown",
         "label": "執行狀況待核實",
         "description": "已有線索或相關政策；本站尚未核實原承諾的執行範圍。不代表未執行。",
-        "count": 96,
-        "percentage": 42.857142857142854
+        "count": 83,
+        "percentage": 37.05357142857143
       }
     ],
     "no_action_confirmed": null,
@@ -17360,7 +19113,8 @@
       "percentage": 2.232142857142857,
       "note": "截至本輪核對，原文指定事項已完成的保守確認占比；不是所有政見最終完整履約率。"
     },
-    "quality_review_count": 36
+    "quality_review_count": 36,
+    "pending_audit_scope": "V7.2：原68筆證據缺口中，本輪補查20筆（12筆閱讀相關正文、8筆搜尋摘錄）；8筆改列已有措施。原96筆中仍有56筆未取得相關正文；其餘不代表完整承諾已驗證。"
   },
   "quality_audit": {
     "version": "6.7",
@@ -17662,6 +19416,68 @@
         "stage": "有公正轉型管考制度線索",
         "reason": "V7.0：有公正轉型管考制度線索；不等於完整履約。"
       }
+    ]
+  },
+  "quality_audit_v71": {
+    "version": "7.1",
+    "date": "2026/12/01",
+    "base": "7.0",
+    "scope": "以V7.0的96筆公開待核實紀錄作逐項證據盤點，另2筆原始別名保留；分開標記本輪正文、搜尋摘錄、前輪資料及僅盤點。非96筆完整外部核驗。",
+    "review_levels": {
+      "上一批搜尋摘錄（本輪未重讀）": 10,
+      "本輪正文相關段落": 15,
+      "上一批正文相關段落（本輪未重讀）": 13,
+      "僅前版資料盤點；待外部複核": 56,
+      "本輪搜尋摘錄／待原文": 2
+    },
+    "changed_ids": [
+      8084,
+      8068,
+      8187,
+      7931,
+      7889
+    ],
+    "counts": {
+      "gap": 6,
+      "doing": 118,
+      "unknown": 91,
+      "done": 5,
+      "prior": 4
+    },
+    "prior_count": 96,
+    "source_index_count": 635
+  },
+  "quality_audit_v72": {
+    "version": "7.2",
+    "date": "2026/12/01",
+    "base": "7.1",
+    "scope": "V7.2：原68筆證據缺口中，本輪補查20筆（12筆閱讀相關正文、8筆搜尋摘錄）；8筆改列已有措施。原96筆中仍有56筆未取得相關正文；其餘不代表完整承諾已驗證。",
+    "counts": {
+      "gap": 6,
+      "doing": 126,
+      "unknown": 83,
+      "done": 5,
+      "prior": 4
+    },
+    "source_index_count": 642,
+    "review_levels": {
+      "上一批搜尋摘錄（本輪未重讀）": 5,
+      "本輪正文相關段落": 15,
+      "V7.2 搜尋摘錄（原文未取得）": 8,
+      "上一批正文相關段落（本輪未重讀）": 13,
+      "V7.2 已閱讀來源正文相關段落": 12,
+      "僅前版資料盤點；待外部複核": 41,
+      "本輪搜尋摘錄／待原文": 2
+    },
+    "changed_ids": [
+      8056,
+      8078,
+      7903,
+      8128,
+      8115,
+      8050,
+      8070,
+      8085
     ]
   }
 }
