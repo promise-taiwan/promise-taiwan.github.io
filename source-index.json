@@ -2223,6 +2223,12 @@
         "item": "R8080",
         "date": "2025全年",
         "proof": "新增荷蘭、美國及澳洲3處觀光服務分處。"
+      },
+      {
+        "item": "R8081",
+        "date": "2025年度",
+        "proof": "索引載100亮點及區域觀光圈行銷。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
       }
     ]
   },
@@ -6239,6 +6245,12 @@
         "date": "2026年",
         "proof": "索引載經費與申辦機制。",
         "reading_status": "V7.2 搜尋摘錄（原文未取得）"
+      },
+      {
+        "item": "R8086",
+        "date": "2026年（日期待核）",
+        "proof": "搜尋摘要載專款與申請程序。",
+        "reading_status": "V7.4 搜尋摘錄（原文未取得）"
       }
     ]
   },
@@ -6261,6 +6273,18 @@
         "date": "2026年修正頁；確切日期待核",
         "proof": "官方摘錄載年度計畫提報、審查、核定與經費管考制度。",
         "access": "本輪僅取得官方搜尋摘錄；原頁未能開啟"
+      },
+      {
+        "item": "R8086",
+        "date": "2026年（日期待核）",
+        "proof": "搜尋摘要載支持群體及核減機制。",
+        "reading_status": "V7.4 搜尋摘錄（原文未取得）"
+      },
+      {
+        "item": "R8086",
+        "date": "2026年（日期待核）",
+        "proof": "索引載審查核定及落後處理。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
       }
     ]
   },
@@ -6532,6 +6556,12 @@
         "item": "R7932",
         "date": "2026年",
         "proof": "以現行費率與5.5%總額成長推估2027年底安全準備819億元、1.01個月。"
+      },
+      {
+        "item": "R7932",
+        "date": "2026年9月（日期待核）",
+        "proof": "索引載試算條件及819億。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
       }
     ]
   },
@@ -6543,6 +6573,12 @@
         "item": "R7932",
         "date": "2026年",
         "proof": "依2026/05/06推估，2028年底安全準備可能用罄；未納入特定韌性預算部分。"
+      },
+      {
+        "item": "R7932",
+        "date": "2026年（日期待核）",
+        "proof": "索引載2026/05/06試算未納入特別預算199億元。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
       }
     ]
   },
@@ -6649,6 +6685,18 @@
         "item": "R9072",
         "date": "2026年第3季",
         "proof": "公布友邦企業團訪問、投資媒合及民主夥伴科技合作。"
+      },
+      {
+        "item": "R9254",
+        "date": "2026年第3季（公告日期待核）",
+        "proof": "索引載部長率企業團赴貝里斯及瓜地馬拉並舉辦投資與媒合活動；原文未取得。",
+        "reading_status": "V7.3 搜尋摘錄（原文未取得）"
+      },
+      {
+        "item": "R9251",
+        "date": "2026年第3季（公告日期待核）",
+        "proof": "索引載部長率企業團赴貝里斯及瓜地馬拉並舉辦投資與媒合活動；原文未取得。",
+        "reading_status": "V7.3 搜尋摘錄（原文未取得）"
       }
     ]
   },
@@ -6928,6 +6976,24 @@
         "item": "R7987",
         "date": "2023/08/01核定",
         "proof": "2024至2027年計畫，列跨年度國際節目徵案與進度落後原因。"
+      },
+      {
+        "item": "R7982",
+        "date": "2024年度辦理情形",
+        "proof": "2023/08/01核定；2024年國際流行音樂節目5案獲核定，科技文化第二次徵案2家獲補助並簽約；部分製作及撥款進度落後。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R7983",
+        "date": "2024年度辦理情形",
+        "proof": "2023/08/01核定；2024年國際流行音樂節目5案獲核定，科技文化第二次徵案2家獲補助並簽約；部分製作及撥款進度落後。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R7975",
+        "date": "2024年度辦理情形",
+        "proof": "2023/08/01核定；2024年國際流行音樂節目5案獲核定，科技文化第二次徵案2家獲補助並簽約；部分製作及撥款進度落後。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
       }
     ]
   },
@@ -7433,6 +7499,12 @@
         "item": "R9030",
         "date": "既有計畫",
         "proof": "臺大癌醫中心醫院歷史。"
+      },
+      {
+        "item": "R9030",
+        "date": "2018年底落成（索引）",
+        "proof": "既有醫院落成時間，非2023新計畫證據。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
       }
     ]
   },
@@ -7662,6 +7734,12 @@
         "item": "R7986",
         "date": "2022/04/06",
         "proof": "既有本土OTT輔導要點。"
+      },
+      {
+        "item": "R7986",
+        "date": "2022/04/06",
+        "proof": "原制度明載本土OTT及國際布局。",
+        "reading_status": "V7.5 已閱讀來源正文相關段落"
       }
     ]
   },
@@ -7673,6 +7751,12 @@
         "item": "R7986",
         "date": "2026年",
         "proof": "影視作品國際發行案例。"
+      },
+      {
+        "item": "R7986",
+        "date": "2026年（日期待核）",
+        "proof": "索引列臺劇上架國際平台案例，非本土平台海外營運。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
       }
     ]
   },
@@ -8508,6 +8592,12 @@
         "item": "READr #7896",
         "date": "見原文",
         "proof": "教育部索引列2026/10/16、10/20大專校院性別友善空間研討會，含廁所與宿舍規劃；原文未重開、實際工程仍待核。（取得來源索引／搜尋摘錄；本輪未重新開啟）"
+      },
+      {
+        "item": "R7896",
+        "date": "2026/10（活動）",
+        "proof": "索引載10/16及10/20辦理研討會；原文未取得。",
+        "reading_status": "V7.4 搜尋摘錄（原文未取得）"
       }
     ]
   },
@@ -8519,6 +8609,12 @@
         "item": "READr #8157",
         "date": "見原文",
         "proof": "環境部索引指出全民綠生活2020年開始，既有成果應列前期基準；2026資料仍需逐項核對。（取得來源索引／搜尋摘錄；本輪未重新開啟）"
+      },
+      {
+        "item": "R8157",
+        "date": "2026/12/01查閱",
+        "proof": "2020年啟動全民綠生活，正文有2023年採購等資料。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
       }
     ]
   },
@@ -8877,6 +8973,960 @@
         "date": "頁面日期待核",
         "proof": "索引列雙聯學士等類型及產學獎助機制；原文403。",
         "reading_status": "V7.2 搜尋摘錄（原文未取得）"
+      },
+      {
+        "item": "R8101",
+        "date": "頁面日期待核",
+        "proof": "索引列雙聯學士及產學獎助。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=AD48FD8493055792&sms=169B8E91BB75571F",
+    "name": "教育部｜藝起來學學成果",
+    "references": [
+      {
+        "item": "R7974",
+        "date": "2025/07/25",
+        "proof": "2013年開始；113學年度452名教師、6118名學生參與，涵蓋社區文化踏查及美術館教育。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://advisory.yda.gov.tw/proposals-detail/321",
+    "name": "行政院青年諮詢委員會｜對外宣傳提案辦理情形",
+    "references": [
+      {
+        "item": "R7984",
+        "date": "2025年辦理紀錄（含8月統計）",
+        "proof": "2024年11月TaiwanPlus YouTube增加AI多語功能；文化部2024年底增馬來語、泰語網站；2025年有大阪世博跨部會合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R7985",
+        "date": "2025年辦理紀錄（含8月統計）",
+        "proof": "2024年11月TaiwanPlus YouTube增加AI多語功能；文化部2024年底增馬來語、泰語網站；2025年有大阪世博跨部會合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R7987",
+        "date": "2025年辦理紀錄（含8月統計）",
+        "proof": "2024年11月TaiwanPlus YouTube增加AI多語功能；文化部2024年底增馬來語、泰語網站；2025年有大阪世博跨部會合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R7966",
+        "date": "2025年辦理紀錄（含8月統計）",
+        "proof": "2024年11月TaiwanPlus YouTube增加AI多語功能；文化部2024年底增馬來語、泰語網站；2025年有大阪世博跨部會合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.cy.gov.tw/News_Content.aspx?n=792&s=35152",
+    "name": "監察院｜TaiwanPlus調查",
+    "references": [
+      {
+        "item": "R7984",
+        "date": "2025/11/06",
+        "proof": "觀看量與時數成長，但亞洲67.6%、美洲20.6%；推廣效益與編採管理存在缺口。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R7985",
+        "date": "2025/11/06",
+        "proof": "觀看量與時數成長，但亞洲67.6%、美洲20.6%；推廣效益與編採管理存在缺口。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=121417",
+    "name": "外交部｜2025外交工作回顧",
+    "references": [
+      {
+        "item": "R7987",
+        "date": "2025年底年度回顧",
+        "proof": "記載2024年12月南太友邦訪問、2025年與理念相近國家交流、赴菲律賓及帛琉經貿團、跨部會合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R7966",
+        "date": "2025年底年度回顧",
+        "proof": "記載2024年12月南太友邦訪問、2025年與理念相近國家交流、赴菲律賓及帛琉經貿團、跨部會合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R7862",
+        "date": "2025年底年度回顧",
+        "proof": "記載2024年12月南太友邦訪問、2025年與理念相近國家交流、赴菲律賓及帛琉經貿團、跨部會合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R9073",
+        "date": "2025年底年度回顧",
+        "proof": "記載2024年12月南太友邦訪問、2025年與理念相近國家交流、赴菲律賓及帛琉經貿團、跨部會合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R9242",
+        "date": "2025年底年度回顧",
+        "proof": "記載2024年12月南太友邦訪問、2025年與理念相近國家交流、赴菲律賓及帛琉經貿團、跨部會合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R9240",
+        "date": "2025年底年度回顧",
+        "proof": "記載2024年12月南太友邦訪問、2025年與理念相近國家交流、赴菲律賓及帛琉經貿團、跨部會合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R9253",
+        "date": "2025年底年度回顧",
+        "proof": "記載2024年12月南太友邦訪問、2025年與理念相近國家交流、赴菲律賓及帛琉經貿團、跨部會合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R9254",
+        "date": "2025年底年度回顧",
+        "proof": "記載2024年12月南太友邦訪問、2025年與理念相近國家交流、赴菲律賓及帛琉經貿團、跨部會合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R9251",
+        "date": "2025年底年度回顧",
+        "proof": "記載2024年12月南太友邦訪問、2025年與理念相近國家交流、赴菲律賓及帛琉經貿團、跨部會合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R9072",
+        "date": "2025年底年度回顧",
+        "proof": "記載2024年12月南太友邦訪問、2025年與理念相近國家交流、赴菲律賓及帛琉經貿團、跨部會合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56079&pid=253206",
+    "name": "立法院｜無形文化資產保存與傳習",
+    "references": [
+      {
+        "item": "R7969",
+        "date": "2025/07/01",
+        "proof": "截至2025年5月底累計190人完成傳習，127人通過考核；2024年底65項重要無形文化資產中11項尚未訂保存維護計畫。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://law-out.mof.gov.tw/LawContent.aspx?id=GL010976",
+    "name": "財政部｜高風險新創認定辦法",
+    "references": [
+      {
+        "item": "R9238",
+        "date": "2026/06/09",
+        "proof": "修正日期及第2、3、6條，符合資格者適用，部分舊案延展。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ocac.gov.tw/OCAC/Pages/VDetail.aspx?nodeid=5893&pid=28589981",
+    "name": "僑委會｜臺灣華語文學習中心",
+    "references": [
+      {
+        "item": "R9249",
+        "date": "2026年資料",
+        "proof": "2022年啟動，2026年93所海外據點。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mohw.gov.tw/cp-7397-85941-1.html",
+    "name": "衛福部｜健康高齡友善城市評選",
+    "references": [
+      {
+        "item": "R8185",
+        "date": "2026/03/26",
+        "proof": "評選目的與前一年參賽獲獎數。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mofa.gov.tw/News_Content.aspx?n=95&s=119139",
+    "name": "外交部｜公衛醫療台灣隊雙部長會議",
+    "references": [
+      {
+        "item": "R9243",
+        "date": "2025/02/14",
+        "proof": "雙部長決議成立跨部會諮詢小組；盤點巴拉圭及帛琉等既有醫衛合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R9253",
+        "date": "2025/02/14",
+        "proof": "雙部長決議成立跨部會諮詢小組；盤點巴拉圭及帛琉等既有醫衛合作。",
+        "reading_status": "V7.3 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://join.gov.tw/acts/detail/e6aef049-17ce-4c97-ae7c-6c28e49d3494",
+    "name": "內政部｜兒童遊戲場環境設施改善計畫",
+    "references": [
+      {
+        "item": "R7867",
+        "date": "2023/08/22核定",
+        "proof": "索引載改善與無障礙升級及全國3200處目標，非實際完成數；正文403。",
+        "reading_status": "V7.3 搜尋摘錄（原文未取得）"
+      },
+      {
+        "item": "R8178",
+        "date": "2023/08/22核定",
+        "proof": "索引載改善與無障礙升級及全國3200處目標，非實際完成數；正文403。",
+        "reading_status": "V7.3 搜尋摘錄（原文未取得）"
+      },
+      {
+        "item": "R7867",
+        "date": "2023/08/22核定（索引）",
+        "proof": "索引載全國至少3200處及安全無障礙改善目標。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      },
+      {
+        "item": "R8178",
+        "date": "2023/08/22核定（索引）",
+        "proof": "索引載全國至少3200處及安全無障礙改善目標。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://www.audit.gov.tw/p/405-1000-12037%2Cc496.php?Lang=zh-tw",
+    "name": "審計部｜臺北市公園兒童遊戲場改善",
+    "references": [
+      {
+        "item": "R7867",
+        "date": "2026/11/06",
+        "proof": "索引載截至2026年9月底46處問題場域中39處取得合格報告、2處拆除、5處待驗或改造；原文未取得。",
+        "reading_status": "V7.3 搜尋摘錄（原文未取得）"
+      },
+      {
+        "item": "R8178",
+        "date": "2026/11/06",
+        "proof": "索引載截至2026年9月底46處問題場域中39處取得合格報告、2處拆除、5處待驗或改造；原文未取得。",
+        "reading_status": "V7.3 搜尋摘錄（原文未取得）"
+      },
+      {
+        "item": "R7867",
+        "date": "2026/11/06",
+        "proof": "索引載46處缺失中39處取得合格報告、2處拆除、5處改善或待檢。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      },
+      {
+        "item": "R8178",
+        "date": "2026/11/06",
+        "proof": "索引載46處缺失中39處取得合格報告、2處拆除、5處改善或待檢。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=A8F64638B951ABB4",
+    "name": "教育部｜性平課程參考指標",
+    "references": [
+      {
+        "item": "R7896",
+        "date": "2025/08/13",
+        "proof": "發布三面向課程參考指標，尊重大學課程自主。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL002329&kw=%E5%A0%B4%E5%9C%B0",
+    "name": "教育部｜實作場域設備精進補助要點",
+    "references": [
+      {
+        "item": "R8103",
+        "date": "2026/05/11修正",
+        "proof": "發布與修正日期；第一、五、六點規範場域及課程設備。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.k12ea.gov.tw/Tw/News/K12eaNewsDetail?filter=9F92BBB7-0251-4CB7-BF06-82385FD996A0&id=2d551d13-4712-4c0a-955e-958d3506cd42",
+    "name": "國教署｜夜光天使計畫",
+    "references": [
+      {
+        "item": "R7898",
+        "date": "2026/07/14",
+        "proof": "既有計畫開始日期、累計補助與兩校案例。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://edu.law.moe.gov.tw/LawContent.aspx?KeyWord=%E6%95%99%E8%82%B2%E9%83%A8%E5%9C%8B%E6%B0%91%E5%8F%8A%E5%AD%B8%E5%89%8D%E6%95%99%E8%82%B2%E7%BD%B2%E8%A3%9C%E5%8A%A9%E5%9C%8B%E6%B0%91%E4%B8%AD%E5%B0%8F%E5%AD%B8%E5%BC%B1%E5%8B%A2%E5%AD%B8%E7%94%9F%E5%AF%A6%E6%96%BD%E8%A6%81%E9%BB%9E&id=FL047648",
+    "name": "教育部｜弱勢學生補助實施要點",
+    "references": [
+      {
+        "item": "R7898",
+        "date": "2024/07/17修正",
+        "proof": "2009年發布；本任修正日期及夜間照顧補助規範。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.nthu.edu.tw/hotNews/content/1232",
+    "name": "清華大學｜新竹學跨校探究課程",
+    "references": [
+      {
+        "item": "R8098",
+        "date": "2025/10/01",
+        "proof": "10所高中參與，國教署支持，60人為預計培育。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ntpc.edu.tw/home.jsp?act=be4f48068b2b0031&dataserno=85d9061c2f71e78148067aa757d9b71b&id=d127e0ce0f4f407b",
+    "name": "新北市教育局｜在地就學大聯盟",
+    "references": [
+      {
+        "item": "R8098",
+        "date": "2025/06/01",
+        "proof": "2022年起辦理，串聯高中職、國中小與大學。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.tyc.moj.gov.tw/294079/294166/294169/1343153/post",
+    "name": "桃園地檢署｜銀髮反詐宣導",
+    "references": [
+      {
+        "item": "R8186",
+        "date": "2025/11/12",
+        "proof": "記載11/03實際活動與宣導內容。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://eysc.ey.gov.tw/Page/DAB11F5DBDC11168/7b2f66d8-85cd-4f4b-9c32-7d709c362d87",
+    "name": "行政院南部聯合服務中心｜生技中心南部辦公室",
+    "references": [
+      {
+        "item": "R8123",
+        "date": "2025/05/13",
+        "proof": "南部辦公室揭牌，服務目的包含南北生技園區雙向連結。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=119462",
+    "name": "經濟部｜湖山小水力發電廠啟用",
+    "references": [
+      {
+        "item": "R8144",
+        "date": "2025/05/28",
+        "proof": "台水與民間合作啟用1.5MW小水力電廠；年發電900萬度為預估。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moea.gov.tw/mns/Populace/news/News.aspx?kind=1&menu_id=40&news_id=122430",
+    "name": "經濟部能源署｜多元綠能設置進度",
+    "references": [
+      {
+        "item": "R8144",
+        "date": "2026/04/17",
+        "proof": "公布光電15.68GW、地熱12.94MW、小水力182.15MW累計裝置量；離岸風電截至3月底逾4.5GW。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R8082",
+        "date": "2026/04/17",
+        "proof": "公布光電15.68GW、地熱12.94MW、小水力182.15MW累計裝置量；離岸風電截至3月底逾4.5GW。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://service.moea.gov.tw/EE514/tw/aiip/127-4864.html",
+    "name": "經濟部｜跨國企業研發人才要求",
+    "references": [
+      {
+        "item": "R8048",
+        "date": "2024/08/30",
+        "proof": "跨國企業研發補助人才條件。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://service.moea.gov.tw/EE514/tw/aiip/127-6859.html",
+    "name": "經濟部｜跨國企業人才要求調整",
+    "references": [
+      {
+        "item": "R8048",
+        "date": "2025/10/07",
+        "proof": "不同計畫型態人才比例原則及個案審查。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.nstc.gov.tw/folksonomy/detail/d2075d55-760a-490e-b605-b6fc952e52c3?l=ch",
+    "name": "國科會｜第19次委員會議",
+    "references": [
+      {
+        "item": "R8057",
+        "date": "2026/01/21",
+        "proof": "量子電腦驗收；第二期與南部混合主機為後續規劃。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://moda.gov.tw/press/press-releases/20206",
+    "name": "數發部｜苗栗便民快e通2.0",
+    "references": [
+      {
+        "item": "R8066",
+        "date": "2026/07/21",
+        "proof": "平台啟用，38項介接，含公共托育申請。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://moda.gov.tw/press/press-releases/16574",
+    "name": "數發部｜公民科技試驗場域",
+    "references": [
+      {
+        "item": "R8066",
+        "date": "2025/07/08",
+        "proof": "公開徵選四個地方數位服務場域，尚非完成驗收。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mnd.gov.tw/en/publication/85285",
+    "name": "國防部｜國防預算編列",
+    "references": [
+      {
+        "item": "R9071",
+        "date": "2025/11/03",
+        "proof": "說明預算規劃及國安韌性特別條例修正案。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/513727ed-ea9f-4b3a-ae48-ade2bee98c91",
+    "name": "行政院｜國防特別預算案說明",
+    "references": [
+      {
+        "item": "R9071",
+        "date": "2026/05/14",
+        "proof": "行政院記載原案與審議後上限之差異，屬當時行政部門說法。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ndf-sispo.org.tw/",
+    "name": "國發基金專案辦公室｜方案及活動",
+    "references": [
+      {
+        "item": "R8076",
+        "date": "2026/12/01查閱",
+        "proof": "方案依募資需求區分，列出多場宣導日期。",
+        "reading_status": "V7.4 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14495",
+    "name": "環境部｜2026淨零綠生活成果展",
+    "references": [
+      {
+        "item": "R8157",
+        "date": "2026/11（日期待核）",
+        "proof": "搜尋摘要載企業循環容器及廚餘案例，原文未取得。",
+        "reading_status": "V7.4 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://www.nstc.gov.tw/folksonomy/rfpDetail/5e10863b-5b30-40aa-ae25-eb2e75997c2d?l=ch",
+    "name": "國科會｜晶創人文跨域前瞻研究",
+    "references": [
+      {
+        "item": "R8059",
+        "date": "116年度徵求",
+        "proof": "索引載跨領域研究與2027年預定期程。",
+        "reading_status": "V7.4 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://www.nstc.gov.tw/folksonomy/rfpDetail/e937123a-4141-4c55-a87e-90a3698906e1?l=ch",
+    "name": "國科會｜人文社會淨零社會力",
+    "references": [
+      {
+        "item": "R8059",
+        "date": "116年度徵求",
+        "proof": "索引載跨學門整合研究。",
+        "reading_status": "V7.4 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19062",
+    "name": "國健署｜女性健康與成人健檢",
+    "references": [
+      {
+        "item": "R8116",
+        "date": "2025/05/06",
+        "proof": "搜尋摘要載女性分齡統計及成人健檢。",
+        "reading_status": "V7.4 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=55760&pid=245257",
+    "name": "立法院｜文化部114年度預算評估",
+    "references": [
+      {
+        "item": "R7978",
+        "date": "2024/11/01",
+        "proof": "原智慧升級計畫2021–2024；後續包容科技近用計畫2025–2028總經費3.6億元；另有場館深耕計畫，預算中心要求區隔同質工作。",
+        "reading_status": "V7.5 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R7979",
+        "date": "2024/11/01",
+        "proof": "原智慧升級計畫2021–2024；後續包容科技近用計畫2025–2028總經費3.6億元；另有場館深耕計畫，預算中心要求區隔同質工作。",
+        "reading_status": "V7.5 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.audit.gov.tw/p/405-1000-11814%2Cc193.php?Lang=zh-tw",
+    "name": "審計部｜臺博館數位導覽無障礙改善",
+    "references": [
+      {
+        "item": "R7978",
+        "date": "2026年（發布日待核）",
+        "proof": "搜尋摘錄記載2025/12/18驗收上線及2026年6月取得AA標章。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://www.president.gov.tw/NEWS/40361",
+    "name": "總統府｜全國文化會議",
+    "references": [
+      {
+        "item": "R7979",
+        "date": "2026年（日期待核）",
+        "proof": "搜尋摘要仍提出以軟帶硬及在地內容。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://join.gov.tw/acts/detail/3dec981d-acec-45fc-9a59-afd77f8c1a02",
+    "name": "公共政策網路參與平臺｜社造計畫111年度",
+    "references": [
+      {
+        "item": "R7980",
+        "date": "2022年度",
+        "proof": "核定時間及年度21件補助，為歷史基準。",
+        "reading_status": "V7.5 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://startup.sme.gov.tw/home/modules/funding/detail/index.php?op=intro&sId=185",
+    "name": "新創圓夢網｜文化部社造跨域共創補助",
+    "references": [
+      {
+        "item": "R7980",
+        "date": "2026/07/20更新",
+        "proof": "索引列跨域共創與在地知識補助。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mohw.gov.tw/cp-16-48867-1.html",
+    "name": "食藥署｜非法藥物終身盛行率說明",
+    "references": [
+      {
+        "item": "R8193",
+        "date": "2019/07/31",
+        "proof": "同口徑1.15%，增列題目1.46%，不可直接比較。",
+        "reading_status": "V7.5 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000431",
+    "name": "教育部｜各教育階段身障學生及幼兒轉銜辦法",
+    "references": [
+      {
+        "item": "R8182",
+        "date": "2023/12/19修正",
+        "proof": "第二至四條及第十、十一條規定個別計畫與跨機關轉銜。",
+        "reading_status": "V7.5 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://orsd.wda.gov.tw/employmentResources/employment_services/other_employment/employment_transfer_services",
+    "name": "勞動力發展署｜就業轉銜服務",
+    "references": [
+      {
+        "item": "R8182",
+        "date": "頁面未列發布日",
+        "proof": "一對一評估及個別職業重建計畫。",
+        "reading_status": "V7.5 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://childcare.mol.gov.tw/PageNew/base/childcare333.aspx",
+    "name": "勞動部｜強化企業托育新制",
+    "references": [
+      {
+        "item": "R8096",
+        "date": "2026年新制",
+        "proof": "FAQ第6、11、17項：新增補助、上限調升及準公共補助對象區分。",
+        "reading_status": "V7.5 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032068/ch08/type2/gov82/num26/Eg.htm",
+    "name": "勞動部｜補助作業須知修正",
+    "references": [
+      {
+        "item": "R8096",
+        "date": "2026/04/17",
+        "proof": "索引載2026/05/01生效。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://web.moda.gov.tw/press/press-releases/19082",
+    "name": "數發部｜2025年數位轉型成果",
+    "references": [
+      {
+        "item": "R8060",
+        "date": "2026/03/04",
+        "proof": "算力池業者數與模型/服務數，語料庫上線。",
+        "reading_status": "V7.5 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://aipower.dginfra.gov.tw/front/news-detail?id=2613",
+    "name": "數產署｜算力申請平台",
+    "references": [
+      {
+        "item": "R8060",
+        "date": "2025/07/03起（索引）",
+        "proof": "索引列跨域軟體基盤計畫，開啟頁面僅空殼。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://www.cna.com.tw/news/acn/202408070234.aspx",
+    "name": "中央社｜金門釣客返還及陸委會回應",
+    "references": [
+      {
+        "item": "R9074",
+        "date": "2024/08/07",
+        "proof": "報導返還事實及陸委會書面說法，含海基會向海協會反映。",
+        "reading_status": "V7.5 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R9260",
+        "date": "2024/08/07",
+        "proof": "報導返還事實及陸委會書面說法，含海基會向海協會反映。",
+        "reading_status": "V7.5 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.immigration.gov.tw/5385/7229/7238/400182/cp_news",
+    "name": "移民署｜小三通緊急醫療協助",
+    "references": [
+      {
+        "item": "R9074",
+        "date": "2025/10/20",
+        "proof": "10/15急病返臺及既有機制運作。",
+        "reading_status": "V7.5 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.cna.com.tw/news/acn/202604300319.aspx",
+    "name": "中央社｜陸委會對金馬及本島旅遊說明",
+    "references": [
+      {
+        "item": "R9074",
+        "date": "2026/04/30",
+        "proof": "陸委會說明金馬旅遊與本島旅遊磋商條件差異。",
+        "reading_status": "V7.5 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R9260",
+        "date": "2026/04/30",
+        "proof": "陸委會說明金馬旅遊與本島旅遊磋商條件差異。",
+        "reading_status": "V7.5 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R9259",
+        "date": "2026/04/30",
+        "proof": "陸委會說明金馬旅遊與本島旅遊磋商條件差異。",
+        "reading_status": "V7.5 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.motc.gov.tw/ch/app/news_list/view?id=14&module=news&serno=14c312ce-e481-45cb-86e9-856e25c1aa70",
+    "name": "交通部｜2026觀光圈市集",
+    "references": [
+      {
+        "item": "R8081",
+        "date": "2026/10/16（索引）",
+        "proof": "開幕及地方商品推廣。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://www.nstc.gov.tw/folksonomy/rfpDetail/5e10863b-5b30-40aa-ae25-eb2e75997c2d?l=en",
+    "name": "國科會｜晶創人文跨域研究英文索引",
+    "references": [
+      {
+        "item": "R8059",
+        "date": "2026/08/27徵件（索引）",
+        "proof": "預定2027年5月起執行。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://news.tvbs.com.tw/politics/2323633",
+    "name": "TVBS｜競選承諾報導",
+    "references": [
+      {
+        "item": "R9030",
+        "date": "2023/12/02",
+        "proof": "索引載承諾支持該特定計畫。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/2171",
+    "name": "環境部｜2025亞洲碳定價論壇",
+    "references": [
+      {
+        "item": "R8158",
+        "date": "2025年（日期待核）",
+        "proof": "索引載國際專家參與。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14112",
+    "name": "環境部｜與德國碳定價專家對談",
+    "references": [
+      {
+        "item": "R8158",
+        "date": "2026年（日期待核）",
+        "proof": "索引載德國顧問對談與後續制度研議。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19502",
+    "name": "國健署｜更年期女性健康",
+    "references": [
+      {
+        "item": "R8116",
+        "date": "2025/10/17",
+        "proof": "索引載代謝症候群追蹤與衛教。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://ncsd.ndc.gov.tw/Fore/nsdn/about0/Work12",
+    "name": "永續會｜公正轉型",
+    "references": [
+      {
+        "item": "R8086",
+        "date": "2026/12/01搜尋",
+        "proof": "索引載委員會會議及行動計畫。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moe.gov.tw/News_Plan_Content.aspx?n=D33B55D537402BAA&s=09F145024EBECE3F",
+    "name": "教育部｜國際產業人才教育專班",
+    "references": [
+      {
+        "item": "R8101",
+        "date": "2025/12/23",
+        "proof": "索引載核定、期程及預算額度。",
+        "reading_status": "V7.5 搜尋摘錄（原文未取得）"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=328979&sms=9009",
+    "name": "內政部｜臺中中央公園飛行美樂地特色遊戲場完工",
+    "references": [
+      {
+        "item": "R7867",
+        "date": "2025/06/16",
+        "proof": "國土管理署記載中央挹注350萬元、地方完工及共融遊具和無障礙動線；2024年臺中提報40案、核定逾1.24億元。",
+        "reading_status": "V7.6 已閱讀來源正文相關段落"
+      },
+      {
+        "item": "R8178",
+        "date": "2025/06/16",
+        "proof": "國土管理署記載中央挹注350萬元、地方完工及共融遊具和無障礙動線；2024年臺中提報40案、核定逾1.24億元。",
+        "reading_status": "V7.6 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ali-nsa.net/zh-tw/event/news/3412",
+    "name": "阿里山國家風景區管理處｜2025區域觀光市集中區與金門",
+    "references": [
+      {
+        "item": "R8081",
+        "date": "2025/11/14（11/17更新）",
+        "proof": "主責機關公告活動開幕及64家特色業者，地方產品及旅遊合作。",
+        "reading_status": "V7.6 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025061329/PPGB60500_2300_99999_1140815_0017.pdf",
+    "name": "國科會｜立法院口頭質詢答復（科會文字第1140047943號）",
+    "references": [
+      {
+        "item": "R8059",
+        "date": "2025/07/07",
+        "proof": "答復第二、三節載AI跨域研究數據及人社計畫；亦說明跨域經費難單獨切分。",
+        "reading_status": "V7.6 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ftvnews.com.tw/news/detail/2023C02U16M1",
+    "name": "民視新聞｜嘉義市造勢報導",
+    "references": [
+      {
+        "item": "R9030",
+        "date": "2023/12/02",
+        "proof": "報導逐字引述候選人表示當選後支持郭台銘癌症醫院計畫。",
+        "reading_status": "V7.6 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.tma.tw/NhiLumpSum/fiilesCo/115-04/1150422_115%E5%B9%B4%E7%AC%AC3%E6%AC%A1%E5%A7%94%E5%93%A1%E6%9C%83%E8%AD%B0%E8%AD%B0%E7%A8%8B.pdf",
+    "name": "健保會｜114年度全民健康保險基金附屬單位決算分析報告（醫師公會全聯會存放）",
+    "references": [
+      {
+        "item": "R7932",
+        "date": "2026/04",
+        "proof": "報告印刷頁79–80：收支、安全準備及施行細則修正；為健保會文件之公會存放副本。",
+        "reading_status": "V7.6 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.cna.com.tw/news/aopl/202506260234.aspx",
+    "name": "中央社｜德國碳定價研習會及專家專訪",
+    "references": [
+      {
+        "item": "R8158",
+        "date": "2025/06/26",
+        "proof": "採訪記載研習會與既有台德合作，未證明顧問團成立。",
+        "reading_status": "V7.6 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mohw.gov.tw/cp-16-84238-1.html",
+    "name": "衛福部｜更年期代謝症候群防治（國健署原稿）",
+    "references": [
+      {
+        "item": "R8116",
+        "date": "2025/10/17（2026/03/13更新）",
+        "proof": "計畫開始時間、追蹤樣本與結果。",
+        "reading_status": "V7.6 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.cna.com.tw/news/afe/202605150177.aspx",
+    "name": "中央社｜國發會公正轉型計畫",
+    "references": [
+      {
+        "item": "R8086",
+        "date": "2026/05/15",
+        "proof": "轉述國發會第一階段六場諮詢完成、草案及後續規劃。",
+        "reading_status": "V7.6 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/fa319809-bc9f-4ed1-921e-566a81a7e8f7",
+    "name": "行政院｜氣候變遷與淨零轉型專案小組",
+    "references": [
+      {
+        "item": "R8086",
+        "date": "2026/01/13",
+        "proof": "社區淨零沙盒累計及跨部會平台指示。",
+        "reading_status": "V7.6 已閱讀來源正文相關段落"
+      }
+    ]
+  },
+  {
+    "url": "https://announce.ndhu.edu.tw/mail_display.php?timestamp=1750311916",
+    "name": "國立東華大學｜轉知教育部新型專班徵件",
+    "references": [
+      {
+        "item": "R8101",
+        "date": "2025/06/19",
+        "proof": "公告第二、三節載雙聯開班模式及合作備忘錄要求。",
+        "reading_status": "V7.6 已閱讀來源正文相關段落"
       }
     ]
   }
