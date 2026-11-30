@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-30",
+  "reviewed_ids": [
+    7897,
+    8184,
+    7941,
+    7895,
+    8189,
+    8128,
+    7974,
+    8186,
+    8086
+  ],
+  "changed_groups": [
+    7897,
+    8184,
+    7941,
+    7895,
+    8189
+  ],
+  "counts": {
+    "gap": 6,
+    "doing": 113,
+    "unknown": 96,
+    "done": 5,
+    "prior": 4
+  },
+  "cumulative_unique_reviewed": 36,
+  "source_index_count": 609,
+  "scope": "9筆局部證據複核，非全部來源全文核驗。5筆改列已有措施；4筆維持待核。",
+  "history": [
+    {
+      "id": 7897,
+      "title": "校園通勤與安全",
+      "before": "unknown",
+      "after": "doing",
+      "stage": "已有通學改善個案",
+      "reason": "V7.0：已有通學改善個案；不等於完整履約。"
+    },
+    {
+      "id": 8184,
+      "title": "高齡者出行安全",
+      "before": "unknown",
+      "after": "doing",
+      "stage": "已有交通安全與乘車優惠措施",
+      "reason": "V7.0：已有交通安全與乘車優惠措施；不等於完整履約。"
+    },
+    {
+      "id": 7941,
+      "title": "輕中度失能者社區一對多照顧",
+      "before": "unknown",
+      "after": "doing",
+      "stage": "已有一對多社區照顧制度擴充",
+      "reason": "V7.0：已有一對多社區照顧制度擴充；不等於完整履約。"
+    },
+    {
+      "id": 7895,
+      "title": "校園霸凌與反毒",
+      "before": "unknown",
+      "after": "doing",
+      "stage": "已有個案督導及反毒宣導線索",
+      "reason": "V7.0：已有個案督導及反毒宣導線索；不等於完整履約。"
+    },
+    {
+      "id": 8189,
+      "title": "高齡科技與產業",
+      "before": "unknown",
+      "after": "doing",
+      "stage": "已有智慧輔具給付制度",
+      "reason": "V7.0：已有智慧輔具給付制度；不等於完整履約。"
+    },
+    {
+      "id": 8128,
+      "title": "照顧科技及遠距照護",
+      "before": "unknown",
+      "after": "unknown",
+      "stage": "智慧輔具有進展；遠距診療待核",
+      "reason": "V7.0：智慧輔具有進展；遠距診療待核；不等於完整履約。"
+    },
+    {
+      "id": 7974,
+      "title": "文化教育向下扎根",
+      "before": "unknown",
+      "after": "unknown",
+      "stage": "有補助要點修正線索",
+      "reason": "V7.0：有補助要點修正線索；不等於完整履約。"
+    },
+    {
+      "id": 8186,
+      "title": "高齡者人身安全及反詐騙",
+      "before": "unknown",
+      "after": "unknown",
+      "stage": "有高齡反詐活動線索",
+      "reason": "V7.0：有高齡反詐活動線索；不等於完整履約。"
+    },
+    {
+      "id": 8086,
+      "title": "淨零公正轉型",
+      "before": "unknown",
+      "after": "unknown",
+      "stage": "有公正轉型管考制度線索",
+      "reason": "V7.0：有公正轉型管考制度線索；不等於完整履約。"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "version": "6.9",
+  "version": "7.0",
   "checked_on": "2026-11-30",
   "candidate": "賴清德",
   "election": 2024,
@@ -792,32 +792,77 @@
         "statement_context": "原始發表場合待逐筆查證",
         "target": "全面檢視校園內外的治安死角，檢討改善校園周邊的交通設計，讓每一個孩子都能夠安全通勤，安心上學。",
         "deadline": "READr匯出未載明期限；原始場合待核。",
-        "baseline": "2023年已有校園周邊人行改善指引。",
-        "actual": "新北市公布多校通學改善案例；民團22校調查仍發現人行設施缺口。",
-        "attribution": "地方執行案例，不直接歸為總統單獨成果。",
-        "gap": "抽樣不能代表全國；治安死角及全國改善清冊待核。",
-        "status": "已有相關證據／成果待核",
+        "baseline": "既有通學改善政策及就任前全國盤點尚待同口徑比對。",
+        "actual": "2026/03/03苗栗苑裡國小步道啟用；中央補助660萬元、改善約200公尺步道及路口空間。",
+        "attribution": "中央補助、地方執行；完工在本任，起案及核定時間仍待核。",
+        "gap": "僅證實一校通學工程；不能代表全國校內外治安死角均完成盤點。需取得全國學校盤點、完工清冊與事故資料。",
+        "status": "已有通學改善個案",
         "sources": [
           {
             "name": "公視｜校園周邊人行設施調查",
             "url": "https://news.pts.org.tw/article/823974",
             "date": "2026年8月",
             "proof": "報導民團抽查六都22校，部分道路人行道不足或不連續。",
-            "kind": "相關證據"
+            "kind": "相關證據",
+            "access": "沿用前版；本輪未重開"
           },
           {
             "name": "新北市交通局｜行人友善區及通學廊道",
             "url": "https://www.traffic.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=4eb8263a98292f1ec8f01816e0e2aa91&id=54fa46e9e522dde4&mserno=39e5192ff77897e0ae099c1886ca9b09",
             "date": "2026年11月",
             "proof": "公布多校周邊人行友善區改善。",
-            "kind": "相關證據"
+            "kind": "相關證據",
+            "access": "沿用前版；本輪未重開"
+          },
+          {
+            "name": "內政部國土管理署｜苑裡國小通學步道啟用",
+            "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=337071&sms=9009",
+            "date": "2026/03/03",
+            "proof": "中央補助660萬元，完成約200公尺步道及路口空間改善；屬中央地方合作個案。",
+            "kind": "執行證據",
+            "access": "本輪已讀官方網頁"
           }
         ],
         "review_date": "2026/11/30"
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7897
+      "public_display_group": "doing",
+      "public_display_note": "V7.0：已有通學改善個案；不等於完整履約。",
+      "public_count_key": 7897,
+      "review_v70": {
+        "date": "2026-11-30",
+        "before_group": "unknown",
+        "after_group": "doing",
+        "previous_review": {
+          "title": "校園通勤與安全",
+          "statement_date": "待核",
+          "statement_context": "原始發表場合待逐筆查證",
+          "target": "全面檢視校園內外的治安死角，檢討改善校園周邊的交通設計，讓每一個孩子都能夠安全通勤，安心上學。",
+          "deadline": "READr匯出未載明期限；原始場合待核。",
+          "baseline": "2023年已有校園周邊人行改善指引。",
+          "actual": "新北市公布多校通學改善案例；民團22校調查仍發現人行設施缺口。",
+          "attribution": "地方執行案例，不直接歸為總統單獨成果。",
+          "gap": "抽樣不能代表全國；治安死角及全國改善清冊待核。",
+          "status": "已有相關證據／成果待核",
+          "sources": [
+            {
+              "name": "公視｜校園周邊人行設施調查",
+              "url": "https://news.pts.org.tw/article/823974",
+              "date": "2026年8月",
+              "proof": "報導民團抽查六都22校，部分道路人行道不足或不連續。",
+              "kind": "相關證據"
+            },
+            {
+              "name": "新北市交通局｜行人友善區及通學廊道",
+              "url": "https://www.traffic.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=4eb8263a98292f1ec8f01816e0e2aa91&id=54fa46e9e522dde4&mserno=39e5192ff77897e0ae099c1886ca9b09",
+              "date": "2026年11月",
+              "proof": "公布多校周邊人行友善區改善。",
+              "kind": "相關證據"
+            }
+          ],
+          "review_date": "2026/11/30"
+        },
+        "source_scope": "本輪新增來源分別標示已讀官網／搜尋摘錄，既有來源未全面複核"
+      }
     },
     {
       "readr_id": 7912,
@@ -1784,25 +1829,70 @@
         "statement_context": "原始發表場合待逐筆查證",
         "target": "校園霸凌，校園反毒，政府都相當重視，也會積極防治、並慎重處置。",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
-        "baseline": "既有反毒及友善校園制度。",
-        "actual": "行政院公開友善校園及分眾反毒宣導、輔導網絡措施。",
-        "attribution": "任內延續相關措施；未確認整體改善。",
-        "gap": "霸凌與藥物事件的通報率、處理時效及復發率待核。",
-        "status": "已有相關證據／成果待核",
+        "baseline": "校園霸凌防制及反毒制度均非本任始創；就任前處理率待核。",
+        "actual": "教育部2026/04/21公布臺師大專案督導與學生支持；另有截至2026/08完成43,202班反毒宣導的官方搜尋摘錄。",
+        "attribution": "本任有具體校園督導個案；反毒數字尚須重開原文確認。",
+        "gap": "個案處理不等於全國霸凌下降；部分程序仍在審議。反毒統計原頁未能開啟，須核對年度通報、處理率、毒品使用調查。",
+        "status": "已有個案督導及反毒宣導線索",
         "sources": [
           {
             "name": "行政院｜友善校園及反毒措施",
             "url": "https://www.ey.gov.tw/state/7F30E01184C37F0E/130f6b11-b1d8-445c-859f-470e79e4ac15",
             "date": "2025年",
             "proof": "列友善校園週、反毒宣導及兒少藥物濫用輔導資源。",
-            "kind": "相關證據"
+            "kind": "相關證據",
+            "access": "沿用前版；本輪未重開"
+          },
+          {
+            "name": "教育部｜臺師大校園霸凌事件專案督導",
+            "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=1390E5E87C2F85DC&sms=169B8E91BB75571F",
+            "date": "2026/04/21",
+            "proof": "2025年8月接獲檢舉後督導訪視、安排代理教練與諮商；校方調查認定霸凌，部分處理程序仍待審議。",
+            "kind": "執行證據",
+            "access": "本輪已讀官方網頁"
+          },
+          {
+            "name": "教育部｜入班反毒宣導",
+            "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=37B13C77E82CB7C0&sms=169B8E91BB75571F",
+            "date": "統計截至2026/08",
+            "proof": "官方摘錄稱國小高年級至高中已完成43,202班入班宣導，年底全面宣導仍為目標。",
+            "kind": "相關證據",
+            "access": "本輪僅取得官方搜尋摘錄；原頁未能開啟"
           }
         ],
         "review_date": "2026/11/30"
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7895
+      "public_display_group": "doing",
+      "public_display_note": "V7.0：已有個案督導及反毒宣導線索；不等於完整履約。",
+      "public_count_key": 7895,
+      "review_v70": {
+        "date": "2026-11-30",
+        "before_group": "unknown",
+        "after_group": "doing",
+        "previous_review": {
+          "title": "校園霸凌與反毒",
+          "statement_date": "待核",
+          "statement_context": "原始發表場合待逐筆查證",
+          "target": "校園霸凌，校園反毒，政府都相當重視，也會積極防治、並慎重處置。",
+          "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
+          "baseline": "既有反毒及友善校園制度。",
+          "actual": "行政院公開友善校園及分眾反毒宣導、輔導網絡措施。",
+          "attribution": "任內延續相關措施；未確認整體改善。",
+          "gap": "霸凌與藥物事件的通報率、處理時效及復發率待核。",
+          "status": "已有相關證據／成果待核",
+          "sources": [
+            {
+              "name": "行政院｜友善校園及反毒措施",
+              "url": "https://www.ey.gov.tw/state/7F30E01184C37F0E/130f6b11-b1d8-445c-859f-470e79e4ac15",
+              "date": "2025年",
+              "proof": "列友善校園週、反毒宣導及兒少藥物濫用輔導資源。",
+              "kind": "相關證據"
+            }
+          ],
+          "review_date": "2026/11/30"
+        },
+        "source_scope": "本輪新增來源分別標示已讀官網／搜尋摘錄，既有來源未全面複核"
+      }
     },
     {
       "readr_id": 7899,
@@ -3174,25 +3264,62 @@
         "statement_context": "原始發表場合待逐筆查證",
         "target": "針對輕中度失能者，提高一對多的社區照顧服務比例，增加人力運用效率。",
         "deadline": "READr匯出未載明期限；原始場合待核。",
-        "baseline": "長照2.0已存在。",
-        "actual": "長照3.0持續推動社區照顧。",
-        "attribution": "本任核定長照3.0；各細項服務增量仍待核。",
-        "gap": "一對多照顧比例及人力運用效率尚未取得。",
-        "status": "已有相關證據／成果待核",
+        "baseline": "日間照顧與家庭托顧原已存在；就任前一對多服務占比待核。",
+        "actual": "2025/09/01起聘有外籍看護家庭可於原核定額度下使用日間照顧及家庭托顧。",
+        "attribution": "衛福部2025/06/19公告修正，屬本任制度擴大。",
+        "gap": "適用資格擴大不等於輕中度失能者一對多服務比例已提升；須比對服務人數、比例及人力效率。",
+        "status": "已有一對多社區照顧制度擴充",
         "sources": [
           {
             "name": "衛福部｜長照3.0",
             "url": "https://1966.gov.tw/LTC/cp-6572-85008-207.html",
             "date": "2025/12/31核定",
             "proof": "長照3.0含社區服務、智慧輔具及身障照顧。",
-            "kind": "相關證據"
+            "kind": "相關證據",
+            "access": "沿用前版；本輪未重開"
+          },
+          {
+            "name": "衛福部｜長期照顧服務申請及給付辦法修正",
+            "url": "https://www.mohw.gov.tw/cp-18-82814-1.html",
+            "date": "2025/06/19",
+            "proof": "2025/09/01起放寬聘外籍看護家庭使用日照與家庭托顧；2026/07/01起新增智慧科技輔具租賃給付。",
+            "kind": "執行證據",
+            "access": "本輪已讀官方網頁"
           }
         ],
         "review_date": "2026/11/30"
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7941
+      "public_display_group": "doing",
+      "public_display_note": "V7.0：已有一對多社區照顧制度擴充；不等於完整履約。",
+      "public_count_key": 7941,
+      "review_v70": {
+        "date": "2026-11-30",
+        "before_group": "unknown",
+        "after_group": "doing",
+        "previous_review": {
+          "title": "輕中度失能者社區一對多照顧",
+          "statement_date": "待核",
+          "statement_context": "原始發表場合待逐筆查證",
+          "target": "針對輕中度失能者，提高一對多的社區照顧服務比例，增加人力運用效率。",
+          "deadline": "READr匯出未載明期限；原始場合待核。",
+          "baseline": "長照2.0已存在。",
+          "actual": "長照3.0持續推動社區照顧。",
+          "attribution": "本任核定長照3.0；各細項服務增量仍待核。",
+          "gap": "一對多照顧比例及人力運用效率尚未取得。",
+          "status": "已有相關證據／成果待核",
+          "sources": [
+            {
+              "name": "衛福部｜長照3.0",
+              "url": "https://1966.gov.tw/LTC/cp-6572-85008-207.html",
+              "date": "2025/12/31核定",
+              "proof": "長照3.0含社區服務、智慧輔具及身障照顧。",
+              "kind": "相關證據"
+            }
+          ],
+          "review_date": "2026/11/30"
+        },
+        "source_scope": "本輪新增來源分別標示已讀官網／搜尋摘錄，既有來源未全面複核"
+      }
     },
     {
       "readr_id": 8118,
@@ -3553,25 +3680,62 @@
         "statement_context": "原始發表場合待逐筆查證",
         "target": "文化教育向下扎根",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
-        "baseline": "已有文化教育法源。",
-        "actual": "現行條例要求文化與教育機關推動文化教育及藝文體驗。",
-        "attribution": "僅確認法源，任內新增待核。",
-        "gap": "未取得任內參與學生、學校、預算與學習成效。",
-        "status": "已有相關證據／成果待核",
+        "baseline": "前任已設藝文體驗及文化教育制度。",
+        "actual": "2026/11/17公報索引顯示文化體驗內容徵選補助作業要點修正，文化部與教育部共同推動。",
+        "attribution": "本任修正線索；完整條文尚未開啟核對。",
+        "gap": "須核對修正前後差異、核定學校及學生參與數；不因搜尋摘錄直接改類。",
+        "status": "有補助要點修正線索",
         "sources": [
           {
             "name": "全國法規資料庫｜文化藝術獎助及促進條例",
             "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170006",
             "date": "查閱2026/11/30",
             "proof": "設有藝文勞動保障、文化教育、創作支持與文化科技規範。",
-            "kind": "相關證據"
+            "kind": "相關證據",
+            "access": "沿用前版；本輪未重開"
+          },
+          {
+            "name": "行政院公報｜文化體驗內容徵選補助作業要點修正",
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032212/ch05/type2/gov46/num17/Eg.htm",
+            "date": "2026/11/17",
+            "proof": "公報摘錄載文化部與教育部共同推動文化體驗教育，修正補助要點；尚未取得完整條文。",
+            "kind": "相關證據",
+            "access": "本輪僅取得官方搜尋摘錄；原頁未能開啟"
           }
         ],
         "review_date": "2026/11/30"
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7974
+      "public_display_note": "V7.0：有補助要點修正線索；不等於完整履約。",
+      "public_count_key": 7974,
+      "review_v70": {
+        "date": "2026-11-30",
+        "before_group": "unknown",
+        "after_group": "unknown",
+        "previous_review": {
+          "title": "文化教育向下扎根",
+          "statement_date": "待核",
+          "statement_context": "原始發表場合待逐筆查證",
+          "target": "文化教育向下扎根",
+          "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
+          "baseline": "已有文化教育法源。",
+          "actual": "現行條例要求文化與教育機關推動文化教育及藝文體驗。",
+          "attribution": "僅確認法源，任內新增待核。",
+          "gap": "未取得任內參與學生、學校、預算與學習成效。",
+          "status": "已有相關證據／成果待核",
+          "sources": [
+            {
+              "name": "全國法規資料庫｜文化藝術獎助及促進條例",
+              "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170006",
+              "date": "查閱2026/11/30",
+              "proof": "設有藝文勞動保障、文化教育、創作支持與文化科技規範。",
+              "kind": "相關證據"
+            }
+          ],
+          "review_date": "2026/11/30"
+        },
+        "source_scope": "本輪新增來源分別標示已讀官網／搜尋摘錄，既有來源未全面複核"
+      }
     },
     {
       "readr_id": 8126,
@@ -4214,25 +4378,70 @@
         "statement_context": "健康台灣政策發表會逐字稿",
         "target": "運用照顧科技的創新，提供雲端數位化診療服務，以及長者居家遠距照護。",
         "deadline": "READr匯出未載明期限；原始場合待核。",
-        "baseline": "長照2.0已存在。",
-        "actual": "長照3.0納入智慧輔具及照顧科技。",
-        "attribution": "本任核定長照3.0；各細項服務增量仍待核。",
-        "gap": "居家遠距照護及雲端診療的涵蓋率待核。",
-        "status": "已有相關證據／成果待核",
+        "baseline": "既有長照照顧科技與遠距醫療制度，前期涵蓋率未取得。",
+        "actual": "2025/06/19公告智慧輔具租賃，2026/07/01施行；包含安全看視等類別。",
+        "attribution": "本任長照給付制度擴充；不直接等同遠距診療。",
+        "gap": "尚未取得原承諾所指雲端診療及長者居家遠距照護服務的專屬收案與覆蓋數據；維持待核。",
+        "status": "智慧輔具有進展；遠距診療待核",
         "sources": [
           {
             "name": "衛福部｜長照3.0",
             "url": "https://1966.gov.tw/LTC/cp-6572-85008-207.html",
             "date": "2025/12/31核定",
             "proof": "長照3.0含社區服務、智慧輔具及身障照顧。",
-            "kind": "相關證據"
+            "kind": "相關證據",
+            "access": "沿用前版；本輪未重開"
+          },
+          {
+            "name": "衛福部｜長期照顧服務申請及給付辦法修正",
+            "url": "https://www.mohw.gov.tw/cp-18-82814-1.html",
+            "date": "2025/06/19",
+            "proof": "2025/09/01起放寬聘外籍看護家庭使用日照與家庭托顧；2026/07/01起新增智慧科技輔具租賃給付。",
+            "kind": "執行證據",
+            "access": "本輪已讀官方網頁"
+          },
+          {
+            "name": "國家永續發展委員會｜智慧科技輔具全租賃上路",
+            "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/6b37b6df-ce43-416a-bc50-11ff1bd5c6af",
+            "date": "2026/07/01",
+            "proof": "首批17項產品通過審議；每3年最高6萬元含居家無障礙改善最高2萬元，與傳統方案二擇一。",
+            "kind": "相關證據",
+            "access": "本輪僅取得官方搜尋摘錄；原頁未能開啟"
           }
         ],
         "review_date": "2026/11/30"
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8128
+      "public_display_note": "V7.0：智慧輔具有進展；遠距診療待核；不等於完整履約。",
+      "public_count_key": 8128,
+      "review_v70": {
+        "date": "2026-11-30",
+        "before_group": "unknown",
+        "after_group": "unknown",
+        "previous_review": {
+          "title": "照顧科技及遠距照護",
+          "statement_date": "待核",
+          "statement_context": "健康台灣政策發表會逐字稿",
+          "target": "運用照顧科技的創新，提供雲端數位化診療服務，以及長者居家遠距照護。",
+          "deadline": "READr匯出未載明期限；原始場合待核。",
+          "baseline": "長照2.0已存在。",
+          "actual": "長照3.0納入智慧輔具及照顧科技。",
+          "attribution": "本任核定長照3.0；各細項服務增量仍待核。",
+          "gap": "居家遠距照護及雲端診療的涵蓋率待核。",
+          "status": "已有相關證據／成果待核",
+          "sources": [
+            {
+              "name": "衛福部｜長照3.0",
+              "url": "https://1966.gov.tw/LTC/cp-6572-85008-207.html",
+              "date": "2025/12/31核定",
+              "proof": "長照3.0含社區服務、智慧輔具及身障照顧。",
+              "kind": "相關證據"
+            }
+          ],
+          "review_date": "2026/11/30"
+        },
+        "source_scope": "本輪新增來源分別標示已讀官網／搜尋摘錄，既有來源未全面複核"
+      }
     },
     {
       "readr_id": 8131,
@@ -7342,25 +7551,70 @@
         "statement_context": "原始發表場合待逐筆查證",
         "target": "推廣科技應用於高齡者服務，發展高齡產業",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
-        "baseline": "前任已有生醫及精準健康政策。",
-        "actual": "行政院公開高齡科技產業四大主軸及生醫產業統計。",
-        "attribution": "本任延續與推進。",
-        "gap": "高齡產業專屬營收、長者實際採用及照護成效尚缺。",
-        "status": "已有相關證據／成果待核",
+        "baseline": "既有傳統輔具給付與照顧科技政策；產業產值基準待核。",
+        "actual": "2025/06/19公告新增智慧科技輔具全租賃給付，2026/07/01施行；3年額度6萬元。首批17項產品為官方摘錄，待原頁核對。",
+        "attribution": "本任修正長照給付規則，不將既有產業產值歸為本任新增。",
+        "gap": "制度擴充不等於高齡產業整體成長；須核對申請人數、產品供應、產值及服務效果。",
+        "status": "已有智慧輔具給付制度",
         "sources": [
           {
             "name": "行政院｜生醫產業施政成果",
             "url": "https://www.ey.gov.tw/achievement/3906C00A86AC287C",
             "date": "2025年度",
             "proof": "生醫產業營業額8301億元、年增7.05%，列既有政策基礎及高齡科技方向。",
-            "kind": "相關證據"
+            "kind": "相關證據",
+            "access": "沿用前版；本輪未重開"
+          },
+          {
+            "name": "衛福部｜長期照顧服務申請及給付辦法修正",
+            "url": "https://www.mohw.gov.tw/cp-18-82814-1.html",
+            "date": "2025/06/19",
+            "proof": "2025/09/01起放寬聘外籍看護家庭使用日照與家庭托顧；2026/07/01起新增智慧科技輔具租賃給付。",
+            "kind": "執行證據",
+            "access": "本輪已讀官方網頁"
+          },
+          {
+            "name": "國家永續發展委員會｜智慧科技輔具全租賃上路",
+            "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/6b37b6df-ce43-416a-bc50-11ff1bd5c6af",
+            "date": "2026/07/01",
+            "proof": "首批17項產品通過審議；每3年最高6萬元含居家無障礙改善最高2萬元，與傳統方案二擇一。",
+            "kind": "相關證據",
+            "access": "本輪僅取得官方搜尋摘錄；原頁未能開啟"
           }
         ],
         "review_date": "2026/11/30"
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8189
+      "public_display_group": "doing",
+      "public_display_note": "V7.0：已有智慧輔具給付制度；不等於完整履約。",
+      "public_count_key": 8189,
+      "review_v70": {
+        "date": "2026-11-30",
+        "before_group": "unknown",
+        "after_group": "doing",
+        "previous_review": {
+          "title": "高齡科技與產業",
+          "statement_date": "待核",
+          "statement_context": "原始發表場合待逐筆查證",
+          "target": "推廣科技應用於高齡者服務，發展高齡產業",
+          "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
+          "baseline": "前任已有生醫及精準健康政策。",
+          "actual": "行政院公開高齡科技產業四大主軸及生醫產業統計。",
+          "attribution": "本任延續與推進。",
+          "gap": "高齡產業專屬營收、長者實際採用及照護成效尚缺。",
+          "status": "已有相關證據／成果待核",
+          "sources": [
+            {
+              "name": "行政院｜生醫產業施政成果",
+              "url": "https://www.ey.gov.tw/achievement/3906C00A86AC287C",
+              "date": "2025年度",
+              "proof": "生醫產業營業額8301億元、年增7.05%，列既有政策基礎及高齡科技方向。",
+              "kind": "相關證據"
+            }
+          ],
+          "review_date": "2026/11/30"
+        },
+        "source_scope": "本輪新增來源分別標示已讀官網／搜尋摘錄，既有來源未全面複核"
+      }
     },
     {
       "readr_id": 8191,
@@ -7818,32 +8072,77 @@
         "statement_context": "原始發表場合待逐筆查證",
         "target": "保障高齡者生活安全：強化社會宣導，提高社會對高齡者人身安全議題的關注，並提升高齡者反詐騙意識，避免財務遭受詐欺",
         "deadline": "READr匯出未載明期限；原始場合待核。",
-        "baseline": "就任前同口徑資料尚未取得。",
-        "actual": "2026年警方及數位機會中心公布高齡反詐宣導案例。",
-        "attribution": "任內公開資料；實際新增成果及歸因仍待核。",
-        "gap": "高齡受詐人數、金額及人身安全變化待核。",
-        "status": "已有相關證據／成果待核",
+        "baseline": "既有反詐宣導及高齡安全制度；前期被害率待核。",
+        "actual": "嘉義地檢署官方摘錄載2026/04/29赴鹿草鄉社區辦理高齡反詐宣導。",
+        "attribution": "本任中央機關所屬地檢署活動；原頁未能開啟。",
+        "gap": "活動不等於財損下降；須核對完整公告及高齡被害人數、財損與服務覆蓋。",
+        "status": "有高齡反詐活動線索",
         "sources": [
           {
             "name": "警政署｜反詐宣導",
             "url": "https://www.npa.gov.tw/ch/app/news/view?id=2139&module=news&serno=09063748-96e4-40ef-80e7-47cf9561a4de",
             "date": "2026年8月",
             "proof": "高齡反詐案例。",
-            "kind": "相關證據"
+            "kind": "相關證據",
+            "access": "沿用前版；本輪未重開"
           },
           {
             "name": "教育部數位機會中心｜高齡反詐",
             "url": "https://itaiwan.moe.gov.tw/docnews_info.php?id=15289",
             "date": "2026/07/09",
             "proof": "地方宣導活動。",
-            "kind": "相關證據"
+            "kind": "相關證據",
+            "access": "沿用前版；本輪未重開"
+          },
+          {
+            "name": "嘉義地檢署｜嘉檢提醒長輩防詐",
+            "url": "https://www.cyc.moj.gov.tw/297563/742687/743031/297684/1393945/post",
+            "date": "活動2026/04/29",
+            "proof": "官方摘錄載鹿草鄉西井社區舉辦高齡反詐宣導。",
+            "kind": "相關證據",
+            "access": "本輪僅取得官方搜尋摘錄；原頁未能開啟"
           }
         ],
         "review_date": "2026/11/30"
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8186
+      "public_display_note": "V7.0：有高齡反詐活動線索；不等於完整履約。",
+      "public_count_key": 8186,
+      "review_v70": {
+        "date": "2026-11-30",
+        "before_group": "unknown",
+        "after_group": "unknown",
+        "previous_review": {
+          "title": "高齡者人身安全及反詐騙",
+          "statement_date": "待核",
+          "statement_context": "原始發表場合待逐筆查證",
+          "target": "保障高齡者生活安全：強化社會宣導，提高社會對高齡者人身安全議題的關注，並提升高齡者反詐騙意識，避免財務遭受詐欺",
+          "deadline": "READr匯出未載明期限；原始場合待核。",
+          "baseline": "就任前同口徑資料尚未取得。",
+          "actual": "2026年警方及數位機會中心公布高齡反詐宣導案例。",
+          "attribution": "任內公開資料；實際新增成果及歸因仍待核。",
+          "gap": "高齡受詐人數、金額及人身安全變化待核。",
+          "status": "已有相關證據／成果待核",
+          "sources": [
+            {
+              "name": "警政署｜反詐宣導",
+              "url": "https://www.npa.gov.tw/ch/app/news/view?id=2139&module=news&serno=09063748-96e4-40ef-80e7-47cf9561a4de",
+              "date": "2026年8月",
+              "proof": "高齡反詐案例。",
+              "kind": "相關證據"
+            },
+            {
+              "name": "教育部數位機會中心｜高齡反詐",
+              "url": "https://itaiwan.moe.gov.tw/docnews_info.php?id=15289",
+              "date": "2026/07/09",
+              "proof": "地方宣導活動。",
+              "kind": "相關證據"
+            }
+          ],
+          "review_date": "2026/11/30"
+        },
+        "source_scope": "本輪新增來源分別標示已讀官網／搜尋摘錄，既有來源未全面複核"
+      }
     },
     {
       "readr_id": 8069,
@@ -12752,32 +13051,69 @@
         "statement_context": "原始發表場合待逐筆查證",
         "target": "淨零轉型時須落實公正轉型，確保受「淨零轉型」衝擊的個人、產業及社區，都有平等發展的機會，不遺漏任何一個人。",
         "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
-        "baseline": "已有淨零及公正轉型政策。",
-        "actual": "2026年編列2億元公正轉型專款並建立申辦管考架構。",
-        "attribution": "本任建立制度化經費支持。",
-        "gap": "預算不是實支；受影響者實際支持與公平性仍需查核。",
-        "status": "已有相關證據／成果待核",
+        "baseline": "前任已提出淨零公正轉型戰略；既有基金與受影響對象資料待核。",
+        "actual": "國發會官方法規搜尋摘錄載2026年修正計畫申請及管考作業要點，含年度提報與審查、核定規範。",
+        "attribution": "本任修正線索；原頁未能開啟，確切修正日期待核。",
+        "gap": "制度不等於受衝擊個人、產業及社區均獲公平支持；須核對核定計畫、實際支出及受益群體。",
+        "status": "有公正轉型管考制度線索",
         "sources": [
           {
             "name": "國發會｜淨零公正轉型申辦計畫",
             "url": "https://www.ndc.gov.tw/nc_8456_40443",
             "date": "2026年",
             "proof": "溫管基金編列2億元專款，建立跨部會申請審查及管考。",
-            "kind": "相關證據"
+            "kind": "相關證據",
+            "access": "沿用前版；本輪未重開"
           },
           {
-            "name": "國發會｜公正轉型申請及管考作業要點",
+            "name": "國發會｜淨零公正轉型計畫申請及管考作業要點",
             "url": "https://theme.ndc.gov.tw/lawout/LawContent.aspx?id=GL000499",
-            "date": "2026年",
-            "proof": "規範部會提案、績效及補助成果考核。",
-            "kind": "相關證據"
+            "date": "2026年修正頁；確切日期待核",
+            "proof": "官方摘錄載年度計畫提報、審查、核定與經費管考制度。",
+            "kind": "相關證據",
+            "access": "本輪僅取得官方搜尋摘錄；原頁未能開啟"
           }
         ],
         "review_date": "2026/11/30"
       },
       "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8086
+      "public_display_note": "V7.0：有公正轉型管考制度線索；不等於完整履約。",
+      "public_count_key": 8086,
+      "review_v70": {
+        "date": "2026-11-30",
+        "before_group": "unknown",
+        "after_group": "unknown",
+        "previous_review": {
+          "title": "淨零公正轉型",
+          "statement_date": "待核",
+          "statement_context": "原始發表場合待逐筆查證",
+          "target": "淨零轉型時須落實公正轉型，確保受「淨零轉型」衝擊的個人、產業及社區，都有平等發展的機會，不遺漏任何一個人。",
+          "deadline": "READr 匯出文字未列明確期限；原始場合待核。",
+          "baseline": "已有淨零及公正轉型政策。",
+          "actual": "2026年編列2億元公正轉型專款並建立申辦管考架構。",
+          "attribution": "本任建立制度化經費支持。",
+          "gap": "預算不是實支；受影響者實際支持與公平性仍需查核。",
+          "status": "已有相關證據／成果待核",
+          "sources": [
+            {
+              "name": "國發會｜淨零公正轉型申辦計畫",
+              "url": "https://www.ndc.gov.tw/nc_8456_40443",
+              "date": "2026年",
+              "proof": "溫管基金編列2億元專款，建立跨部會申請審查及管考。",
+              "kind": "相關證據"
+            },
+            {
+              "name": "國發會｜公正轉型申請及管考作業要點",
+              "url": "https://theme.ndc.gov.tw/lawout/LawContent.aspx?id=GL000499",
+              "date": "2026年",
+              "proof": "規範部會提案、績效及補助成果考核。",
+              "kind": "相關證據"
+            }
+          ],
+          "review_date": "2026/11/30"
+        },
+        "source_scope": "本輪新增來源分別標示已讀官網／搜尋摘錄，既有來源未全面複核"
+      }
     },
     {
       "readr_id": 8097,
@@ -14558,32 +14894,77 @@
         "statement_context": "原始發表場合待逐筆查證",
         "target": "提升高齡者出行安全性及便利性",
         "deadline": "READr匯出未載明期限；原始場合待核。",
-        "baseline": "前任已推動高齡友善城市。",
-        "actual": "2026年國健署持續高齡友善城市政策與地方評選。",
-        "attribution": "政策延續；地方政府執行亦須區分。",
-        "gap": "交通事故率、運輸使用及無障礙交通覆蓋待核。",
-        "status": "已有相關證據／成果待核",
+        "baseline": "前任已推動高齡友善城市；原高齡駕照與交通優惠基準仍待核。",
+        "actual": "2026/01/01起適格70歲以上長者繳回全部駕照可享公共運輸支出50%回饋，月上限1,500元、為期2年。",
+        "attribution": "本任交通部公路局新增措施；實際使用量及地方配套另核。",
+        "gap": "非所有高齡者均適用；尚須高齡交通事故率、運輸可及性與實際回饋人數。",
+        "status": "已有交通安全與乘車優惠措施",
         "sources": [
           {
             "name": "國健署｜高齡友善城市",
             "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=323",
             "date": "查閱2026/11/30",
             "proof": "列無礙、暢行、安居與參與等面向。",
-            "kind": "相關證據"
+            "kind": "相關證據",
+            "access": "沿用前版；本輪未重開"
           },
           {
             "name": "國健署｜2026健康城市暨高齡友善城市徵件",
             "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=19957",
             "date": "2026/03/26",
             "proof": "公布地方政府評選與交流活動。",
-            "kind": "相關證據"
+            "kind": "相關證據",
+            "access": "沿用前版；本輪未重開"
+          },
+          {
+            "name": "交通部168｜高齡駕駛繳回駕照享乘車優惠",
+            "url": "https://168.motc.gov.tw/theme/news/post/2603051503686",
+            "date": "2026/03/02",
+            "proof": "自2026/01/01適格70歲以上繳回全部駕照者，公共運輸支出回饋50%，每月最高1,500元，為期2年。",
+            "kind": "執行證據",
+            "access": "本輪已讀官方網頁"
           }
         ],
         "review_date": "2026/11/30"
       },
-      "public_display_group": "unknown",
-      "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8184
+      "public_display_group": "doing",
+      "public_display_note": "V7.0：已有交通安全與乘車優惠措施；不等於完整履約。",
+      "public_count_key": 8184,
+      "review_v70": {
+        "date": "2026-11-30",
+        "before_group": "unknown",
+        "after_group": "doing",
+        "previous_review": {
+          "title": "高齡者出行安全",
+          "statement_date": "待核",
+          "statement_context": "原始發表場合待逐筆查證",
+          "target": "提升高齡者出行安全性及便利性",
+          "deadline": "READr匯出未載明期限；原始場合待核。",
+          "baseline": "前任已推動高齡友善城市。",
+          "actual": "2026年國健署持續高齡友善城市政策與地方評選。",
+          "attribution": "政策延續；地方政府執行亦須區分。",
+          "gap": "交通事故率、運輸使用及無障礙交通覆蓋待核。",
+          "status": "已有相關證據／成果待核",
+          "sources": [
+            {
+              "name": "國健署｜高齡友善城市",
+              "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=323",
+              "date": "查閱2026/11/30",
+              "proof": "列無礙、暢行、安居與參與等面向。",
+              "kind": "相關證據"
+            },
+            {
+              "name": "國健署｜2026健康城市暨高齡友善城市徵件",
+              "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=19957",
+              "date": "2026/03/26",
+              "proof": "公布地方政府評選與交流活動。",
+              "kind": "相關證據"
+            }
+          ],
+          "review_date": "2026/11/30"
+        },
+        "source_scope": "本輪新增來源分別標示已讀官網／搜尋摘錄，既有來源未全面複核"
+      }
     },
     {
       "readr_id": 9249,
@@ -16856,7 +17237,7 @@
     }
   ],
   "public_display": {
-    "version": "6.9",
+    "version": "7.0",
     "groups": [
       {
         "id": "done",
@@ -16869,8 +17250,8 @@
         "id": "doing",
         "label": "已有措施／部分落實",
         "description": "含正式執行與研議；完整成果仍需查核。",
-        "count": 108,
-        "percentage": 48.214285714285715
+        "count": 113,
+        "percentage": 50.44642857142857
       },
       {
         "id": "gap",
@@ -16890,8 +17271,8 @@
         "id": "unknown",
         "label": "執行狀況待核實",
         "description": "已有線索或相關政策；本站尚未核實原承諾的執行範圍。不代表未執行。",
-        "count": 101,
-        "percentage": 45.089285714285715
+        "count": 96,
+        "percentage": 42.857142857142854
       }
     ],
     "no_action_confirmed": null,
@@ -16979,7 +17360,7 @@
       "percentage": 2.232142857142857,
       "note": "截至本輪核對，原文指定事項已完成的保守確認占比；不是所有政見最終完整履約率。"
     },
-    "quality_review_count": 27
+    "quality_review_count": 36
   },
   "quality_audit": {
     "version": "6.7",
@@ -17175,6 +17556,111 @@
         "after": "doing",
         "reason": "V6.9：補充證據，維持原分類。",
         "stage": "既有措施持續推進；前任發布、本任施行"
+      }
+    ]
+  },
+  "quality_audit_v70": {
+    "date": "2026-11-30",
+    "reviewed_ids": [
+      7897,
+      8184,
+      7941,
+      7895,
+      8189,
+      8128,
+      7974,
+      8186,
+      8086
+    ],
+    "changed_groups": [
+      7897,
+      8184,
+      7941,
+      7895,
+      8189
+    ],
+    "counts": {
+      "gap": 6,
+      "doing": 113,
+      "unknown": 96,
+      "done": 5,
+      "prior": 4
+    },
+    "cumulative_unique_reviewed": 36,
+    "source_index_count": 609,
+    "scope": "9筆局部證據複核，非全部來源全文核驗。5筆改列已有措施；4筆維持待核。",
+    "history": [
+      {
+        "id": 7897,
+        "title": "校園通勤與安全",
+        "before": "unknown",
+        "after": "doing",
+        "stage": "已有通學改善個案",
+        "reason": "V7.0：已有通學改善個案；不等於完整履約。"
+      },
+      {
+        "id": 8184,
+        "title": "高齡者出行安全",
+        "before": "unknown",
+        "after": "doing",
+        "stage": "已有交通安全與乘車優惠措施",
+        "reason": "V7.0：已有交通安全與乘車優惠措施；不等於完整履約。"
+      },
+      {
+        "id": 7941,
+        "title": "輕中度失能者社區一對多照顧",
+        "before": "unknown",
+        "after": "doing",
+        "stage": "已有一對多社區照顧制度擴充",
+        "reason": "V7.0：已有一對多社區照顧制度擴充；不等於完整履約。"
+      },
+      {
+        "id": 7895,
+        "title": "校園霸凌與反毒",
+        "before": "unknown",
+        "after": "doing",
+        "stage": "已有個案督導及反毒宣導線索",
+        "reason": "V7.0：已有個案督導及反毒宣導線索；不等於完整履約。"
+      },
+      {
+        "id": 8189,
+        "title": "高齡科技與產業",
+        "before": "unknown",
+        "after": "doing",
+        "stage": "已有智慧輔具給付制度",
+        "reason": "V7.0：已有智慧輔具給付制度；不等於完整履約。"
+      },
+      {
+        "id": 8128,
+        "title": "照顧科技及遠距照護",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "智慧輔具有進展；遠距診療待核",
+        "reason": "V7.0：智慧輔具有進展；遠距診療待核；不等於完整履約。"
+      },
+      {
+        "id": 7974,
+        "title": "文化教育向下扎根",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "有補助要點修正線索",
+        "reason": "V7.0：有補助要點修正線索；不等於完整履約。"
+      },
+      {
+        "id": 8186,
+        "title": "高齡者人身安全及反詐騙",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "有高齡反詐活動線索",
+        "reason": "V7.0：有高齡反詐活動線索；不等於完整履約。"
+      },
+      {
+        "id": 8086,
+        "title": "淨零公正轉型",
+        "before": "unknown",
+        "after": "unknown",
+        "stage": "有公正轉型管考制度線索",
+        "reason": "V7.0：有公正轉型管考制度線索；不等於完整履約。"
       }
     ]
   }
