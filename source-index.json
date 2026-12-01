@@ -6881,6 +6881,11 @@
         "item": "R8075",
         "date": "2025年",
         "proof": "列新創團隊及職能培力等海外見習類別，個案補助最高150萬元。"
+      },
+      {
+        "item": "READr:8075",
+        "date": "2025年",
+        "proof": "海外翱翔組主題、補助上限、梯次錄取。"
       }
     ]
   },
@@ -8128,6 +8133,11 @@
         "item": "R8179",
         "date": "2026/08/26",
         "proof": "無障礙工作計畫核定。"
+      },
+      {
+        "item": "READr:8179",
+        "date": "2026/09/07（索引）",
+        "proof": "索引載2026/08/26核定；原頁及附件未取得。"
       }
     ]
   },
@@ -12488,6 +12498,127 @@
         "item": "READr:8049",
         "date": "112年度審核意見",
         "proof": "指出部分投資未完成及融資、管理等缺失；非2026年當期統計。"
+      }
+    ]
+  },
+  {
+    "name": "教育部｜立法院專題報告：特教班師生比及師資",
+    "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026101534/02121060110780002002.pdf",
+    "references": [
+      {
+        "item": "READr:7909",
+        "date": "2026/10（會議文件）",
+        "proof": "報告載增聘1,235名、補助與達標條件。"
+      }
+    ]
+  },
+  {
+    "name": "苗栗縣政府｜115年度地方創生核定名單",
+    "url": "https://www.miaoli.gov.tw/labor_youth/News_Content.aspx?n=9662&s=944079",
+    "references": [
+      {
+        "item": "READr:7925",
+        "date": "2026（4/1核定）",
+        "proof": "新年度2組、延續2組。"
+      }
+    ]
+  },
+  {
+    "name": "中央社｜地方創生成為人才庫",
+    "url": "https://www.cna.com.tw/news/afe/202505060346.aspx",
+    "references": [
+      {
+        "item": "READr:7925",
+        "date": "2025/05/06",
+        "proof": "引述國發會累計設立130站，自2021年開始補助。"
+      }
+    ]
+  },
+  {
+    "name": "臺北市心衛中心｜精神障礙者服務項目彙整表",
+    "url": "https://mental-health.gov.taipei/News_Content.aspx?n=1D0D29369B6588B3&s=4D38E64EA2F5EDD7&sms=855741CF03BB6B45",
+    "references": [
+      {
+        "item": "READr:7934",
+        "date": "公開服務頁；日期待核",
+        "proof": "列具體家庭支持及服務提供單位。"
+      }
+    ]
+  },
+  {
+    "name": "外交部｜CPTPP未成立我國入會工作小組",
+    "url": "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=121153",
+    "references": [
+      {
+        "item": "READr:8053",
+        "date": "2025/11/21",
+        "proof": "外交部說明爭取支持方式及當次會議結果。"
+      }
+    ]
+  },
+  {
+    "name": "中央社｜CPTPP與歐盟供應鏈預警",
+    "url": "https://www.cna.com.tw/news/aopl/202611260154.aspx",
+    "references": [
+      {
+        "item": "READr:8053",
+        "date": "2026/11/26",
+        "proof": "索引載當次會議未聚焦臺灣申請；原頁未取得。"
+      }
+    ]
+  },
+  {
+    "name": "健保署｜114年全民健康保險統計",
+    "url": "https://www.nhi.gov.tw/ch/dl-103249-16f9829c43ff4569a4dbeabf0d777b66-1.pdf",
+    "references": [
+      {
+        "item": "READr:7932",
+        "date": "資料日期2026/05/05",
+        "proof": "權責收入、成本、淨結餘與安全準備。"
+      }
+    ]
+  },
+  {
+    "name": "觀光署｜114年觀光業務年報：旅遊市場",
+    "url": "https://admin.taiwan.net.tw/upload/contentFile/auser/b/annual_2025_htm/pdf/Travel_Market.pdf",
+    "references": [
+      {
+        "item": "READr:8080",
+        "date": "2025年度",
+        "proof": "入境人次及國旅滿意度比較。"
+      }
+    ]
+  },
+  {
+    "name": "海保署｜114年度單位決算",
+    "url": "https://www.oca.gov.tw/filedownload?file=account%2F202602261631510.pdf&filedisplay=%E5%85%A8-114-%E6%B5%B7%E4%BF%9D%E7%BD%B2-%E5%96%AE%E4%BD%8D%E6%B1%BA%E7%AE%97%28%E5%90%AB%E5%B0%81%E9%9D%A2%E5%B0%81%E5%BA%95%E6%A0%B8%E7%AB%A0%29.pdf&flag=doc",
+    "references": [
+      {
+        "item": "READr:8065",
+        "date": "2025年度決算",
+        "proof": "調查50處、海洋保育資料平台規模。"
+      }
+    ]
+  },
+  {
+    "name": "國發基金｜天使百億資金挹注（正式新聞稿PDF）",
+    "url": "https://ws.ndc.gov.tw/Download.ashx?icon=.pdf&n=MTE0MTEwM%2BWci%2BeZvOacg%2BaWsOiBnueovy3lnIvnmbzln7rph5HlpKnkvb%2Fnmb7lhITos4fph5HmjLnms6gg5ZWf5YuV5paw5Ym15oiQ6ZW35paw5YuV6IO9LnBkZg%3D%3D&u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNjIwMi8zOTQ2NS8yZTgzMGYyMi05YmNjLTQ5NjAtYTViNS1kMWViNWFiOWEwN2QucGRm",
+    "references": [
+      {
+        "item": "READr:8073",
+        "date": "2025/11/03",
+        "proof": "額度倍增、申請期限與累計通過投資。"
+      }
+    ]
+  },
+  {
+    "name": "衛福部｜CRPD第三次國家報告發布",
+    "url": "https://dep.mohw.gov.tw/pro/cp-2731-84802-120.html",
+    "references": [
+      {
+        "item": "READr:8179",
+        "date": "2025/12/10",
+        "proof": "涵蓋2020–2024及資訊可及性措施。"
       }
     ]
   }
